@@ -1,0 +1,12 @@
+:root { --bg:#111114; --card:#1c1c22; --text:#f4f4f6; --dim:#9a9aa6; --accent:#7c9cff; --bar:56px; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
+  font:17px/1.4 -apple-system, system-ui, sans-serif; }
+#view { position:fixed; inset:0 0 calc(var(--bar) + env(safe-area-inset-bottom)) 0;
+  overflow-y:auto; padding:calc(16px + env(safe-area-inset-top)) 16px 24px; }
+#view h1 { font-size:28px; margin:0 0 16px; }
+#tabs { position:fixed; left:0; right:0; bottom:0; display:flex; background:var(--card);
+  border-top:1px solid #2a2a33; padding-bottom:env(safe-area-inset-bottom); }
+#tabs button { flex:1; height:var(--bar); min-width:44px; border:0; background:none; color:var(--dim);
+  font:inherit; font-size:13px; font-weight:600; }
+#tabs button.on { color:var(--accent); }
