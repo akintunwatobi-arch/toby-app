@@ -10,3 +10,36 @@ html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
 #tabs button { flex:1; height:var(--bar); min-width:44px; border:0; background:none; color:var(--dim);
   font:inherit; font-size:13px; font-weight:600; }
 #tabs button.on { color:var(--accent); }
+
+/* Today tab */
+.today h1 { margin-bottom:4px; }
+.t-dim { color:var(--dim); margin:0 0 16px; }
+.t-card { background:var(--card); border-radius:16px; padding:16px; margin:0 0 16px; }
+.t-card h2 { font-size:20px; margin:0 0 12px; }
+.t-card h3 { font-size:15px; color:var(--dim); margin:12px 0 4px; text-transform:uppercase; letter-spacing:.04em; }
+.t-card blockquote { margin:0 0 12px; }
+.t-card cite { color:var(--dim); font-style:normal; }
+.t-empty { color:var(--dim); margin:4px 0 12px; }
+.t-big { font-size:24px; font-weight:600; margin:0 0 4px; }
+.t-tag { display:inline-block; background:#2a2a33; color:var(--dim); border-radius:8px; padding:2px 10px; font-size:13px; }
+.t-row { display:flex; gap:8px; margin:8px 0; }
+.t-row input { flex:1; min-width:0; }
+.today input[type=text] { height:56px; width:100%; padding:0 14px; border-radius:12px; border:1px solid #2a2a33;
+  background:var(--bg); color:var(--text); font:inherit; }
+.today button { min-height:56px; min-width:56px; padding:0 16px; border-radius:12px; border:0;
+  background:#2a2a33; color:var(--text); font:inherit; font-weight:600; }
+.today .t-primary { width:100%; background:var(--accent); color:#111114; margin-top:8px; }
+.t-item { display:flex; align-items:center; gap:8px; min-height:56px; }
+.t-item label { flex:1; display:flex; align-items:center; gap:12px; min-height:56px; }
+.t-item input[type=checkbox] { width:28px; height:28px; flex:none; }
+.t-item.done span { text-decoration:line-through; color:var(--dim); }
+.today .t-del { background:none; color:var(--dim); }
+.today .t-habit { flex:1; display:flex; justify-content:space-between; text-align:left; background:#23232b; }
+.today .t-habit.on { background:#2b3a66; }
+.t-streak { color:var(--dim); font-weight:500; }
+.t-top { font-size:19px; font-weight:600; margin:0 0 8px; }
+.t-top.done { text-decoration:line-through; color:var(--dim); }
+.t-time { font-size:56px; font-weight:700; text-align:center; margin:0; font-variant-numeric:tabular-nums; }
+.t-row button { flex:1; }
+.today .t-mood { font-size:26px; padding:0; }
+.today .t-mood.on { background:var(--accent); }
