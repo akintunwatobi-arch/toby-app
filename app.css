@@ -99,3 +99,16 @@ html, body { background:radial-gradient(circle at 15% 0,#3b1d8f 0,transparent 45
 .t-item input[type=checkbox] { accent-color:#8b5cf6; }
 @media (prefers-reduced-motion: no-preference) { .t-card { animation:rise .4s ease both; } }
 @keyframes rise { from { opacity:0; transform:translateY(10px); } }
+
+/* Polish: add rows, chips, links, mood, stagger */
+.t-row input + button { flex:none; min-width:84px; background:var(--grad); color:#fff; box-shadow:0 0 14px rgba(139,92,246,.4); }
+.t-chips .t-chip { flex:1 1 auto; min-width:0; padding:0 8px; font-size:14px; text-align:center; justify-content:center; }
+.t-link { font-size:13px; padding:0 8px; text-align:center; letter-spacing:.2px; }
+.t-mtrack { border:1px solid var(--glass-line); }
+.today input::placeholder, .today textarea::placeholder { color:var(--dim); opacity:.8; }
+.today input:focus, .today textarea:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(34,211,238,.25); }
+.today button:focus-visible, .t-link:focus-visible, #tabs button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .t-card:nth-child(2) { animation-delay:.05s; } .t-card:nth-child(3) { animation-delay:.1s; }
+  .t-card:nth-child(4) { animation-delay:.15s; } .t-card:nth-child(n+5) { animation-delay:.2s; }
+}
