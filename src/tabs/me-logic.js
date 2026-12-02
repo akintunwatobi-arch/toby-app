@@ -38,7 +38,7 @@ export function cleanReview(r) {
 export function recentReviews(reviews, n) {
   const r = obj(reviews);
   return Object.keys(r)
-    .filter((k) => r[k] && typeof r[k] === 'object')
+    .filter((k) => /^\d{4}-\d\d-\d\d$/.test(k) && r[k] && typeof r[k] === 'object')
     .sort()
     .reverse()
     .slice(0, n)

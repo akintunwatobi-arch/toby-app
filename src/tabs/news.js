@@ -47,6 +47,8 @@ export default function render(root) {
   };
 
   root.append(h('div', { class: 'today' }, h('h1', { text: 'News' }), chips, info, list));
+  const cached = load('feedCache', null);
+  if (cached && typeof cached === 'object') state = { feed: cached, offline: false };
   draw();
   getFeed().then((s) => { state = s; draw(); });
 }

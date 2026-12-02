@@ -9,6 +9,6 @@
     { "symbol": "NVDA", "name": "NVIDIA", "why": "Designs the graphics chips used in gaming PCs and in AI computing." },
     { "symbol": "MSFT", "name": "Microsoft", "why": "Makes Windows, Office, Xbox and the Azure cloud, and owns LinkedIn and Minecraft." },
     { "symbol": "GOOGL", "name": "Alphabet (Google)", "why": "Parent company of Google Search, YouTube and Android." },
-    { "symbol": "RBLX", "name": "Roblox", "why": "Runs the Roblox platform where players and creators make and sell games and items." }
+    { "symbol": "RBLX", "name": "Roblox", "why": "Runs the Roblox platform where players and creators make and share games and items." }
   ]
 }

@@ -7,6 +7,7 @@ test('formatMoney is USD', () => {
   assert.equal(formatMoney(0.5), '$0.50');
   assert.equal(formatMoney(null), '');
   assert.equal(formatMoney(NaN), '');
+  assert.equal(formatMoney(Infinity), '');
 });
 test('parseAmount accepts commas and rejects junk', () => {
   assert.equal(parseAmount('12,500'), 12500);

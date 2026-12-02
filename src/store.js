@@ -35,3 +35,15 @@ export function keys() {
     return [];
   }
 }
+
+// Like save(), but reports whether the value was actually stored.
+export function saveChecked(key, value) {
+  try {
+    const s = storage();
+    const text = JSON.stringify(value);
+    s.setItem(PREFIX + key, text);
+    return s.getItem(PREFIX + key) === text;
+  } catch {
+    return false;
+  }
+}

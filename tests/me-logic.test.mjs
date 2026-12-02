@@ -35,6 +35,7 @@ test('recentReviews newest first, limited, cleaned', () => {
   assert.deepEqual(out.map((x) => x.week), ['2026-12-07', '2026-11-30', '2026-11-23', '2026-11-09']);
   assert.deepEqual(out[3].next3, ['x', 'y', '']);
   assert.deepEqual(recentReviews(null, 4), []);
+  assert.deepEqual(recentReviews({ junk: { wins: 'x' }, '2026-13': { wins: 'y' }, '2026-11-30': { wins: 'z' } }, 4).map((x) => x.week), ['2026-11-30']);
 });
 test('cleanGoals and cleanFavorites guard stored data', () => {
   assert.deepEqual(cleanGoals([{ id: 'a', text: 'T', done: 1 }, null, { text: 5 }, 'x']), [{ id: 'a', text: 'T', done: true }]);

@@ -53,8 +53,35 @@ test('empty and non-string input return false', () => {
   assert.equal(importAll(''), false);
   assert.equal(importAll(undefined), false);
 });
-test('odd data keys are handled', () => {
-  assert.equal(importAll(JSON.stringify({ version: 1, data: { ok: 1, '': 2 } })), true);
-  assert.equal(load('ok', null), 1);
-  assert.deepEqual(keys(), ['ok']);
+test('unknown and junk keys are ignored', () => {
+  assert.equal(importAll(JSON.stringify({ version: 1, data: { junk: 1, '': 2, __proto__x: 3, goals: [] } })), true);
+  assert.deepEqual(keys(), ['goals']);
+});
+test('null and wrong-typed values are skipped, never replacing good data', () => {
+  save('mood', { '2026-12-01': { score: 3 } });
+  save('goals', [{ id: 'a', text: 'T', done: false }]);
+  assert.equal(importAll(JSON.stringify({ version: 1, data: { mood: null, goals: { x: 1 }, money: [], newsTopic: 5 } })), true);
+  assert.deepEqual(load('mood', null), { '2026-12-01': { score: 3 } });
+  assert.deepEqual(load('goals', null), [{ id: 'a', text: 'T', done: false }]);
+  assert.deepEqual(keys().sort(), ['goals', 'mood']);
+});
+test('mood as an array is rejected', () => {
+  importAll(JSON.stringify({ version: 1, data: { mood: [1] } }));
+  assert.equal(load('mood', 'none'), 'none');
+});
+test('caches are not exported or imported', () => {
+  save('feedCache', { a: 1 }); save('weather', { a: 1 }); save('watchlistCache', { a: 1 }); save('goals', []);
+  assert.deepEqual(Object.keys(JSON.parse(exportAll()).data), ['goals']);
+  importAll(JSON.stringify({ version: 1, data: { feedCache: { b: 1 } } }));
+  assert.deepEqual(load('feedCache', null), { a: 1 });
+});
+test('export skips unparseable keys instead of writing null', () => {
+  globalThis.localStorage.setItem('toby:mood', '{bad');
+  save('goals', []);
+  assert.deepEqual(Object.keys(JSON.parse(exportAll()).data), ['goals']);
+});
+test('a failed write returns false', () => {
+  const m = makeStorage();
+  Object.defineProperty(globalThis, 'localStorage', { value: { ...m, getItem: m.getItem, key: m.key, get length() { return m.length; }, setItem() { throw new Error('quota'); } }, configurable: true, writable: true });
+  assert.equal(importAll(JSON.stringify({ version: 1, data: { goals: [] } })), false);
 });

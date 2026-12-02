@@ -18,7 +18,7 @@ async function getJson(url, cacheKey) {
 }
 
 function watchRow(w, quote) {
-  const hasQuote = quote && typeof quote.price === 'number';
+  const hasQuote = quote && Number.isFinite(quote.price);
   const change = hasQuote ? formatChange(quote.changePct) : '';
   const dir = hasQuote && quote.changePct > 0 ? 'up' : hasQuote && quote.changePct < 0 ? 'down' : '';
   return h('div', { class: 't-watch' },
