@@ -1,4 +1,4 @@
-const TABS = ["today", "create", "health", "news", "money", "me"];
+const TABS = ["today", "create", "health", "news", "me"];
 const renderers = {};
 const view = document.getElementById("view");
 const buttons = [...document.querySelectorAll("#tabs button")];
@@ -30,6 +30,12 @@ async function show(id) {
   view.scrollTop = 0;
   render(view);
   try { localStorage.setItem("toby.tab", id); } catch {}
+}
+
+// Jump to a tab from another tab, then scroll to an element id on it.
+export async function goTo(id, anchor) {
+  await show(id);
+  if (anchor) document.getElementById(anchor)?.scrollIntoView();
 }
 
 buttons.forEach((b) => b.addEventListener("click", () => show(b.dataset.tab)));

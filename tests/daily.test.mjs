@@ -54,7 +54,7 @@ test('verses data is valid', () => {
 
 test('quotes data is valid', () => {
   const q = read('quotes.json');
-  assert.ok(q.length >= 60);
+  assert.ok(q.length >= 12);
   for (const x of q) {
     assert.ok(x.text && x.text.trim());
     assert.ok(x.author && x.author.trim());

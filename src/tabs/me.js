@@ -1,7 +1,7 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
 import { h, card, empty, addRow } from '../ui.js';
-import { exportAll, importAll, restoreMessage } from '../backup.js';
+import { exportAll, importAll, restoreMessage, markBackup } from '../backup.js';
 import { weekKey, isSunday, last7, journalEntries, cleanReview, recentReviews, cleanGoals, cleanFavorites } from './me-logic.js';
 
 const today = () => dayKey(new Date());
@@ -128,6 +128,7 @@ function backupSection() {
     if (r.ok) setTimeout(() => location.reload(), 600);
   });
   const download = h('button', { text: 'Download backup', on: { click: () => {
+    markBackup();
     const url = URL.createObjectURL(new Blob([exportAll()], { type: 'application/json' }));
     const a = h('a', { href: url, download: `toby-backup-${today()}.json` });
     document.body.append(a); a.click(); a.remove();
@@ -141,8 +142,8 @@ function backupSection() {
     restore.textContent = 'Tap to confirm';
     armed = setTimeout(() => { armed = null; restore.textContent = 'Restore'; msg.textContent = ''; }, 4000);
   } } });
-  return card('Backup', h('p', { class: 't-dim t-tight', text: 'Your data lives on this phone. Download a copy now and then. Restore only replaces what is in the file; anything else stays.' }),
-    h('p', { class: 't-dim t-tight', text: "iPhone can clear this app's data if you don't open it for about a week. Download a backup now and then." }), h('div', { class: 't-row' }, download, restore), file, msg);
+  return Object.assign(card('Backup', h('p', { class: 't-dim t-tight', text: 'Your data lives on this phone. Download a copy now and then. Restore only replaces what is in the file; anything else stays.' }),
+    h('p', { class: 't-dim t-tight', text: "iPhone can clear this app's data if you don't open it for about a week. Download a backup now and then." }), h('div', { class: 't-row' }, download, restore), file, msg), { id: 'backup' });
 }
 
 export default function render(root) {

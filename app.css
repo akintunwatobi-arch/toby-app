@@ -113,11 +113,18 @@ html, body { background:radial-gradient(circle at 15% 0,#3b1d8f 0,transparent 45
   .t-card:nth-child(4) { animation-delay:.15s; } .t-card:nth-child(n+5) { animation-delay:.2s; }
 }
 
-/* Health tab, 6-tab bar */
-#tabs button { font-size:12px; padding:0 2px; }
+/* Health tab */
 .t-day { display:flex; align-items:center; gap:8px; min-height:56px; }
 .t-day span { width:40px; flex:none; color:var(--dim); font-family:Orbitron, system-ui, sans-serif; font-size:12px; }
 .t-day.now span { color:var(--accent); text-shadow:0 0 8px var(--accent); }
 .t-day input[type=text] { margin:4px 0; }
 .t-row .t-link { min-width:0; }
 .t-row input[aria-label="Meal name"] { flex:2; }
+
+/* v6: quick ideas, checklist and views, backup card */
+.t-make { flex:none; min-width:84px; background:var(--grad); color:#fff; box-shadow:0 0 14px rgba(139,92,246,.4); font-size:14px; }
+.t-details { margin-top:8px; }
+.t-details summary { display:flex; align-items:center; min-height:56px; color:var(--accent); font-weight:600; cursor:pointer; }
+.t-more .t-row input[type=text], .t-more input[type=date] { flex:1; min-width:0; }
+.today input[type=date] { height:56px; padding:0 14px; border-radius:12px; border:1px solid var(--glass-line); background:rgba(0,0,0,.25); color:var(--text); font:inherit; color-scheme:dark; }
+.t-best { color:var(--accent); font-weight:600; }

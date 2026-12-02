@@ -1,4 +1,4 @@
-import { keys, load, saveChecked } from './store.js';
+import { keys, load, save, saveChecked } from './store.js';
 
 // Every key the app saves, with the JSON type its value must have. Caches (weather, feedCache, watchlistCache) are left out.
 const TYPES = {
@@ -6,6 +6,7 @@ const TYPES = {
   top3: 'object', habitDone: 'object', mood: 'object', focus: 'object', money: 'object', reviews: 'object', favorites: 'object',
   newsTopic: 'string',
   workoutPlan: 'array', workoutLog: 'object', meals: 'object', calGoal: 'number',
+  ideas: 'array', lastBackupAt: 'string',
 };
 const typeOf = (v) => (Array.isArray(v) ? 'array' : v === null ? 'null' : typeof v);
 
@@ -37,4 +38,14 @@ export function restoreMessage(r) {
   if (r.failed > 0) return "Couldn't save everything. Some data may not be restored.";
   if (r.written === 0) return 'That backup has no data I can restore';
   return 'Restored';
+}
+
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+export function markBackup(now = new Date()) { save('lastBackupAt', now.toISOString()); }
+
+// True when there is no valid last-backup time, or it is more than 7 days old. A time in the future is treated as fresh.
+export function backupDue(last, now = new Date()) {
+  const t = typeof last === 'string' ? Date.parse(last) : NaN;
+  return Number.isNaN(t) || now.getTime() - t > WEEK_MS;
 }

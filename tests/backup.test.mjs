@@ -1,7 +1,7 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { load, save, keys } from '../src/store.js';
-import { exportAll, importAll, restoreMessage } from '../src/backup.js';
+import { exportAll, importAll, restoreMessage, markBackup, backupDue } from '../src/backup.js';
 
 function makeStorage() {
   const m = new Map();
@@ -103,4 +103,35 @@ test('restoreMessage picks the right text', () => {
   assert.equal(restoreMessage({ valid: true, ok: false, written: 0, failed: 0 }), 'That backup has no data I can restore');
   assert.equal(restoreMessage({ valid: true, ok: false, written: 2, failed: 1 }), "Couldn't save everything. Some data may not be restored.");
   assert.equal(restoreMessage({ valid: true, ok: true, written: 2, failed: 0 }), 'Restored');
+});
+
+test('ideas and lastBackupAt round trip; wrong types are rejected', () => {
+  save('ideas', [{ id: 'i', text: 'owls', date: '2026-12-01' }]);
+  markBackup(new Date('2026-12-01T10:00:00Z'));
+  const json = exportAll();
+  assert.equal(JSON.parse(json).data.lastBackupAt, '2026-12-01T10:00:00.000Z');
+  fresh();
+  assert.equal(importAll(json).ok, true);
+  assert.equal(load('lastBackupAt', null), '2026-12-01T10:00:00.000Z');
+  assert.equal(load('ideas', null).length, 1);
+  importAll(JSON.stringify({ version: 1, data: { ideas: {}, lastBackupAt: 5 } }));
+  assert.equal(load('lastBackupAt', null), '2026-12-01T10:00:00.000Z');
+  assert.equal(load('ideas', null).length, 1);
+});
+
+test('backupDue: never, junk, over 7 days, fresh, future', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  assert.equal(backupDue(null, now), true);
+  assert.equal(backupDue(undefined, now), true);
+  assert.equal(backupDue('garbage', now), true);
+  assert.equal(backupDue(5, now), true);
+  assert.equal(backupDue('2026-12-03T11:59:00Z', now), true);
+  assert.equal(backupDue('2026-12-03T12:00:00Z', now), false);
+  assert.equal(backupDue('2026-12-09T12:00:00Z', now), false);
+  assert.equal(backupDue('2027-01-01T00:00:00Z', now), false);
+});
+
+test('markBackup stores an ISO time', () => {
+  markBackup(new Date('2026-12-01T10:00:00Z'));
+  assert.equal(load('lastBackupAt', null), '2026-12-01T10:00:00.000Z');
 });
