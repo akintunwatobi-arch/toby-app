@@ -35,6 +35,12 @@ function headerSection() {
   return h('header', {}, h('h1', { text: greeting(now) }), h('p', { class: 't-dim', text: date }));
 }
 
+function askSection() {
+  const link = (href, text) => h('a', { class: 't-link', href, target: '_blank', rel: 'noopener noreferrer', text });
+  return card('Ask', h('p', { class: 't-dim t-tight', text: 'Ask anything. Opens the app in your browser.' }),
+    h('div', { class: 't-row' }, link('https://claude.ai/new', 'Claude'), link('https://chatgpt.com/', 'ChatGPT'), link('https://gemini.google.com/app', 'Gemini')));
+}
+
 function dailySection(lists) {
   const day = today();
   const v = todayVerse(day, lists.verses);
@@ -222,7 +228,7 @@ export default async function render(root) {
   slots.habits = habitsSection(ctx);
   slots.wrap = wrapSection();
   const daily = h('div');
-  box.append(headerSection(), daily, slots.weather, slots.plan, slots.tasks, slots.habits, focusSection(), moodSection(), slots.wrap);
+  box.append(headerSection(), askSection(), daily, slots.weather, slots.plan, slots.tasks, slots.habits, focusSection(), moodSection(), slots.wrap);
   watchMidnight(root, box, render);
   const lists = await loadLists();
   daily.replaceWith(dailySection(lists));

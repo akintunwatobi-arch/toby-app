@@ -1,4 +1,4 @@
-const TABS = ["today", "create", "news", "money", "me"];
+const TABS = ["today", "create", "health", "news", "money", "me"];
 const renderers = {};
 const view = document.getElementById("view");
 const buttons = [...document.querySelectorAll("#tabs button")];

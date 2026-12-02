@@ -112,3 +112,12 @@ html, body { background:radial-gradient(circle at 15% 0,#3b1d8f 0,transparent 45
   .t-card:nth-child(2) { animation-delay:.05s; } .t-card:nth-child(3) { animation-delay:.1s; }
   .t-card:nth-child(4) { animation-delay:.15s; } .t-card:nth-child(n+5) { animation-delay:.2s; }
 }
+
+/* Health tab, 6-tab bar */
+#tabs button { font-size:12px; padding:0 2px; }
+.t-day { display:flex; align-items:center; gap:8px; min-height:56px; }
+.t-day span { width:40px; flex:none; color:var(--dim); font-family:Orbitron, system-ui, sans-serif; font-size:12px; }
+.t-day.now span { color:var(--accent); text-shadow:0 0 8px var(--accent); }
+.t-day input[type=text] { margin:4px 0; }
+.t-row .t-link { min-width:0; }
+.t-row input[aria-label="Meal name"] { flex:2; }
