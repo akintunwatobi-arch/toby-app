@@ -90,8 +90,13 @@ export function parseQuote(json) {
 // Keep old data for any topic/quotes that came back empty.
 export function mergeWithPrevious(prev, next) {
   const news = {};
-  for (const t of Object.keys(next.news)) news[t] = next.news[t].length ? next.news[t] : prev?.news?.[t] || [];
-  return { ...next, news, quotes: next.quotes.length ? next.quotes : prev?.quotes || [] };
+  for (const t of Object.keys(next.news)) news[t] = next.news[t].length ? next.news[t] : Array.isArray(prev?.news?.[t]) ? prev.news[t] : [];
+  return { ...next, news, quotes: next.quotes.length ? next.quotes : Array.isArray(prev?.quotes) ? prev.quotes : [] };
+}
+
+// Missing or corrupt file -> null.
+export async function readPreviousFeed(file) {
+  try { return JSON.parse(await readFile(file, 'utf8')); } catch { return null; }
 }
 
 export const isEmptyFeed = (f) => !f.quotes.length && Object.values(f.news).every((v) => !v.length);
@@ -121,7 +126,7 @@ async function main() {
   const watchlist = JSON.parse(await readFile(path.join(root, 'data/watchlist.json'), 'utf8'));
   const [news, quotes] = await Promise.all([collectNews(SOURCES, getText, onFail), collectQuotes(watchlist, getText, onFail)]);
   const file = path.join(root, 'data/feed.json');
-  const prev = await readFile(file, 'utf8').then(JSON.parse, () => null);
+  const prev = await readPreviousFeed(file);
   const fresh = { updated: new Date().toISOString(), news, quotes };
   if (isEmptyFeed(fresh)) { console.error('Every source failed; keeping old feed.'); process.exitCode = 1; return; }
   const feed = mergeWithPrevious(prev, fresh);

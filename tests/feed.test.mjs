@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseFeed, dedupe, collectNews, parseQuote, mergeWithPrevious, isEmptyFeed, feedChanged } from '../scripts/build-feed.mjs';
+import { writeFile, mkdtemp } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { parseFeed, dedupe, collectNews, parseQuote, mergeWithPrevious, isEmptyFeed, feedChanged, readPreviousFeed } from '../scripts/build-feed.mjs';
 
 const RSS = `<?xml version="1.0"?><rss><channel><title>x</title>
 <item><title><![CDATA[Nike & Jordan drop &amp; more - Sneaker Site]]></title><link>https://a.test/1</link>
@@ -82,4 +85,19 @@ test('feedChanged ignores the updated timestamp', () => {
   assert.equal(feedChanged(a, { ...a, updated: '2' }), false);
   assert.equal(feedChanged(a, { ...a, news: { a: [it('y')] } }), true);
   assert.equal(feedChanged(null, a), true);
+});
+
+test('readPreviousFeed: missing -> null, corrupt -> null, valid -> object', async () => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'feed-'));
+  assert.equal(await readPreviousFeed(path.join(dir, 'nope.json')), null);
+  await writeFile(path.join(dir, 'bad.json'), '{"news": {');
+  assert.equal(await readPreviousFeed(path.join(dir, 'bad.json')), null);
+  await writeFile(path.join(dir, 'ok.json'), '{"quotes":[]}');
+  assert.deepEqual(await readPreviousFeed(path.join(dir, 'ok.json')), { quotes: [] });
+});
+test('mergeWithPrevious ignores non-array previous values', () => {
+  const next = { news: { a: [] }, quotes: [] };
+  const m = mergeWithPrevious({ news: { a: 'oops' }, quotes: {} }, next);
+  assert.deepEqual(m.news.a, []);
+  assert.deepEqual(m.quotes, []);
 });
