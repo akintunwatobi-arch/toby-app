@@ -1,5 +1,5 @@
-// Cache-first for the app shell; network-first (cache fallback) for data/feed.json.
-const CACHE = "toby-v1";
+// Stale-while-revalidate for the app shell; network-first (cache fallback) for data/feed.json.
+const CACHE = "toby-v2"; // bump on release
 const SHELL = ["./", "index.html", "app.css", "manifest.webmanifest", "src/app.js",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
@@ -18,16 +18,18 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  const put = (res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return res; };
   if (url.pathname.endsWith("/data/feed.json")) {
-    e.respondWith(
-      fetch(req).then((res) => {
-        if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
-        return res;
-      }).catch(() => caches.match(req)));
+    // Network first. The cached fallback is marked so the page can show "offline".
+    e.respondWith(fetch(req).then(put).catch(() => caches.match(req).then((hit) => hit
+      ? new Response(hit.body, { status: 200, headers: { "content-type": hit.headers.get("content-type") || "application/json", "x-toby-offline": "1" } })
+      : Response.error())));
     return;
   }
-  e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
-    return res;
-  })));
+  // Cached copy now, refreshed in the background for next time.
+  e.respondWith(caches.match(req).then((hit) => {
+    const net = fetch(req).then(put).catch(() => null);
+    if (hit) { e.waitUntil(net); return hit; }
+    return net.then((r) => r || Response.error());
+  }));
 });

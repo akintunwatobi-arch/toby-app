@@ -1,13 +1,14 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
 import { h, card, empty, addRow } from '../ui.js';
+import { asArray, isObj } from '../guards.js';
 import { STEPS, nextStep, progress, sortVideos, toggleStep, newVideo } from './create-logic.js';
 
 const PLATFORMS = [['youtube', 'YouTube'], ['tiktok', 'TikTok'], ['both', 'Both']];
 const PLATFORM_NAME = Object.fromEntries(PLATFORMS);
-const PC_FOLDERS = [String.raw`C:\Users\akint\OneDrive\Desktop\Automation`, String.raw`C:\Users\akint\OneDrive\Desktop\Clipping`];
+const PC_FOLDERS = [String.raw`Desktop\Automation`, String.raw`Desktop\Clipping`];
 
-const getVideos = () => load('videos', []);
+const getVideos = () => asArray(load('videos', []), (v) => isObj(v) && isObj(v.steps) && typeof v.id === 'string' && typeof v.title === 'string' && typeof v.created === 'string');
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
 
 function videoCard(v, redraw) {

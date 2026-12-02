@@ -9,18 +9,26 @@ function placeholder(id) {
   return (root) => { root.innerHTML = `<h1>${id[0].toUpperCase() + id.slice(1)}</h1>`; };
 }
 
+const failed = new Set();
+// Returns the renderer. A failed import is NOT registered, so the next visit retries.
 async function load(id) {
-  if (renderers[id]) return;
-  try { registerTab(id, (await import(`./tabs/${id}.js`)).default); }
-  catch { registerTab(id, placeholder(id)); }
+  if (renderers[id]) return renderers[id];
+  // A failed import stays failed in the browser's module map, so retries use a fresh URL.
+  const retry = failed.has(id) ? `?r=${Date.now()}` : "";
+  try { registerTab(id, (await import(`./tabs/${id}.js${retry}`)).default); }
+  catch (e) { console.error(e); failed.add(id); return placeholder(id); }
+  return renderers[id];
 }
 
+let cur;
 async function show(id) {
-  await load(id);
+  cur = id;
+  const render = await load(id);
+  if (cur !== id) return;
   buttons.forEach((b) => b.classList.toggle("on", b.dataset.tab === id));
   view.innerHTML = "";
   view.scrollTop = 0;
-  renderers[id](view);
+  render(view);
   try { localStorage.setItem("toby.tab", id); } catch {}
 }
 

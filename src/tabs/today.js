@@ -3,6 +3,7 @@ import { dayKey, greeting } from '../dates.js';
 import { todayVerse, todayQuote, loadLists } from '../daily.js';
 import { fetchNow } from '../weather.js';
 import { h, card, empty, addRow } from '../ui.js';
+import { asArray, asObject, isObj } from '../guards.js';
 import { dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone, pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
 
 const FOCUS_MS = 25 * 60 * 1000;
@@ -12,16 +13,19 @@ const today = () => dayKey(new Date());
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
 
 // ---- tasks (shared state) ----
-const getTasks = () => load('tasks', []);
+const getTasks = () => asArray(load('tasks', []), (t) => isObj(t) && typeof t.id === 'string' && typeof t.text === 'string');
+const getHabitDone = () => Object.fromEntries(Object.entries(asObject(load('habitDone', {}))).filter(([, v]) => Array.isArray(v)));
+const getTop3 = () => { const t = load('top3', null); return isObj(t) && Array.isArray(t.ids) ? t : null; };
+const getMood = () => asObject(load('mood', {}));
 function addTask(text) { save('tasks', [...getTasks(), { id: newId(), text, done: false, day: today() }]); }
 function toggleTask(id) { save('tasks', getTasks().map((t) => (t.id === id ? { ...t, done: !t.done } : t))); }
 function deleteTask(id) {
   save('tasks', getTasks().filter((t) => t.id !== id));
-  save('top3', dropTaskFromTop3(load('top3', null), id));
+  save('top3', dropTaskFromTop3(getTop3(), id));
 }
 function deleteHabit(id) {
   save('habits', getHabits().filter((x) => x.id !== id));
-  save('habitDone', dropHabitFromDone(load('habitDone', {}), id));
+  save('habitDone', dropHabitFromDone(getHabitDone(), id));
 }
 
 // ---- sections: each returns an element and redraws itself via ctx.refresh ----
@@ -73,7 +77,7 @@ function planPanel(ctx) {
 
 function planSection(ctx) {
   const wrap = card('Morning plan');
-  const top = load('top3', null);
+  const top = getTop3();
   const tasks = getTasks();
   const ids = top && top.day === today() ? top.ids : [];
   const pinned = ids.map((id) => tasks.find((t) => t.id === id)).filter(Boolean);
@@ -103,13 +107,13 @@ function tasksSection(ctx) {
 }
 
 function getHabits() {
-  let hs = load('habits', null);
-  if (!hs) { hs = defaultHabits(); save('habits', hs); }
-  return hs;
+  const raw = load('habits', null);
+  if (!Array.isArray(raw)) { const hs = defaultHabits(); save('habits', hs); return hs; }
+  return asArray(raw, (x) => isObj(x) && typeof x.id === 'string' && typeof x.name === 'string' && typeof x.when === 'string');
 }
 
 function toggleHabit(id) {
-  const hd = load('habitDone', {});
+  const hd = getHabitDone();
   const set = new Set(hd[today()] || []);
   set.has(id) ? set.delete(id) : set.add(id);
   save('habitDone', { ...hd, [today()]: [...set] });
@@ -127,7 +131,7 @@ function habitRow(ctx, hb, hd) {
 
 function habitsSection(ctx) {
   const hs = getHabits();
-  const hd = load('habitDone', {});
+  const hd = getHabitDone();
   const group = (when, title) => {
     const mine = hs.filter((x) => x.when === when);
     return h('div', {}, h('h3', { text: title }), ...(mine.length ? mine.map((x) => habitRow(ctx, x, hd)) : [empty('None yet.')]));
@@ -161,9 +165,9 @@ function focusSection() {
 }
 
 function moodSection() {
-  const mood = load('mood', {});
+  const mood = getMood();
   const cur = mood[today()] || {};
-  const set = (patch) => save('mood', { ...load('mood', {}), [today()]: { ...(load('mood', {})[today()] || {}), ...patch } });
+  const set = (patch) => save('mood', { ...getMood(), [today()]: { ...(getMood()[today()] || {}), ...patch } });
   const btns = MOODS.map((e, i) => h('button', { class: 't-mood' + (cur.score === i + 1 ? ' on' : ''), text: e, 'aria-label': `Mood ${i + 1} of 5`,
     on: { click: () => { set({ score: i + 1 }); btns.forEach((b, j) => b.classList.toggle('on', i === j)); } } }));
   const note = h('input', { type: 'text', placeholder: 'One line about today', value: cur.note || '', 'aria-label': 'One line about today' });
@@ -174,7 +178,7 @@ function moodSection() {
 function wrapSection() {
   const out = h('div');
   const show = () => {
-    const s = summary({ tasks: getTasks(), habits: getHabits(), habitDone: load('habitDone', {}), mood: load('mood', {}), day: today() });
+    const s = summary({ tasks: getTasks(), habits: getHabits(), habitDone: getHabitDone(), mood: getMood(), day: today() });
     out.replaceChildren(
       h('p', { text: `Tasks done: ${s.tasksDone} of ${s.tasksTotal}` }),
       h('p', { text: `Habits done: ${s.habitsDone} of ${s.habitsTotal}` }),

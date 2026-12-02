@@ -11,7 +11,7 @@ async function getFeed() {
     const feed = await r.json();
     if (!feed || typeof feed !== 'object') throw new Error('bad feed');
     save('feedCache', feed);
-    return { feed, offline: false };
+    return { feed, offline: r.headers.get('x-toby-offline') === '1' };
   } catch {
     const cached = load('feedCache', null);
     return cached && typeof cached === 'object' ? { feed: cached, offline: true } : { feed: null, offline: true };

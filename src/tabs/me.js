@@ -141,7 +141,8 @@ function backupSection() {
     restore.textContent = 'Tap to confirm';
     armed = setTimeout(() => { armed = null; restore.textContent = 'Restore'; msg.textContent = ''; }, 4000);
   } } });
-  return card('Backup', h('p', { class: 't-dim t-tight', text: 'Your data lives on this phone. Download a copy now and then. Restore only replaces what is in the file; anything else stays.' }), h('div', { class: 't-row' }, download, restore), file, msg);
+  return card('Backup', h('p', { class: 't-dim t-tight', text: 'Your data lives on this phone. Download a copy now and then. Restore only replaces what is in the file; anything else stays.' }),
+    h('p', { class: 't-dim t-tight', text: "iPhone can clear this app's data if you don't open it for about a week. Download a backup now and then." }), h('div', { class: 't-row' }, download, restore), file, msg);
 }
 
 export default function render(root) {

@@ -25,8 +25,8 @@ afterEach(() => {
 });
 
 test('save then load round-trips a value', () => {
-  save('tasks', [{ id: 1, title: 'pack shoes' }]);
-  assert.deepEqual(load('tasks', []), [{ id: 1, title: 'pack shoes' }]);
+  save('tasks', [{ id: 1, title: 'water plants' }]);
+  assert.deepEqual(load('tasks', []), [{ id: 1, title: 'water plants' }]);
 });
 
 test('load returns fallback when key is missing', () => {
