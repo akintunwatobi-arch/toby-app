@@ -1,0 +1,14 @@
+{
+  "label": "Watchlist, not advice",
+  "items": [
+    { "symbol": "VOO", "name": "Vanguard S&P 500 ETF", "why": "A fund that holds the 500 largest US companies, tracking the S&P 500 index." },
+    { "symbol": "VTI", "name": "Vanguard Total Stock Market ETF", "why": "A fund that holds thousands of US companies of all sizes in one ticker." },
+    { "symbol": "QQQ", "name": "Invesco QQQ Trust", "why": "A fund tracking the Nasdaq-100, which leans heavily toward tech companies." },
+    { "symbol": "NKE", "name": "Nike", "why": "Makes Nike, Jordan and Converse shoes and clothing, so it connects to sneaker culture." },
+    { "symbol": "AAPL", "name": "Apple", "why": "Makes the iPhone, Mac and Apple Watch, plus services like the App Store." },
+    { "symbol": "NVDA", "name": "NVIDIA", "why": "Designs the graphics chips used in gaming PCs and in AI computing." },
+    { "symbol": "MSFT", "name": "Microsoft", "why": "Makes Windows, Office, Xbox and the Azure cloud, and owns LinkedIn and Minecraft." },
+    { "symbol": "GOOGL", "name": "Alphabet (Google)", "why": "Parent company of Google Search, YouTube and Android." },
+    { "symbol": "RBLX", "name": "Roblox", "why": "Runs the Roblox platform where players and creators make and sell games and items." }
+  ]
+}
