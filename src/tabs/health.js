@@ -1,6 +1,6 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
-import { h, card, empty, addRow } from '../ui.js';
+import { h, card, empty, addRow, hero } from '../ui.js';
 import { mealCards } from './health-meals.js';
 import { setWorkoutDone, syncWorkout } from '../workout-sync.js';
 import { DAY_NAMES, dayIndex, cleanPlan, planFor, cleanLog, logEntries, workoutStreak, isDefaultPlan } from './health-logic.js';
@@ -47,5 +47,8 @@ function workoutCard() {
 
 export default function render(root) {
   syncWorkout();
-  root.append(h('div', { class: 'today' }, h('h1', { text: 'Health' }), mealCards(workoutCard())));
+  const day = today();
+  const n = workoutStreak(getLog(), day);
+  root.append(h('div', { class: 'today' }, h('h1', { text: 'Health' }),
+    hero('Today', planFor(getPlan(), day) || 'Rest', n > 0 ? `${n} day workout streak` : 'No workout streak yet'), mealCards(workoutCard())));
 }

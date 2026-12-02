@@ -1,6 +1,6 @@
 // Stale-while-revalidate for the app shell; network-first (cache fallback) for data/feed.json.
-const CACHE = "toby-v10"; // bump on release
-const SHELL = ["./", "index.html", "app.css", "data/meals.json", "data/prices.json", "manifest.webmanifest", "src/app.js",
+const CACHE = "toby-v11"; // bump on release
+const SHELL = ["./", "index.html", "app.css", "calendar.css", "data/meals.json", "data/prices.json", "manifest.webmanifest", "src/app.js",
   "fonts/orbitron.woff2", "fonts/exo2.woff2", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {

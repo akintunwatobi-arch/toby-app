@@ -10,6 +10,8 @@ export function h(tag, props = {}, ...kids) {
 }
 
 export const empty = (msg) => h('p', { class: 't-empty', text: msg });
+// Red gradient hero card (same look as Today's "Next up").
+export const hero = (tag, title, sub) => h('section', { class: 'td-hero td-solo' }, h('span', { class: 'td-tag', text: tag }), h('h2', { text: title }), h('p', { text: sub }));
 export const card = (title, ...kids) => h('section', { class: 't-card' }, title && h('h2', { text: title }), ...kids);
 
 export function addRow(placeholder, label, onAdd) {

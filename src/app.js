@@ -1,6 +1,6 @@
 import { markFirstUse } from "./backup.js";
 
-const TABS = ["today", "create", "health", "news", "me"];
+const TABS = ["today", "calendar", "create", "health", "news", "me"];
 const renderers = {};
 const view = document.getElementById("view");
 const buttons = [...document.querySelectorAll("#tabs button")];

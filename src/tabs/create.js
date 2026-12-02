@@ -1,6 +1,6 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
-import { h, card, empty, addRow } from '../ui.js';
+import { h, card, empty, addRow, hero } from '../ui.js';
 import { asArray, isObj } from '../guards.js';
 import { STEPS, CHECKS, VIEW_PLATFORMS, nextStep, progress, sortVideos, toggleStep, newVideo, toggleCheck, checkProgress,
   parseViews, addViews, viewsByPlatform, totalViews, bestVideo, addIdea, removeIdea, latestIdeas, videoFromIdea } from './create-logic.js';
@@ -83,7 +83,7 @@ function listSection() {
     const vids = sortVideos(all);
     const best = bestVideo(all);
     box.replaceChildren(
-      best && h('p', { class: 't-dim t-tight t-best', text: `Best so far: ${best.title} (${fmt(totalViews(best))} views)` }),
+      ...(best ? [h('p', { class: 't-dim t-tight t-best', text: `Best so far: ${best.title} (${fmt(totalViews(best))} views)` })] : []),
       ...(vids.length ? vids.map((v) => videoCard(v, draw)) : [card(null, empty('No videos yet. Add your first idea above.'))]));
   };
   draw();
@@ -129,5 +129,8 @@ export default function render(root) {
     save('videos', [...getVideos(), newVideo(title, platform, today(), newId())]);
     list.draw();
   });
-  root.append(h('div', { class: 'today' }, h('h1', { text: 'Create' }), ideas, add, list.box, linksSection()));
+  const lead = sortVideos(getVideos())[0];
+  const step = lead && nextStep(lead);
+  root.append(h('div', { class: 'today' }, h('h1', { text: 'Create' }),
+    step ? hero('In progress', lead.title, `Next: ${step.label}`) : hero('Create', 'Pick your next video', 'Add an idea below and turn it into a video.'), ideas, add, list.box, linksSection()));
 }

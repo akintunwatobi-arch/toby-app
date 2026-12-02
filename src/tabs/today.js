@@ -7,7 +7,10 @@ import { asArray, asObject, isObj } from '../guards.js';
 import { backupDue, backupData } from '../backup.js';
 import { syncWorkout, habitToggled } from '../workout-sync.js';
 import { goTo } from '../app.js';
-import { dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone, pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
+import { cleanLog, workoutStreak, cleanMeals, dayTotal, shift } from './health-logic.js';
+import { cleanProfile, cleanGoal, resolveTarget, cleanBudget, cleanMealPlan, cleanOverrides, cleanLibrary } from './meals-logic.js';
+import { cleanPriceTable, cleanPriceOverrides, effectivePrices, applyPrices } from './prices-logic.js';
+import { nextUp, weekDots, sparkPoints, workoutTrend, calLeft, moneyLeft, dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone, pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
 
 const FOCUS_MS = 25 * 60 * 1000;
 const MOODS = ['😞', '😕', '😐', '🙂', '😄'];
@@ -32,10 +35,42 @@ function deleteHabit(id) {
 }
 
 // ---- sections: each returns an element and redraws itself via ctx.refresh ----
-function headerSection(wx) {
+const TZ = 'America/Indiana/Indianapolis';
+const getLog = () => cleanLog(load('workoutLog', {}));
+const fmt = (n) => n.toLocaleString('en-US');
+// Trusted static markup only (numbers we computed), so innerHTML is safe here.
+const svg = (markup) => { const t = document.createElement('template'); t.innerHTML = markup; return t.content.firstElementChild; };
+const WX_ICON = [[/thunder/i, '⛈️'], [/snow/i, '❄️'], [/rain|drizzle|shower/i, '🌧️'], [/fog/i, '🌫️'], [/overcast/i, '☁️'], [/partly/i, '⛅'], [/mostly/i, '🌤️'], [/clear/i, '☀️']];
+
+// One line chip like "38°F  Cloudy · Indianapolis".
+function weatherChip(w) {
+  if (!w) return h('div', { class: 'td-wx' }, h('span', { text: 'No weather yet. It loads when you are online.' }));
+  const icon = (WX_ICON.find(([re]) => re.test(w.summary)) || [0, '🌡️'])[1];
+  return h('div', { class: 'td-wx' }, h('span', { class: 'td-wxi', text: icon }), h('b', { text: `${w.tempF}°F` }),
+    h('span', { text: `${w.summary} · Indianapolis${w.rainSoon ? ' · rain soon' : ''}${w.stale ? ' · offline' : ''}` }));
+}
+
+function panel(title, quote, cite) {
+  return h('div', { class: 'td-vq' }, h('h3', { text: title }), h('p', { text: quote }), h('span', { text: cite }));
+}
+
+// One glass header: greeting, date, streak, weather, plus the verse and quote of the day.
+function headSection(st, ctx) {
   const now = new Date();
-  const date = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'America/Indiana/Indianapolis' });
-  return h('header', {}, h('h1', { text: greeting(now) }), h('p', { class: 't-dim', text: date }), wx);
+  const [hi, name = ''] = greeting(now).split(', ');
+  const date = now.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: TZ });
+  const day = today();
+  const n = workoutStreak(getLog(), day);
+  const v = st.lists && todayVerse(day, st.lists.verses);
+  const q = st.lists && todayQuote(day, st.lists.quotes);
+  const panels = !st.lists ? [panel('Verse of the day', 'Loading…', '')]
+    : (!v && !q) ? [panel('Daily', 'Your verse and quote show up here.', '')]
+      : [v && panel('Verse of the day', `“${v.text}”`, v.ref), q && panel('Quote', `“${q.text}”`, q.author)];
+  return h('header', { class: 'glass td-top' + (ctx.still ? ' still' : ' rise') },
+    h('div', { class: 'td-tl' },
+      h('div', { class: 'td-row1' }, h('h1', { class: 'hi' }, `${hi}, `, h('br'), name), h('div', { class: 'td-pill', text: n > 0 ? `🔥 ${n} day streak` : '🔥 No streak yet' })),
+      h('p', { class: 'td-sub', text: date }), weatherChip(st.w)),
+    h('div', { class: 'td-tr' }, ...panels));
 }
 
 function askSection() {
@@ -51,21 +86,81 @@ function backupSection() {
     h('button', { class: 't-primary', text: 'Go to backup', on: { click: () => goTo('me', 'backup') } }));
 }
 
-function dailySection(lists) {
-  const day = today();
-  const v = todayVerse(day, lists.verses);
-  const q = todayQuote(day, lists.quotes);
-  if (!v && !q) return h('section', { class: 't-card t-compact' }, h('h2', { text: 'Daily' }), empty('Your verse and quote show up here.'));
-  return h('section', { class: 't-card t-compact' }, h('h2', { text: 'Daily' }),
-    v && h('blockquote', { text: `"${v.text}"` }, h('cite', { text: ` ${v.ref}` })),
-    v && q && h('hr', { class: 't-div' }),
-    q && h('blockquote', { text: `"${q.text}"` }, h('cite', { text: ` ${q.author}` })));
+async function loadReminders() {
+  try { const m = await import('./calendar-logic.js'); return asArray(m.dueReminders(m.loadEvents(), new Date())); } catch { return []; }
 }
 
-// One line under the date, like "37°F · Clear sky".
-function weatherSection(w) {
-  if (!w) return h('p', { class: 't-wx', text: 'No weather yet. It loads when you are online.' });
-  return h('p', { class: 't-wx', text: `${w.tempF}°F · ${w.summary}${w.rainSoon ? ' · rain soon' : ''}${w.stale ? ' · offline' : ''}` });
+// Meal library with prices applied, same as the Health budget card, so "money left" matches it.
+async function loadMoneyLib() {
+  try {
+    const [m, p] = await Promise.all([fetch('data/meals.json').then((r) => (r.ok ? r.json() : [])), fetch('data/prices.json').then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+    const lib = cleanLibrary(m);
+    return lib.length ? applyPrices(lib, effectivePrices(cleanPriceTable(p), cleanPriceOverrides(load('priceOverrides', {})))) : [];
+  } catch { return []; }
+}
+
+function bannerSection(st) {
+  if (!st.reminders.length) return h('div', { hidden: '' });
+  return h('section', { class: 'glass td-banner' }, h('b', { text: 'Reminders' }),
+    ...st.reminders.map((r) => h('span', { text: `${r.title} ${r.when}${r.when === 'today' && r.time ? ' ' + r.time : ''}` })));
+}
+
+function heroSection(ctx, st, focus) {
+  const day = today();
+  const tasks = getTasks();
+  const nx = nextUp({ tasks, top3: getTop3(), day });
+  const s = summary({ tasks, habits: getHabits(), habitDone: getHabitDone(), mood: getMood(), day });
+  const off = Math.round(157 * (1 - (s.habitsTotal ? s.habitsDone / s.habitsTotal : 0)));
+  const go = h('button', { class: 'td-go', text: 'Start 25-min focus', on: { click: () => { focus.start(); focus.scrollIntoView({ block: 'center', behavior: 'smooth' }); } } });
+  const evs = [...st.reminders.filter((r) => r.when === 'today').map((r) => ({ b: r.time || 'Today', t: r.title })),
+    ...openToday(tasks, day).map((t) => ({ b: 'To do', t: t.text }))].slice(0, 2);
+  const month = new Date().toLocaleDateString('en-US', { month: 'long', timeZone: TZ });
+  return h('div', { class: 'td-grid' + (ctx.still ? ' still' : ' rise'), style: 'animation-delay:.08s' },
+    h('div', { class: 'td-hero' }, h('span', { class: 'td-tag', text: 'Next up' }), h('h2', { text: nx.text }), h('p', { text: nx.sub }),
+      h('div', { class: 'td-ringbox' }, svg(`<svg class="td-ring" viewBox="0 0 60 60" style="--off:${off}"><circle class="bg" cx="30" cy="30" r="25"/><circle class="fg" cx="30" cy="30" r="25"/></svg>`),
+        h('div', { class: 'td-rt' }, h('b', { text: `${s.habitsDone} / ${s.habitsTotal}` }), 'habits done')),
+      go),
+    h('div', { class: 'glass td-date' }, h('div', { class: 'n', text: String(Number(day.slice(8))) }), h('div', { class: 'm', text: `${month} · today` }),
+      ...evs.map((e) => h('div', { class: 'td-ev' }, h('b', { text: e.b }), e.t))));
+}
+
+// Four stat tiles from real data. A tile with nothing to show gets the dashed "set it" state.
+function tilesSection(ctx, st) {
+  const day = today();
+  const log = getLog();
+  const trend = workoutTrend(log, day);
+  const emptyTile = (title, hint) => h('div', { class: 'glass td-tile empty', role: 'button', tabindex: '0', 'aria-label': title, on: { click: () => goTo('health') } },
+    h('div', { class: 'big sg', text: title }), h('div', { class: 'lbl', text: hint }));
+  const barTile = (big, lbl, pct) => h('div', { class: 'glass td-tile' }, h('div', { class: 'big', text: big }), h('div', { class: 'lbl', text: lbl }),
+    pct === null ? null : h('div', { class: 'td-bar' }, h('i', { style: `--w:${pct}%` })));
+
+  const streakTile = h('div', { class: 'glass td-tile solid' }, h('span', { class: 'td-badge', text: `${trend[trend.length - 1]} in 7 days` }),
+    h('div', { class: 'big', text: String(workoutStreak(log, day)) }), h('div', { class: 'lbl', text: 'Workout streak' }),
+    svg(`<svg viewBox="0 0 100 22"><polyline points="${sparkPoints(trend)}" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>`));
+
+  const target = resolveTarget({ profile: load('profile', null), goal: cleanGoal(load('goal', null)) || 'moderate', calGoal: load('calGoal', null) });
+  const cl = target ? calLeft(target.kcal, dayTotal(cleanMeals(load('meals', {})), day)) : null;
+  const calTile = cl ? barTile(fmt(cl.over > 0 ? -cl.over : cl.left), cl.over > 0 ? 'Calories over' : 'Calories left', cl.pct) : emptyTile('Set goal', 'Shows calories left once set');
+
+  const tasks = getTasks();
+  const s = summary({ tasks, habits: [], habitDone: {}, mood: {}, day });
+  const taskTile = barTile(String(tasks.filter((t) => !t.done).length), 'Tasks open', s.tasksTotal ? Math.round((s.tasksDone / s.tasksTotal) * 100) : null);
+
+  const budget = cleanBudget(load('weeklyBudget', null));
+  const days = Array.from({ length: 7 }, (_, i) => shift(day, i));
+  const m = budget === null ? null : moneyLeft({ budget, plan: cleanMealPlan(load('mealPlan', {})), lib: st.lib, over: cleanOverrides(load('mealCostOverrides', {})), days });
+  const moneyTile = m ? barTile(`${m.over > 0 ? '-' : ''}$${Math.round(m.over > 0 ? m.over : m.left)}`, m.over > 0 ? 'Over budget' : 'Money left this week', m.pct) : emptyTile('Set budget', 'Shows money left once set');
+
+  return h('div', { class: 'td-tiles' + (ctx.still ? ' still' : ' rise'), style: 'animation-delay:.16s' }, streakTile, calTile, taskTile, moneyTile);
+}
+
+// Mon..Sun with a red dot on days a workout was logged. (No "posted video" dot: videos store no posted date.)
+function weekSection() {
+  const days = weekDots({ today: today(), workoutLog: load('workoutLog', {}) });
+  return h('section', { class: 't-card' }, h('h2', { text: 'This week' }),
+    h('div', { class: 'td-week' }, ...days.map((d) => h('div', { class: d.isToday ? 'now' : '' }, h('small', { text: d.label }), String(d.date),
+      h('span', { class: 'td-dots' }, d.workout ? h('i', { class: 'td-dot' }) : null)))),
+    h('p', { class: 'td-legend' }, h('i', { class: 'td-dot' }), 'Workout done'));
 }
 
 function planPanel(ctx) {
@@ -116,7 +211,8 @@ function taskRow(ctx, t) {
 
 function tasksSection(ctx) {
   const tasks = sortTasks(getTasks().filter((t) => !t.done || t.day === today()));
-  return card('Tasks',
+  const done = tasks.filter((t) => t.done).length;
+  return h('section', { class: 't-card' }, h('h2', {}, 'Tasks', h('span', { class: 'td-cnt', text: `${done} of ${tasks.length} done` })),
     addRow('Add a task (e.g. water plants)', 'Add', (v) => { addTask(v); ctx.refresh('tasks', 'plan', 'wrap'); }),
     tasks.length ? h('div', {}, ...tasks.map((t) => taskRow(ctx, t))) : empty('No tasks yet. Add your first one above.'));
 }
@@ -175,9 +271,9 @@ function focusSection() {
   const reset = () => { stop(); st.endAt = 0; st.left = FOCUS_MS; persist(); tick(); };
   if (st.endAt) run();
   tick();
-  return card('Focus (25 min)', view, h('div', { class: 't-row' },
+  return Object.assign(card('Focus (25 min)', view, h('div', { class: 't-row' },
     h('button', { text: 'Start', on: { click: start } }), h('button', { text: 'Pause', on: { click: pause } }),
-    h('button', { text: 'Reset', on: { click: reset } })));
+    h('button', { text: 'Reset', on: { click: reset } }))), { start });
 }
 
 function moodSection() {
@@ -219,31 +315,34 @@ function watchMidnight(root, box, render) {
 
 export default async function render(root) {
   const slots = {};
+  const st = { w: load('weather', null), lists: null, reminders: [], lib: [] };
   syncWorkout();
-  const make = { plan: planSection, tasks: tasksSection, habits: habitsSection };
-  const ctx = {
-    refresh(...names) {
-      for (const n of names) {
-        if (n === 'wrap') { if (slots.wrap.out.childNodes.length) slots.wrap.show(); continue; }
-        const next = make[n](ctx);
-        slots[n].replaceWith(next);
-        slots[n] = next;
-      }
-    },
+  const focus = focusSection();
+  const ctx = { still: false };
+  const make = {
+    head: () => headSection(st, ctx), banner: () => bannerSection(st), hero: () => heroSection(ctx, st, focus), tiles: () => tilesSection(ctx, st),
+    week: weekSection, plan: () => planSection(ctx), tasks: () => tasksSection(ctx), habits: () => habitsSection(ctx),
   };
-  const box = h('div', { class: 'today' });
+  const swap = (n) => { const next = make[n](); slots[n].replaceWith(next); slots[n] = next; };
+  // Anything that changes tasks or habits also updates the hero, stat tiles and week strip.
+  ctx.refresh = (...names) => {
+    const all = new Set([...names, 'hero', 'tiles', 'week']);
+    if (names.includes('habits')) all.add('head');
+    for (const n of all) {
+      if (n === 'wrap') { if (slots.wrap.out.childNodes.length) slots.wrap.show(); continue; }
+      swap(n);
+    }
+  };
+  const box = h('div', { class: 'today today-view' });
   root.append(box);
-  slots.weather = weatherSection(load('weather', null));
-  slots.plan = planSection(ctx);
-  slots.tasks = tasksSection(ctx);
-  slots.habits = habitsSection(ctx);
+  for (const n of Object.keys(make)) slots[n] = make[n]();
   slots.wrap = wrapSection();
-  const daily = h('div');
-  box.append(headerSection(slots.weather), daily, slots.plan, slots.tasks, slots.habits, askSection(), focusSection(), moodSection(), slots.wrap, backupSection());
+  box.append(slots.head, slots.banner, slots.hero, slots.tiles, slots.week, slots.tasks, slots.plan, slots.habits, focus, moodSection(), askSection(), slots.wrap, backupSection());
+  ctx.still = true; // entrance animations play once, not on every redraw
   watchMidnight(root, box, render);
-  const lists = await loadLists();
-  daily.replaceWith(dailySection(lists));
-  const w = await fetchNow();
-  const nw = weatherSection(w);
-  slots.weather.replaceWith(nw);
+  const later = (p, fn) => p.then((v) => { if (box.isConnected) fn(v); });
+  later(loadLists(), (l) => { st.lists = l; swap('head'); });
+  later(fetchNow(), (w) => { st.w = w; swap('head'); });
+  later(loadReminders(), (r) => { st.reminders = r; swap('banner'); swap('hero'); });
+  later(loadMoneyLib(), (l) => { st.lib = l; swap('tiles'); });
 }

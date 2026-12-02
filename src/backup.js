@@ -1,4 +1,5 @@
 import { keys, load, save, saveChecked } from './store.js';
+import { cleanEvent } from './tabs/calendar-logic.js';
 
 // Every key the app saves, with the JSON type its value must have. Caches (weather, feedCache, watchlistCache) are left out.
 const TYPES = {
@@ -7,7 +8,7 @@ const TYPES = {
   newsTopic: 'string',
   workoutPlan: 'array', workoutLog: 'object', meals: 'object', calGoal: 'number',
   profile: 'object', goal: 'string', weeklyBudget: 'number', mealPlan: 'object', mealCostOverrides: 'object', priceOverrides: 'object',
-  ideas: 'array', lastBackupAt: 'string', firstUsedAt: 'string',
+  ideas: 'array', events: 'array', lastBackupAt: 'string', firstUsedAt: 'string',
 };
 const typeOf = (v) => (Array.isArray(v) ? 'array' : v === null ? 'null' : typeof v);
 
@@ -28,6 +29,8 @@ export function importAll(json) {
   try { parsed = JSON.parse(json); } catch { return bad; }
   if (!parsed || parsed.version !== 1 || typeOf(parsed.data) !== 'object') return bad;
   const good = Object.entries(parsed.data).filter(([k, v]) => Object.prototype.hasOwnProperty.call(TYPES, k) && typeOf(v) === TYPES[k]);
+  // Drop malformed calendar events so a bad file can't break the Calendar tab.
+  for (const g of good) if (g[0] === 'events') g[1] = g[1].map(cleanEvent).filter(Boolean);
   let written = 0;
   for (const [k, v] of good) if (saveChecked(k, v)) written++;
   const failed = good.length - written;

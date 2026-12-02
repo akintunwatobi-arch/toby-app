@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickTop3, sortTasks, habitStreak, defaultHabits, openToday, summary } from '../src/tabs/today-logic.js';
+import { pickTop3, sortTasks, habitStreak, defaultHabits, openToday, summary, nextUp, weekDots, sparkPoints, workoutTrend, calLeft, moneyLeft } from '../src/tabs/today-logic.js';
 
 test('pickTop3 caps at 3 and ignores unknown/duplicate ids', () => {
   assert.deepEqual(pickTop3(['a', 'b', 'c', 'd']), ['a', 'b', 'c']);
@@ -64,4 +64,45 @@ test('deleting a task removes its id from top3', () => {
 
 test('deleting a habit removes its id from every habitDone day', () => {
   assert.deepEqual(dropHabitFromDone({ d1: ['h1', 'h2'], d2: ['h1'] }, 'h1'), { d1: ['h2'], d2: [] });
+});
+
+test('nextUp prefers the first unfinished top-3 task, then open tasks, then all clear', () => {
+  const tasks = [{ id: 'a', text: 'A', done: true, day: 'd' }, { id: 'b', text: 'B', done: false, day: 'd' }, { id: 'c', text: 'C', done: false, day: 'x' }];
+  assert.deepEqual(nextUp({ tasks, top3: { day: 'd', ids: ['a', 'b'] }, day: 'd' }), { text: 'B', sub: 'Top task of 2 for today' });
+  assert.equal(nextUp({ tasks, top3: null, day: 'd' }).text, 'B');
+  assert.equal(nextUp({ tasks, top3: null, day: 'zz' }).text, 'B');
+  assert.equal(nextUp({ tasks: [], top3: null, day: 'd' }).text, 'All clear');
+});
+
+test('weekDots lists Mon..Sun and marks workout days and today', () => {
+  const w = weekDots({ today: '2026-12-02', workoutLog: { '2026-11-30': 'Push', '2026-12-02': 'Legs', '2026-12-09': 'next week' } });
+  assert.deepEqual(w.map((d) => d.date), [30, 1, 2, 3, 4, 5, 6]);
+  assert.deepEqual(w.map((d) => d.workout), [true, false, true, false, false, false, false]);
+  assert.equal(w.find((d) => d.isToday).label, 'Wed');
+  assert.equal(weekDots({ today: '2026-12-06', workoutLog: {} })[6].isToday, true);
+});
+
+test('sparkPoints scales values into the box and handles flat/empty input', () => {
+  assert.equal(sparkPoints([]), '');
+  assert.equal(sparkPoints([0, 1], 100, 22), '0,20 100,4');
+  assert.equal(sparkPoints([2, 2, 2], 100, 22).split(' ').length, 3);
+});
+
+test('workoutTrend is a running total over the last n days', () => {
+  assert.deepEqual(workoutTrend({ '2026-12-01': '', '2026-12-02': '' }, '2026-12-02', 4), [0, 0, 1, 2]);
+});
+
+test('calLeft returns null without a target and clamps left/over', () => {
+  assert.equal(calLeft(null, 100), null);
+  assert.deepEqual(calLeft(2000, 500), { left: 1500, over: 0, pct: 25 });
+  assert.deepEqual(calLeft(2000, 2300), { left: 0, over: 300, pct: 100 });
+});
+
+test('moneyLeft subtracts planned meal cost from the budget, null without a budget', () => {
+  const lib = [{ id: 'm1', name: 'M', slot: 'lunch', kcal: 500, protein_g: 30, est_cost_usd: 4, ingredients: [] }];
+  const plan = { '2026-12-02': [{ id: 'm1', size: 1 }, { id: 'm1', size: 1.5 }], '2026-12-20': [{ id: 'm1', size: 1 }] };
+  const r = moneyLeft({ budget: 50, plan, lib, over: {}, days: ['2026-12-02', '2026-12-03'] });
+  assert.equal(r.spent, 10);
+  assert.equal(r.left, 40);
+  assert.equal(moneyLeft({ budget: null, plan, lib, over: {}, days: ['2026-12-02'] }), null);
 });
