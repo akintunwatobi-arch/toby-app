@@ -6,6 +6,7 @@ const TYPES = {
   top3: 'object', habitDone: 'object', mood: 'object', focus: 'object', money: 'object', reviews: 'object', favorites: 'object',
   newsTopic: 'string',
   workoutPlan: 'array', workoutLog: 'object', meals: 'object', calGoal: 'number',
+  profile: 'object', goal: 'string', weeklyBudget: 'number', mealPlan: 'object', mealCostOverrides: 'object',
   ideas: 'array', lastBackupAt: 'string',
 };
 const typeOf = (v) => (Array.isArray(v) ? 'array' : v === null ? 'null' : typeof v);

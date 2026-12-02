@@ -1,6 +1,6 @@
 import { streak } from '../dates.js';
 
-const shift = (key, delta) => {
+export const shift = (key, delta) => {
   const [y, m, d] = key.split('-').map(Number);
   return new Date(Date.UTC(y, m - 1, d + delta)).toISOString().slice(0, 10);
 };

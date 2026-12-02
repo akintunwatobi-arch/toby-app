@@ -1,15 +1,13 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
 import { h, card, empty, addRow } from '../ui.js';
-import { DAY_NAMES, dayIndex, cleanPlan, planFor, cleanLog, logEntries, workoutStreak, cleanMeals, mealsOn, dayTotal, last7Totals, cleanCalGoal, pct, parseCal } from './health-logic.js';
+import { mealCards } from './health-meals.js';
+import { DAY_NAMES, dayIndex, cleanPlan, planFor, cleanLog, logEntries, workoutStreak } from './health-logic.js';
 
 const today = () => dayKey(new Date());
-const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
 
 const getPlan = () => cleanPlan(load('workoutPlan', null));
 const getLog = () => cleanLog(load('workoutLog', {}));
-const getMeals = () => cleanMeals(load('meals', {}));
-const getGoal = () => cleanCalGoal(load('calGoal', null));
 
 function workoutCard() {
   const box = h('div');
@@ -44,52 +42,6 @@ function workoutCard() {
   return box;
 }
 
-function mealsCard() {
-  const box = h('div');
-  const draw = () => {
-    const day = today();
-    const goal = getGoal();
-    const list = mealsOn(getMeals(), day);
-    const total = dayTotal(getMeals(), day);
-    const msg = h('p', { class: 't-dim t-tight', role: 'status' });
-    const goalIn = h('input', { type: 'text', inputmode: 'numeric', 'aria-label': 'Daily calorie goal', placeholder: 'Daily calorie goal' });
-    goalIn.value = goal ? String(goal) : '';
-    const setGoal = h('button', { text: 'Set', on: { click: () => {
-      const g = cleanCalGoal(parseCal(goalIn.value));
-      if (g === null) { msg.textContent = 'Enter a calorie goal like 2000'; return; }
-      save('calGoal', g); draw();
-    } } });
-    const name = h('input', { type: 'text', 'aria-label': 'Meal name', placeholder: 'Meal name' });
-    const cal = h('input', { type: 'text', inputmode: 'numeric', 'aria-label': 'Calories', placeholder: 'Calories' });
-    const add = h('button', { text: 'Add', on: { click: () => {
-      const c = parseCal(cal.value);
-      if (!name.value.trim() || c === null) { msg.textContent = 'Enter a meal name and calories (whole number)'; return; }
-      const all = getMeals();
-      save('meals', { ...all, [day]: [...(all[day] || []), { id: newId(), name: name.value.trim().slice(0, 60), cal: c }] });
-      draw();
-    } } });
-    const del = (m) => h('button', { class: 't-del', text: '✕', 'aria-label': `Delete ${m.name}`, on: { click: () => {
-      const all = getMeals();
-      save('meals', { ...all, [day]: (all[day] || []).filter((x) => x.id !== m.id) }); draw();
-    } } });
-    const cols = last7Totals(getMeals(), day);
-    const max = Math.max(goal || 0, ...cols.map((c) => c.total), 1);
-    box.replaceChildren(card('Meals and calories',
-      h('div', { class: 't-row' }, goalIn, setGoal),
-      h('p', { class: 't-big', text: goal ? `${total} / ${goal} cal` : `${total} cal` }),
-      goal ? h('div', { class: 't-bar', role: 'img', 'aria-label': `${pct(total, goal)} percent of goal` }, h('div', { class: 't-barfill', style: `width:${pct(total, goal)}%` })) : empty('Set a goal to see your progress bar.'),
-      ...(list.length ? list.map((m) => h('div', { class: 't-item' }, h('span', { class: 't-grow', text: `${m.name}: ${m.cal} cal` }), del(m))) : [empty('No meals logged today.')]),
-      h('div', { class: 't-row' }, name, cal, add), msg,
-      h('h3', { text: 'Last 7 days' }),
-      h('div', { class: 't-mood7' }, ...cols.map((c) => h('div', { class: 't-mcol', role: 'img', 'aria-label': `${c.day}: ${c.total} calories` },
-        h('div', { class: 't-mtrack' }, c.total ? h('div', { class: 't-mbar', style: `height:${Math.max(4, Math.round((c.total / max) * 100))}%` }) : null),
-        h('span', { class: 't-dim', text: c.letter })))),
-      h('p', { class: 't-dim t-tight', text: 'Tracking only, not medical advice.' })));
-  };
-  draw();
-  return box;
-}
-
 export default function render(root) {
-  root.append(h('div', { class: 'today' }, h('h1', { text: 'Health' }), workoutCard(), mealsCard()));
+  root.append(h('div', { class: 'today' }, h('h1', { text: 'Health' }), workoutCard(), mealCards()));
 }

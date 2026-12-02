@@ -128,3 +128,24 @@ html, body { background:radial-gradient(circle at 15% 0,#3b1d8f 0,transparent 45
 .t-more .t-row input[type=text], .t-more input[type=date] { flex:1; min-width:0; }
 .today input[type=date] { height:56px; padding:0 14px; border-radius:12px; border:1px solid var(--glass-line); background:rgba(0,0,0,.25); color:var(--text); font:inherit; color-scheme:dark; }
 .t-best { color:var(--accent); font-weight:600; }
+
+/* v7: meal planner (profile and goal, plan, week and groceries, calorie tracker) */
+.m-goals .t-chip, .today .m-goals .t-chip { min-height:56px; font-family:Orbitron, system-ui, sans-serif; font-size:13px; }
+.m-item, .m-day { padding:12px 0; border-bottom:1px solid var(--glass-line); }
+.m-item:last-of-type { border-bottom:0; }
+.m-slot { display:block; color:var(--accent); font-family:Orbitron, system-ui, sans-serif; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+.m-name { margin:2px 0; font-weight:600; overflow-wrap:anywhere; }
+.m-meta { margin:2px 0; color:var(--dim); font-size:15px; overflow-wrap:anywhere; }
+.m-day .m-meta strong { color:var(--text); }
+.m-ing { margin:2px 0 8px; color:var(--dim); font-size:13px; overflow-wrap:anywhere; }
+.m-actions { display:flex; align-items:center; gap:8px; }
+.today .m-ate { flex:1; background:var(--grad); color:#fff; box-shadow:0 0 14px rgba(139,92,246,.4); }
+.today .m-ate.on { background:rgba(255,255,255,.1); color:var(--accent); box-shadow:none; }
+.m-cost { display:flex; align-items:center; gap:4px; flex:none; }
+.today .m-cost input[type=text] { width:84px; margin:0; text-align:right; }
+.m-price { display:flex; align-items:center; gap:8px; padding:6px 0; }
+.m-price .t-grow { font-size:14px; }
+@media (max-width:360px) { .m-actions { flex-wrap:wrap; } .m-ate { flex-basis:100%; } }
+.m-still .t-card { animation:none; }
+.today details .t-chip { min-height:56px; }
+.t-card .t-primary + .t-big, .t-card .t-primary + .t-note { margin-top:16px; }
