@@ -1,3 +1,5 @@
+import { markFirstUse } from "./backup.js";
+
 const TABS = ["today", "create", "health", "news", "me"];
 const renderers = {};
 const view = document.getElementById("view");
@@ -19,6 +21,8 @@ async function load(id) {
   catch (e) { console.error(e); failed.add(id); return placeholder(id); }
   return renderers[id];
 }
+
+markFirstUse();
 
 let cur;
 async function show(id) {

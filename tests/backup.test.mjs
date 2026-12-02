@@ -1,7 +1,7 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { load, save, keys } from '../src/store.js';
-import { exportAll, importAll, restoreMessage, markBackup, backupDue } from '../src/backup.js';
+import { exportAll, importAll, restoreMessage, markBackup, backupDue, hasRealData, markFirstUse, backupData } from '../src/backup.js';
 
 function makeStorage() {
   const m = new Map();
@@ -121,17 +121,57 @@ test('ideas and lastBackupAt round trip; wrong types are rejected', () => {
 
 test('backupDue: never, junk, over 7 days, fresh, future', () => {
   const now = new Date('2026-12-10T12:00:00Z');
-  assert.equal(backupDue(null, now), true);
-  assert.equal(backupDue(undefined, now), true);
-  assert.equal(backupDue('garbage', now), true);
-  assert.equal(backupDue(5, now), true);
-  assert.equal(backupDue('2026-12-03T11:59:00Z', now), true);
-  assert.equal(backupDue('2026-12-03T12:00:00Z', now), false);
-  assert.equal(backupDue('2026-12-09T12:00:00Z', now), false);
-  assert.equal(backupDue('2027-01-01T00:00:00Z', now), false);
+  const D = { tasks: [{ id: 'a' }] };
+  assert.equal(backupDue(null, now, D), true);
+  assert.equal(backupDue(undefined, now, D), true);
+  assert.equal(backupDue('garbage', now, D), true);
+  assert.equal(backupDue(5, now, D), true);
+  assert.equal(backupDue('2026-12-03T11:59:00Z', now, D), true);
+  assert.equal(backupDue('2026-12-03T12:00:00Z', now, D), false);
+  assert.equal(backupDue('2026-12-09T12:00:00Z', now, D), false);
+  assert.equal(backupDue('2027-01-01T00:00:00Z', now, D), false);
 });
 
 test('markBackup stores an ISO time', () => {
   markBackup(new Date('2026-12-01T10:00:00Z'));
   assert.equal(load('lastBackupAt', null), '2026-12-01T10:00:00.000Z');
+});
+
+test('backupDue: new install with no data is never due', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  assert.equal(backupDue(null, now), false);
+  assert.equal(backupDue(null, now, { firstUsedAt: '2026-12-10T09:00:00Z', tasks: [], habitDone: {}, mood: { d: { score: 3 } } }), false);
+});
+test('backupDue: install 3+ days old counts as real data', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  assert.equal(backupDue(null, now, { firstUsedAt: '2026-12-07T12:00:00Z' }), true);
+  assert.equal(backupDue(null, now, { firstUsedAt: '2026-12-07T12:00:01Z' }), false);
+});
+test('backupDue: each kind of saved data counts', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  for (const d of [{ tasks: [{}] }, { habitDone: { a: ['m1'] } }, { videos: [{}] }, { ideas: [{}] }, { mood: { a: { note: 'hi' } } }, { workoutLog: { a: 'Push' } }, { meals: { a: [{}] } }]) assert.equal(backupDue(null, now, d), true, JSON.stringify(d));
+  for (const d of [{ habitDone: { a: [] } }, { mood: { a: { note: '  ' } } }, { workoutLog: {} }, { meals: { a: [] } }]) assert.equal(backupDue(null, now, d), false, JSON.stringify(d));
+});
+test('backupDue: recent backup is not due, old backup is, even with data', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  const D = { tasks: [{}] };
+  assert.equal(backupDue('2026-12-08T12:00:00Z', now, D), false);
+  assert.equal(backupDue('2026-11-20T12:00:00Z', now, D), true);
+});
+test('backupDue and hasRealData survive bad stored values', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  for (const bad of [null, 5, 'x', [], { firstUsedAt: 5, tasks: 'x', habitDone: 7, mood: [1], meals: null, workoutLog: [1] }, { firstUsedAt: 'garbage' }, { mood: { a: null } }]) {
+    assert.equal(hasRealData(bad, now), false);
+    assert.equal(backupDue(null, now, bad), false);
+  }
+});
+test('markFirstUse stores once and repairs junk; backupData reads keys', () => {
+  markFirstUse(new Date('2026-12-01T10:00:00Z'));
+  markFirstUse(new Date('2026-12-05T10:00:00Z'));
+  assert.equal(load('firstUsedAt', null), '2026-12-01T10:00:00.000Z');
+  save('firstUsedAt', 'junk');
+  markFirstUse(new Date('2026-12-05T10:00:00Z'));
+  assert.equal(load('firstUsedAt', null), '2026-12-05T10:00:00.000Z');
+  assert.equal(backupData().firstUsedAt, '2026-12-05T10:00:00.000Z');
+  assert.equal('firstUsedAt' in JSON.parse(exportAll()).data, true);
 });

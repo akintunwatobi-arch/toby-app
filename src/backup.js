@@ -7,7 +7,7 @@ const TYPES = {
   newsTopic: 'string',
   workoutPlan: 'array', workoutLog: 'object', meals: 'object', calGoal: 'number',
   profile: 'object', goal: 'string', weeklyBudget: 'number', mealPlan: 'object', mealCostOverrides: 'object',
-  ideas: 'array', lastBackupAt: 'string',
+  ideas: 'array', lastBackupAt: 'string', firstUsedAt: 'string',
 };
 const typeOf = (v) => (Array.isArray(v) ? 'array' : v === null ? 'null' : typeof v);
 
@@ -45,8 +45,37 @@ const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
 export function markBackup(now = new Date()) { save('lastBackupAt', now.toISOString()); }
 
-// True when there is no valid last-backup time, or it is more than 7 days old. A time in the future is treated as fresh.
-export function backupDue(last, now = new Date()) {
+const DAY_MS = 24 * 60 * 60 * 1000;
+const some = (v, f) => Object.values(v && typeof v === 'object' && !Array.isArray(v) ? v : {}).some(f);
+const filled = (v) => Array.isArray(v) && v.length > 0;
+
+// Record the first time the app was opened. Keeps a valid existing value.
+export function markFirstUse(now = new Date()) {
+  if (Number.isNaN(Date.parse(load('firstUsedAt', null)))) save('firstUsedAt', now.toISOString());
+}
+
+// Everything backupDue needs, read from storage.
+export function backupData() {
+  const d = {};
+  for (const k of ['firstUsedAt', 'tasks', 'habitDone', 'videos', 'ideas', 'mood', 'workoutLog', 'meals']) d[k] = load(k, null);
+  return d;
+}
+
+// "Real data": used for 3+ days, or at least one task, habit tick, video, idea, journal note, workout or meal.
+export function hasRealData(d, now = new Date()) {
+  d = d && typeof d === 'object' ? d : {};
+  const t = typeof d.firstUsedAt === 'string' ? Date.parse(d.firstUsedAt) : NaN;
+  if (!Number.isNaN(t) && now.getTime() - t >= 3 * DAY_MS) return true;
+  return filled(d.tasks) || filled(d.videos) || filled(d.ideas)
+    || some(d.habitDone, filled)
+    || some(d.mood, (m) => m && typeof m.note === 'string' && m.note.trim() !== '')
+    || some(d.workoutLog, (w) => typeof w === 'string')
+    || some(d.meals, filled);
+}
+
+// True only when there is real data worth saving AND no valid backup in the last 7 days. A backup time in the future is treated as fresh.
+export function backupDue(last, now = new Date(), data = {}) {
+  if (!hasRealData(data, now)) return false;
   const t = typeof last === 'string' ? Date.parse(last) : NaN;
   return Number.isNaN(t) || now.getTime() - t > WEEK_MS;
 }

@@ -4,7 +4,8 @@ import { todayVerse, todayQuote, loadLists } from '../daily.js';
 import { fetchNow } from '../weather.js';
 import { h, card, empty, addRow } from '../ui.js';
 import { asArray, asObject, isObj } from '../guards.js';
-import { backupDue } from '../backup.js';
+import { backupDue, backupData } from '../backup.js';
+import { syncWorkout, habitToggled } from '../workout-sync.js';
 import { goTo } from '../app.js';
 import { dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone, pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
 
@@ -44,7 +45,7 @@ function askSection() {
 }
 
 function backupSection() {
-  if (!backupDue(load('lastBackupAt', null))) return h('div');
+  if (!backupDue(load('lastBackupAt', null), new Date(), backupData())) return h('div');
   return card('Download a backup',
     h('p', { class: 't-dim t-tight', text: 'Your data only lives on this phone. Save a copy now.' }),
     h('button', { class: 't-primary', text: 'Go to backup', on: { click: () => goTo('me', 'backup') } }));
@@ -132,6 +133,7 @@ function toggleHabit(id) {
   const set = new Set(hd[today()] || []);
   set.has(id) ? set.delete(id) : set.add(id);
   save('habitDone', { ...hd, [today()]: [...set] });
+  habitToggled(id, today(), set.has(id));
 }
 
 function habitRow(ctx, hb, hd) {
@@ -218,6 +220,7 @@ function watchMidnight(root, box, render) {
 
 export default async function render(root) {
   const slots = {};
+  syncWorkout();
   const make = { plan: planSection, tasks: tasksSection, habits: habitsSection };
   const ctx = {
     refresh(...names) {

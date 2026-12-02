@@ -72,3 +72,6 @@ export function parseCal(text) {
   const n = Number(t);
   return t !== '' && Number.isInteger(n) && n >= 0 && n <= 20000 ? n : null;
 }
+
+// True while the workout schedule is still the built-in one.
+export const isDefaultPlan = (v) => cleanPlan(v).every((d, i) => d === defaultPlan()[i]);

@@ -36,13 +36,13 @@ const read = () => {
 
 const storePlans = (s, patch) => save('mealPlan', prunePlan({ ...s.plan, ...patch }, shift(s.day, -14)));
 
-export function mealCards() {
+export function mealCards(workout = null) { // workout card sits right after Today's plan
   const box = h('div');
   let lib = null; // null = loading, [] = failed
   let profileOpen = false;
   const draw = () => {
     const s = read();
-    box.replaceChildren(profileCard(s), planCard(s), weekCard(s), trackerCard(s));
+    box.replaceChildren(profileCard(s), planCard(s), ...(workout ? [workout] : []), weekCard(s), trackerCard(s));
     box.classList.add('m-still'); // the entrance animation plays once, not on every tap
   };
 
