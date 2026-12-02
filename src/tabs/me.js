@@ -1,7 +1,7 @@
 import { load, save } from '../store.js';
 import { dayKey } from '../dates.js';
 import { h, card, empty, addRow } from '../ui.js';
-import { exportAll, importAll } from '../backup.js';
+import { exportAll, importAll, restoreMessage } from '../backup.js';
 import { weekKey, isSunday, last7, journalEntries, cleanReview, recentReviews, cleanGoals, cleanFavorites } from './me-logic.js';
 
 const today = () => dayKey(new Date());
@@ -121,11 +121,11 @@ function backupSection() {
   file.addEventListener('change', async () => {
     const f = file.files?.[0];
     if (!f) return;
-    let ok = false;
-    try { ok = importAll(await f.text()); } catch { ok = false; }
+    let r = { valid: false, ok: false, written: 0, failed: 0 };
+    try { r = importAll(await f.text()); } catch { /* unreadable file stays invalid */ }
     file.value = '';
-    msg.textContent = ok ? 'Restored' : "That file isn't a Toby backup";
-    if (ok) setTimeout(() => location.reload(), 600);
+    msg.textContent = restoreMessage(r);
+    if (r.ok) setTimeout(() => location.reload(), 600);
   });
   const download = h('button', { text: 'Download backup', on: { click: () => {
     const url = URL.createObjectURL(new Blob([exportAll()], { type: 'application/json' }));

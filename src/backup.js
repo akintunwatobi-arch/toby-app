@@ -18,12 +18,22 @@ export function exportAll() {
   return JSON.stringify({ version: 1, exported: new Date().toISOString(), data });
 }
 
+// Returns { valid, ok, written, failed }. valid=false means not a Toby backup (nothing written).
 export function importAll(json) {
+  const bad = { valid: false, ok: false, written: 0, failed: 0 };
   let parsed;
-  try { parsed = JSON.parse(json); } catch { return false; }
-  if (!parsed || parsed.version !== 1 || typeOf(parsed.data) !== 'object') return false;
-  const good = Object.entries(parsed.data).filter(([k, v]) => Object.hasOwn(TYPES, k) && typeOf(v) === TYPES[k]);
-  let ok = true;
-  for (const [k, v] of good) if (!saveChecked(k, v)) ok = false;
-  return ok;
+  try { parsed = JSON.parse(json); } catch { return bad; }
+  if (!parsed || parsed.version !== 1 || typeOf(parsed.data) !== 'object') return bad;
+  const good = Object.entries(parsed.data).filter(([k, v]) => Object.prototype.hasOwnProperty.call(TYPES, k) && typeOf(v) === TYPES[k]);
+  let written = 0;
+  for (const [k, v] of good) if (saveChecked(k, v)) written++;
+  const failed = good.length - written;
+  return { valid: true, ok: written > 0 && failed === 0, written, failed };
+}
+
+export function restoreMessage(r) {
+  if (!r.valid) return "That file isn't a Toby backup";
+  if (r.failed > 0) return "Couldn't save everything. Some data may not be restored.";
+  if (r.written === 0) return 'That backup has no data I can restore';
+  return 'Restored';
 }

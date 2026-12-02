@@ -1,7 +1,7 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { load, save, keys } from '../src/store.js';
-import { exportAll, importAll } from '../src/backup.js';
+import { exportAll, importAll, restoreMessage } from '../src/backup.js';
 
 function makeStorage() {
   const m = new Map();
@@ -32,35 +32,35 @@ test('round trip restores every key', () => {
   assert.equal(parsed.version, 1);
   assert.ok(parsed.exported);
   fresh();
-  assert.equal(importAll(json), true);
+  assert.equal(importAll(json).ok, true);
   assert.deepEqual(load('goals', null), [{ id: 'a', text: 'Run', done: false }]);
   assert.deepEqual(load('money', null), { netWorth: 100, goal: null });
 });
 test('bad JSON returns false and touches nothing', () => {
   save('goals', [1]);
-  assert.equal(importAll('{bad'), false);
+  assert.deepEqual(importAll('{bad'), { valid: false, ok: false, written: 0, failed: 0 });
   assert.deepEqual(keys(), ['goals']);
   assert.deepEqual(load('goals', null), [1]);
 });
 test('wrong version or shape returns false and touches nothing', () => {
   save('goals', [1]);
   for (const bad of [{ version: 2, data: { a: 1 } }, { version: 1 }, { version: 1, data: [] }, { version: 1, data: null }, [], null, 5]) {
-    assert.equal(importAll(JSON.stringify(bad)), false);
+    assert.equal(importAll(JSON.stringify(bad)).valid, false);
   }
   assert.deepEqual(keys(), ['goals']);
 });
 test('empty and non-string input return false', () => {
-  assert.equal(importAll(''), false);
-  assert.equal(importAll(undefined), false);
+  assert.equal(importAll('').valid, false);
+  assert.equal(importAll(undefined).valid, false);
 });
 test('unknown and junk keys are ignored', () => {
-  assert.equal(importAll(JSON.stringify({ version: 1, data: { junk: 1, '': 2, __proto__x: 3, goals: [] } })), true);
+  assert.deepEqual(importAll(JSON.stringify({ version: 1, data: { junk: 1, '': 2, __proto__x: 3, goals: [] } })), { valid: true, ok: true, written: 1, failed: 0 });
   assert.deepEqual(keys(), ['goals']);
 });
 test('null and wrong-typed values are skipped, never replacing good data', () => {
   save('mood', { '2026-12-01': { score: 3 } });
   save('goals', [{ id: 'a', text: 'T', done: false }]);
-  assert.equal(importAll(JSON.stringify({ version: 1, data: { mood: null, goals: { x: 1 }, money: [], newsTopic: 5 } })), true);
+  assert.equal(importAll(JSON.stringify({ version: 1, data: { mood: null, goals: { x: 1 }, money: [], newsTopic: 5 } })).written, 0);
   assert.deepEqual(load('mood', null), { '2026-12-01': { score: 3 } });
   assert.deepEqual(load('goals', null), [{ id: 'a', text: 'T', done: false }]);
   assert.deepEqual(keys().sort(), ['goals', 'mood']);
@@ -83,5 +83,24 @@ test('export skips unparseable keys instead of writing null', () => {
 test('a failed write returns false', () => {
   const m = makeStorage();
   Object.defineProperty(globalThis, 'localStorage', { value: { ...m, getItem: m.getItem, key: m.key, get length() { return m.length; }, setItem() { throw new Error('quota'); } }, configurable: true, writable: true });
-  assert.equal(importAll(JSON.stringify({ version: 1, data: { goals: [] } })), false);
+  assert.deepEqual(importAll(JSON.stringify({ version: 1, data: { goals: [] } })), { valid: true, ok: false, written: 0, failed: 1 });
+});
+
+test('empty data and all-junk keys are valid but not ok', () => {
+  for (const data of [{}, { junk: 1, other: [] }]) {
+    assert.deepEqual(importAll(JSON.stringify({ version: 1, data })), { valid: true, ok: false, written: 0, failed: 0 });
+  }
+  assert.deepEqual(keys(), []);
+});
+test('partial failure counts written and failed', () => {
+  const m = makeStorage();
+  Object.defineProperty(globalThis, 'localStorage', { value: { getItem: m.getItem, key: m.key, get length() { return m.length; }, setItem(k, v) { if (k === 'toby:money') throw new Error('quota'); m.setItem(k, v); } }, configurable: true, writable: true });
+  const r = importAll(JSON.stringify({ version: 1, data: { goals: [], money: {}, mood: {} } }));
+  assert.deepEqual(r, { valid: true, ok: false, written: 2, failed: 1 });
+});
+test('restoreMessage picks the right text', () => {
+  assert.equal(restoreMessage({ valid: false, ok: false, written: 0, failed: 0 }), "That file isn't a Toby backup");
+  assert.equal(restoreMessage({ valid: true, ok: false, written: 0, failed: 0 }), 'That backup has no data I can restore');
+  assert.equal(restoreMessage({ valid: true, ok: false, written: 2, failed: 1 }), "Couldn't save everything. Some data may not be restored.");
+  assert.equal(restoreMessage({ valid: true, ok: true, written: 2, failed: 0 }), 'Restored');
 });
