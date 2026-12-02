@@ -3,7 +3,7 @@ import { dayKey } from '../dates.js';
 import { h, card, empty } from '../ui.js';
 import { DAY_NAMES, dayIndex, cleanMeals, mealsOn, dayTotal, last7Totals, pct, parseCal, shift } from './health-logic.js';
 import { GOALS, ACTIVITY, FLOOR, cleanProfile, parseProfile, cleanGoal, resolveTarget, cleanBudget, parseMoney, cleanOverrides, budgetStatus,
-  cleanLibrary, mealCost, cleanMealPlan, prunePlan, planTotals, judge, planDay, planWeek, groceryList, dayProtein, parseGrams } from './meals-logic.js';
+  cleanLibrary, mealCost, cleanMealPlan, prunePlan, planTotals, judge, planDay, planGroceryWeek, allowedMeals, cleanExcluded, groceryList, dayProtein, parseGrams } from './meals-logic.js';
 import { cleanPriceTable, cleanPriceOverrides, effectivePrices, applyPrices, parsePackPrice, priceKey } from './prices-logic.js';
 
 const SAFETY = 'Estimates only, not medical advice. Talk to a doctor before big diet changes.';
@@ -39,6 +39,7 @@ const read = () => {
     priceOv: cleanPriceOverrides(load('priceOverrides', {})),
     meals: cleanMeals(load('meals', {})),
     calGoal: load('calGoal', null),
+    excluded: cleanExcluded(load('groceryExcluded', [])),
   };
   s.target = resolveTarget(s);
   return s;
@@ -142,7 +143,12 @@ export function mealCards(workout = null) { // workout card sits after Budget & 
     const daily = s.budget ? s.budget / 7 : null;
     const items = s.plan[s.day];
     const build = () => {
-      const r = planDay({ library: lib, overrides: s.over, target: t, budget: daily, seed: seed() });
+      // Shuffle stays inside this week's groceries when they can still make a full day.
+      const ok = allowedMeals(lib, s.excluded);
+      const week = new Set(Array.from({ length: 7 }, (_, i) => s.plan[shift(s.day, i)] || []).flat().map((x) => x.id));
+      const pick = (pool) => planDay({ library: pool, overrides: s.over, target: t, budget: daily, seed: seed() });
+      const inWeek = pick(ok.filter((m) => week.has(m.id)));
+      const r = inWeek && inWeek.calOk ? inWeek : pick(ok);
       if (r) storePlans(s, { [s.day]: r.items });
       draw();
     };
@@ -222,39 +228,42 @@ export function mealCards(workout = null) { // workout card sits after Budget & 
       return card(title, ...kids);
     }
     const days = Array.from({ length: 7 }, (_, i) => shift(s.day, i));
-    kids.push(h('button', { class: 't-primary', text: 'Plan my week', on: { click: () => {
-      const w = planWeek({ library: lib, overrides: s.over, target: t, weeklyBudget: s.budget, seed: seed(), days });
+    const buildWeek = (excluded) => {
+      const w = planGroceryWeek({ library: lib, prices: priced ? s.prices : null, overrides: s.over, target: t, weeklyBudget: s.budget, seed: seed(), days, excluded });
+      if (!w) { msg.textContent = 'Not enough meals left to fill a week without that. Add something back.'; return; }
+      save('groceryExcluded', excluded);
       storePlans(s, Object.fromEntries(w.days.map((d) => [d.day, d.items])));
       draw();
-    } } }));
+    };
     const planned = days.filter((d) => s.plan[d]);
+    kids.push(h('button', { class: 't-primary', text: planned.length ? 'New week of groceries' : "Build my week's groceries", on: { click: () => buildWeek(s.excluded) } }));
     if (planned.length) {
       const tots = planned.map((d) => ({ d, ...planTotals(s.plan[d], lib, s.over) }));
-      const spent = tots.reduce((a, x) => a + x.cost, 0);
-      const st = budgetStatus(spent, s.budget);
-      kids.push(h('p', { class: 't-big', text: st.budget ? `${money(st.spent)} / ${money(st.budget)}` : money(st.spent) }));
-      kids.push(st.budget
-        ? h('div', { class: 't-bar', role: 'img', 'aria-label': `${st.pct} percent of weekly budget` }, h('div', { class: 't-barfill', style: `width:${st.pct}%` }))
-        : null);
-      kids.push(note(st.budget
-        ? (st.over > 0 ? `Planned meals are ${money(st.over)} over budget. This is the cheapest mix I could build, so a higher budget or lower prices would help.` : `${money(st.left)} left in the budget. Estimated.`)
-        : `Estimated cost of ${planned.length} planned ${planned.length === 1 ? 'day' : 'days'}.`, st.over > 0 ? 't-best' : 't-dim t-tight'));
-      kids.push(h('details', { class: 't-details' }, h('summary', { text: 'Day by day' }),
-        ...tots.map((x) => h('div', { class: 'm-day' },
-          h('p', { class: 'm-meta' }, h('strong', { text: x.d === s.day ? 'Today' : DAY_NAMES[dayIndex(x.d)] }), h('span', { text: ` ${fmt(x.kcal)} kcal · ${x.protein} g protein · ${money(x.cost)}` })),
-          h('p', { class: 'm-ing', text: x.lines.map((l) => l.meal.name).join(', ') })))));
       const g = groceryList(planned.map((d) => s.plan[d]), lib, s.over, priced ? s.prices : null);
-      kids.push(h('details', { class: 't-details' }, h('summary', { text: `Grocery list (${g.lines.length} items, about ${money(g.total)})` }),
-        ...g.lines.map((l) => note(l.packs ? `Buy ${l.packs} x ${l.pack} ${l.name} · ${money(l.cost)}` : `${Number(l.qty.toFixed(2))} ${l.unit} ${l.name}`)),
-        note(priced ? `Estimated shopping total ${money(g.total)} in whole packs. Your meals use about ${money(g.mealsCost)} of it and the leftovers carry over.${g.unpriced ? ` ${g.unpriced} item${g.unpriced === 1 ? ' has' : 's have'} no price and ${g.unpriced === 1 ? "isn't" : "aren't"} counted.` : ''}`
-          : `Estimated total ${money(g.total)}. Rough US estimates.`, 't-best')));
+      const st = budgetStatus(g.total, s.budget);
+      kids.push(h('h3', { text: planned.length === 7 ? 'Groceries for this week' : `Groceries for ${planned.length} planned ${planned.length === 1 ? 'day' : 'days'}` }),
+        h('p', { class: 't-big', text: st.budget ? `${money(st.spent)} / ${money(st.budget)}` : money(st.spent) }),
+        st.budget ? h('div', { class: 't-bar', role: 'img', 'aria-label': `${st.pct} percent of weekly budget` }, h('div', { class: 't-barfill', style: `width:${st.pct}%` })) : '',
+        note(st.budget
+          ? (st.over > 0 ? `This shopping list is ${money(st.over)} over budget. It is the cheapest week I found. Remove a pricey item, raise the budget, or edit prices.` : `${money(st.left)} left in the budget. Estimated.`)
+          : 'Estimated shopping total.', st.over > 0 ? 't-best' : 't-dim t-tight'),
+        ...g.lines.map((l) => h('div', { class: 't-item' },
+          h('span', { class: 't-grow', text: l.packs ? `Buy ${l.packs} x ${l.pack} ${l.name} · ${money(l.cost)}` : `${Number(l.qty.toFixed(2))} ${l.unit} ${l.name}` }),
+          h('button', { class: 't-del', text: '✕', 'aria-label': `Don't buy ${l.name}`, on: { click: () => buildWeek(cleanExcluded([...s.excluded, l.name])) } }))),
+        note(`Tap ✕ on anything you don't want and the week is rebuilt without it.${priced ? ` Your meals use about ${money(g.mealsCost)} of this; the rest is left over.` : ''}${g.unpriced ? ` ${g.unpriced} item${g.unpriced === 1 ? ' has' : 's have'} no price and ${g.unpriced === 1 ? "isn't" : "aren't"} counted.` : ''}`, 't-dim t-tight'));
+      kids.push(h('details', { class: 't-details' }, h('summary', { text: 'Meals from these groceries' }),
+        ...tots.map((x) => h('div', { class: 'm-day' },
+          h('p', { class: 'm-meta' }, h('strong', { text: x.d === s.day ? 'Today' : DAY_NAMES[dayIndex(x.d)] }), h('span', { text: ` ${fmt(x.kcal)} kcal · ${x.protein} g protein` })),
+          ...x.lines.map((l) => note(`${l.meal.slot}: ${l.meal.name}${l.size > 1 ? ' (x1.5)' : ''}`, 'm-ing'))))));
       const keys = g.lines.filter((l) => l.packs && s.prices[priceKey(l.name)]).map((l) => priceKey(l.name));
       const used = [...new Map(tots.flatMap((x) => x.lines).map((l) => [l.meal.id, l.meal])).values()];
       kids.push(editPrices(s, keys, used, msg));
     } else {
-      kids.push(empty('Plan your week to see the cost and a grocery list.'));
+      kids.push(empty('One shopping list for 7 days, and every meal is made from it.'));
       kids.push(editPrices(s, Object.keys(s.prices).sort(), [], msg));
     }
+    if (s.excluded.length) kids.push(h('h3', { text: 'Not buying (tap to add back)' }),
+      h('div', { class: 't-chips' }, ...s.excluded.map((k) => h('button', { class: 't-chip', text: `${k} +`, on: { click: () => buildWeek(s.excluded.filter((x) => x !== k)) } }))));
     kids.push(msg);
     return card(title, ...kids);
   }

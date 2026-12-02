@@ -299,6 +299,50 @@ export function groceryList(plans, library, overrides = {}, prices = null) {
   return { lines: all, total: round2(bought.reduce((s, l) => s + l.cost, 0)), mealsCost: round2(total), unpriced: loose.length };
 }
 
+// ---- grocery-first week: one shopping list, and every meal that week is made from it ----
+export const cleanExcluded = (v) => [...new Set(asArray(v, (x) => typeof x === 'string' && x.trim()).map(priceKey))];
+
+export function allowedMeals(library, excluded = []) {
+  const no = new Set(cleanExcluded(excluded));
+  return library.filter((m) => !asArray(m.ingredients).some(([n]) => no.has(priceKey(n))));
+}
+
+// Up to 3 meals per slot, leaning to ones that share ingredients with what is already on the list.
+function pickMenu(lib, prices, overrides, rnd) {
+  const menu = [];
+  const have = new Set();
+  const added = (m) => asArray(m.ingredients).reduce((s, [n]) => s + (have.has(priceKey(n)) ? 0 : prices?.[priceKey(n)]?.pack_price_usd ?? 0), mealCost(m, overrides));
+  for (let round = 0; round < 3; round++) for (const slot of ['dinner', 'lunch', 'breakfast', 'snack']) {
+    const pool = lib.filter((m) => m.slot === slot && !menu.includes(m)).sort((a, b) => added(a) - added(b));
+    if (!pool.length) continue;
+    const m = pool[Math.floor(rnd() ** 2 * Math.min(pool.length, 6))];
+    menu.push(m);
+    asArray(m.ingredients).forEach(([n]) => have.add(priceKey(n)));
+  }
+  return menu;
+}
+
+// Tries several menus and keeps the best: days on calories, then inside the budget at the register (whole packs), then protein, then price.
+// Returns null when the remaining meals can't fill every slot.
+export function planGroceryWeek({ library, prices = null, overrides = {}, target, weeklyBudget = null, seed = 1, days, excluded = [], tries = 40 }) {
+  const lib = allowedMeals(library, excluded);
+  if (!SLOTS.every((s) => lib.some((m) => m.slot === s)) || !target || !(target.kcal > 0)) return null;
+  const wb = cleanBudget(weeklyBudget);
+  const rnd = mulberry32(seed);
+  let best = null;
+  for (let i = 0; i < tries; i++) {
+    const menu = pickMenu(lib, prices, overrides, rnd);
+    const week = planWeek({ library: menu, overrides, target, seed: seed + i * 31, days });
+    if (week.days.length !== days.length) continue;
+    const groceries = groceryList(week.days.map((d) => d.items), menu, overrides, prices);
+    const over = wb === null ? 0 : Math.max(0, round2(groceries.total - wb));
+    const score = week.days.filter((d) => !d.calOk).length * 1e6 + (over > 0 ? 1e5 + over * 100 : 0)
+      + week.days.filter((d) => !d.proteinOk).length * 20 + groceries.total;
+    if (!best || score < best.score) best = { score, days: week.days, groceries, over };
+  }
+  return best && { days: best.days, groceries: best.groceries, over: best.over };
+}
+
 // ---- tracker extras ----
 export function dayProtein(meals, day) {
   return mealsOn(meals, day).reduce((s, m) => s + (num(m.protein) && m.protein > 0 ? m.protein : 0), 0);
