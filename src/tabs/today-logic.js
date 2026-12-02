@@ -36,3 +36,23 @@ export function summary({ tasks, habits, habitDone, mood, day }) {
     mood: mood[day]?.score ?? null,
   };
 }
+
+export function dayChanged(lastDay, nowDay) {
+  return lastDay !== nowDay;
+}
+
+// Focus timer state: {endAt} while running (ms epoch), {left} while paused.
+export function focusLeft(st, now, full) {
+  if (st.endAt) return Math.max(0, st.endAt - now);
+  return st.left ?? full;
+}
+
+export function dropTaskFromTop3(top3, id) {
+  return top3 ? { ...top3, ids: top3.ids.filter((x) => x !== id) } : top3;
+}
+
+export function dropHabitFromDone(habitDone, id) {
+  const out = {};
+  for (const [day, ids] of Object.entries(habitDone)) out[day] = ids.filter((x) => x !== id);
+  return out;
+}

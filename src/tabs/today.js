@@ -2,7 +2,7 @@ import { load, save } from '../store.js';
 import { dayKey, greeting } from '../dates.js';
 import { todayVerse, todayQuote, loadLists } from '../daily.js';
 import { fetchNow } from '../weather.js';
-import { pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
+import { dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone, pickTop3, sortTasks, openToday, defaultHabits, habitStreak, summary } from './today-logic.js';
 
 const FOCUS_MS = 25 * 60 * 1000;
 const MOODS = ['😞', '😕', '😐', '🙂', '😄'];
@@ -34,7 +34,14 @@ function addRow(placeholder, label, onAdd) {
 const getTasks = () => load('tasks', []);
 function addTask(text) { save('tasks', [...getTasks(), { id: newId(), text, done: false, day: today() }]); }
 function toggleTask(id) { save('tasks', getTasks().map((t) => (t.id === id ? { ...t, done: !t.done } : t))); }
-function deleteTask(id) { save('tasks', getTasks().filter((t) => t.id !== id)); }
+function deleteTask(id) {
+  save('tasks', getTasks().filter((t) => t.id !== id));
+  save('top3', dropTaskFromTop3(load('top3', null), id));
+}
+function deleteHabit(id) {
+  save('habits', getHabits().filter((x) => x.id !== id));
+  save('habitDone', dropHabitFromDone(load('habitDone', {}), id));
+}
 
 // ---- sections: each returns an element and redraws itself via ctx.refresh ----
 function headerSection() {
@@ -133,7 +140,7 @@ function habitRow(ctx, hb, hd) {
   const tap = h('button', { class: 't-habit' + (done ? ' on' : ''), 'aria-pressed': String(done),
     on: { click: () => { toggleHabit(hb.id); ctx.refresh('habits', 'wrap'); } } },
   h('span', { text: (done ? '✓ ' : '○ ') + hb.name }), h('span', { class: 't-streak', text: `🔥 ${n}` }));
-  const del = h('button', { class: 't-del', text: '✕', 'aria-label': 'Delete habit', on: { click: () => { save('habits', getHabits().filter((x) => x.id !== hb.id)); ctx.refresh('habits', 'wrap'); } } });
+  const del = h('button', { class: 't-del', text: '✕', 'aria-label': 'Delete habit', on: { click: () => { deleteHabit(hb.id); ctx.refresh('habits', 'wrap'); } } });
   return h('div', { class: 't-item' }, tap, del);
 }
 
@@ -153,16 +160,15 @@ function focusSection() {
   const st = load('focus', null) || { left: FOCUS_MS };
   let timer = null;
   const view = h('p', { class: 't-time', 'aria-live': 'off' });
-  const left = () => (st.endAt ? Math.max(0, st.endAt - Date.now()) : st.left);
+  const left = () => focusLeft(st, Date.now(), FOCUS_MS);
   const fmt = (ms) => { const s = Math.ceil(ms / 1000); return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; };
   const persist = () => save('focus', st.endAt ? { endAt: st.endAt } : { left: st.left });
   const tick = () => {
     view.textContent = fmt(left());
     if (st.endAt && left() === 0) { stop(); st.endAt = 0; st.left = FOCUS_MS; persist(); view.textContent = 'Done! Nice work'; navigator.vibrate?.(300); }
-    else if (!view.isConnected && timer) stop();
   };
   const stop = () => { clearInterval(timer); timer = null; };
-  const run = () => { if (!timer) timer = setInterval(tick, 250); };
+  const run = () => { if (!timer) timer = setInterval(() => (view.isConnected ? tick() : stop()), 250); };
   const start = () => { if (!st.endAt) { st.endAt = Date.now() + (st.left || FOCUS_MS); persist(); } run(); tick(); };
   const pause = () => { if (st.endAt) { st.left = left(); st.endAt = 0; persist(); } stop(); tick(); };
   const reset = () => { stop(); st.endAt = 0; st.left = FOCUS_MS; persist(); tick(); };
@@ -197,6 +203,19 @@ function wrapSection() {
 }
 
 // ---- mount ----
+function watchMidnight(root, box, render) {
+  const day = today();
+  const onShow = () => {
+    if (!box.isConnected) return document.removeEventListener('visibilitychange', onShow);
+    if (document.visibilityState === 'visible' && dayChanged(day, today())) {
+      document.removeEventListener('visibilitychange', onShow);
+      root.replaceChildren();
+      render(root);
+    }
+  };
+  document.addEventListener('visibilitychange', onShow);
+}
+
 export default async function render(root) {
   const slots = {};
   const make = { plan: planSection, tasks: tasksSection, habits: habitsSection };
@@ -219,6 +238,7 @@ export default async function render(root) {
   slots.wrap = wrapSection();
   const daily = h('div');
   box.append(headerSection(), daily, slots.weather, slots.plan, slots.tasks, slots.habits, focusSection(), moodSection(), slots.wrap);
+  watchMidnight(root, box, render);
   const lists = await loadLists();
   daily.replaceWith(dailySection(lists));
   const w = await fetchNow();

@@ -41,3 +41,27 @@ test('summary counts tasks, habits, mood', () => {
   });
   assert.deepEqual(s, { tasksDone: 1, tasksTotal: 2, habitsDone: 1, habitsTotal: 2, mood: 4 });
 });
+
+import { dayChanged, focusLeft, dropTaskFromTop3, dropHabitFromDone } from '../src/tabs/today-logic.js';
+
+test('dayChanged detects midnight rollover', () => {
+  assert.equal(dayChanged('2026-12-01', '2026-12-01'), false);
+  assert.equal(dayChanged('2026-12-01', '2026-12-02'), true);
+});
+
+test('focusLeft: running timer keeps counting from persisted endAt after re-render', () => {
+  const full = 1500000;
+  assert.equal(focusLeft({ endAt: 10000 }, 4000, full), 6000);
+  assert.equal(focusLeft({ endAt: 10000 }, 12000, full), 0);
+  assert.equal(focusLeft({ left: 5000 }, 99999, full), 5000);
+  assert.equal(focusLeft({}, 1, full), full);
+});
+
+test('deleting a task removes its id from top3', () => {
+  assert.deepEqual(dropTaskFromTop3({ day: 'd', ids: ['a', 'b'] }, 'a'), { day: 'd', ids: ['b'] });
+  assert.equal(dropTaskFromTop3(null, 'a'), null);
+});
+
+test('deleting a habit removes its id from every habitDone day', () => {
+  assert.deepEqual(dropHabitFromDone({ d1: ['h1', 'h2'], d2: ['h1'] }, 'h1'), { d1: ['h2'], d2: [] });
+});
