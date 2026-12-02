@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseFeed, dedupe, collectNews, parseQuote } from '../scripts/build-feed.mjs';
+import { parseFeed, dedupe, collectNews, parseQuote, mergeWithPrevious, isEmptyFeed, feedChanged } from '../scripts/build-feed.mjs';
 
 const RSS = `<?xml version="1.0"?><rss><channel><title>x</title>
 <item><title><![CDATA[Nike & Jordan drop &amp; more - Sneaker Site]]></title><link>https://a.test/1</link>
@@ -43,4 +43,43 @@ test('parseQuote reads price and percent change', () => {
   const json = { chart: { result: [{ meta: { symbol: 'VOO', regularMarketPrice: 679.33, regularMarketChangePercent: 0.965 } }] } };
   assert.deepEqual(parseQuote(json), { symbol: 'VOO', price: 679.33, changePct: 0.97 });
   assert.throws(() => parseQuote({ chart: { result: null } }));
+});
+
+const q = (meta) => ({ chart: { result: [{ meta: { symbol: 'X', ...meta } }] } });
+test('parseQuote fallback computes percent from previous close', () => {
+  assert.equal(parseQuote(q({ regularMarketPrice: 110, chartPreviousClose: 100 })).changePct, 10);
+});
+test('parseQuote rejects zero, missing or bad previous close and bad price', () => {
+  assert.throws(() => parseQuote(q({ regularMarketPrice: 110, chartPreviousClose: 0 })), /no quote/);
+  assert.throws(() => parseQuote(q({ regularMarketPrice: 110 })), /no quote/);
+  assert.throws(() => parseQuote(q({ regularMarketPrice: 110, chartPreviousClose: -5 })), /no quote/);
+  assert.throws(() => parseQuote(q({ chartPreviousClose: 100 })), /no quote/);
+  assert.throws(() => parseQuote(q({ regularMarketPrice: NaN, chartPreviousClose: 100 })), /no quote/);
+});
+
+test('invalid numeric entity is left as text, not thrown', () => {
+  const xml = '<rss><item><title>Bad &#99999999; ok</title><link>https://a.test/1</link><pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate></item></rss>';
+  assert.equal(parseFeed(xml, 't')[0].title, 'Bad &#99999999; ok');
+});
+
+const it = (t) => ({ title: t, link: 'https://x.test/' + t, source: 's', published: '2026-11-30T00:00:00.000Z' });
+test('mergeWithPrevious keeps old topics and quotes when new ones are empty', () => {
+  const prev = { updated: 'old', news: { a: [it('old-a')], b: [it('old-b')] }, quotes: [{ symbol: 'V', price: 1, changePct: 0 }] };
+  const next = { updated: 'new', news: { a: [it('new-a')], b: [] }, quotes: [] };
+  const m = mergeWithPrevious(prev, next);
+  assert.equal(m.news.a[0].title, 'new-a');
+  assert.equal(m.news.b[0].title, 'old-b');
+  assert.equal(m.quotes[0].symbol, 'V');
+  assert.equal(m.updated, 'new');
+  assert.deepEqual(mergeWithPrevious(null, next).news.b, []);
+});
+test('isEmptyFeed true only when everything is empty', () => {
+  assert.equal(isEmptyFeed({ news: { a: [], b: [] }, quotes: [] }), true);
+  assert.equal(isEmptyFeed({ news: { a: [], b: [] }, quotes: [{}] }), false);
+});
+test('feedChanged ignores the updated timestamp', () => {
+  const a = { updated: '1', news: { a: [it('x')] }, quotes: [] };
+  assert.equal(feedChanged(a, { ...a, updated: '2' }), false);
+  assert.equal(feedChanged(a, { ...a, news: { a: [it('y')] } }), true);
+  assert.equal(feedChanged(null, a), true);
 });

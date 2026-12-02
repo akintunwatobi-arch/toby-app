@@ -17,9 +17,10 @@ export const SOURCES = {
 };
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+const safeCode = (n, orig) => { try { return String.fromCodePoint(n); } catch { return orig; } };
 const decode = (s) => s
-  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
+  .replace(/&#x([0-9a-f]+);/gi, (m, h) => safeCode(parseInt(h, 16), m))
+  .replace(/&#(\d+);/g, (m, d) => safeCode(+d, m))
   .replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m);
 const clean = (s) => decode(s.replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1')).replace(/\s+/g, ' ').trim();
 const tag = (block, name) => {
@@ -77,11 +78,24 @@ export async function collectNews(sources, fetchFn, onFail = () => {}) {
 // Yahoo chart payload -> {symbol, price, changePct}
 export function parseQuote(json) {
   const m = json?.chart?.result?.[0]?.meta;
-  if (!m || typeof m.regularMarketPrice !== 'number') throw new Error('no quote');
-  const pct = typeof m.regularMarketChangePercent === 'number' ? m.regularMarketChangePercent
-    : (m.regularMarketPrice / m.chartPreviousClose - 1) * 100;
+  if (!m || !Number.isFinite(m.regularMarketPrice)) throw new Error('no quote');
+  let pct = m.regularMarketChangePercent;
+  if (!Number.isFinite(pct)) {
+    if (!(Number.isFinite(m.chartPreviousClose) && m.chartPreviousClose > 0)) throw new Error('no quote');
+    pct = (m.regularMarketPrice / m.chartPreviousClose - 1) * 100;
+  }
   return { symbol: m.symbol, price: m.regularMarketPrice, changePct: Math.round(pct * 100) / 100 };
 }
+
+// Keep old data for any topic/quotes that came back empty.
+export function mergeWithPrevious(prev, next) {
+  const news = {};
+  for (const t of Object.keys(next.news)) news[t] = next.news[t].length ? next.news[t] : prev?.news?.[t] || [];
+  return { ...next, news, quotes: next.quotes.length ? next.quotes : prev?.quotes || [] };
+}
+
+export const isEmptyFeed = (f) => !f.quotes.length && Object.values(f.news).every((v) => !v.length);
+export const feedChanged = (prev, next) => !prev || JSON.stringify([prev.news, prev.quotes]) !== JSON.stringify([next.news, next.quotes]);
 
 const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; toby-feed-builder)' };
 const getText = async (url) => {
@@ -106,10 +120,15 @@ async function main() {
   const onFail = (what, e) => { failed.push(what); console.error('FAILED', what, '-', e.message); };
   const watchlist = JSON.parse(await readFile(path.join(root, 'data/watchlist.json'), 'utf8'));
   const [news, quotes] = await Promise.all([collectNews(SOURCES, getText, onFail), collectQuotes(watchlist, getText, onFail)]);
-  const feed = { updated: new Date().toISOString(), news, quotes };
+  const file = path.join(root, 'data/feed.json');
+  const prev = await readFile(file, 'utf8').then(JSON.parse, () => null);
+  const fresh = { updated: new Date().toISOString(), news, quotes };
+  if (isEmptyFeed(fresh)) { console.error('Every source failed; keeping old feed.'); process.exitCode = 1; return; }
+  const feed = mergeWithPrevious(prev, fresh);
+  if (!feedChanged(prev, feed)) { console.log('No change; feed not rewritten.'); return; }
   await mkdir(path.join(root, 'data'), { recursive: true });
-  await writeFile(path.join(root, 'data/feed.json'), JSON.stringify(feed, null, 1) + '\n');
-  console.log(Object.entries(news).map(([k, v]) => `${k}:${v.length}`).join(' '), `quotes:${quotes.length}`, `failed:${failed.length ? failed.join(', ') : 'none'}`);
+  await writeFile(file, JSON.stringify(feed, null, 1) + '\n');
+  console.log(Object.entries(feed.news).map(([k, v]) => `${k}:${v.length}`).join(' '), `quotes:${feed.quotes.length}`, `failed:${failed.length ? failed.join(', ') : 'none'}`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
