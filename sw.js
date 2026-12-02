@@ -1,7 +1,7 @@
 // Stale-while-revalidate for the app shell; network-first (cache fallback) for data/feed.json.
-const CACHE = "toby-v2"; // bump on release
+const CACHE = "toby-v3"; // bump on release
 const SHELL = ["./", "index.html", "app.css", "manifest.webmanifest", "src/app.js",
-  "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
+  "fonts/orbitron.woff2", "fonts/exo2.woff2", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

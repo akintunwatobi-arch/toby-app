@@ -1,7 +1,7 @@
-:root { --bg:#111114; --card:#1c1c22; --text:#f4f4f6; --dim:#9a9aa6; --accent:#7c9cff; --bar:56px; }
+:root { --bg:#0a0a1a; --card:rgba(255,255,255,.08); --text:#f4f4f8; --dim:#a8a8c0; --accent:#22d3ee; --bar:56px; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
-  font:17px/1.4 -apple-system, system-ui, sans-serif; }
+  font:17px/1.4 'Exo 2', system-ui, sans-serif; }
 #view { position:fixed; inset:0 0 calc(var(--bar) + env(safe-area-inset-bottom)) 0;
   overflow-y:auto; padding:calc(16px + env(safe-area-inset-top)) 16px 24px; }
 #view h1 { font-size:28px; margin:0 0 16px; }
@@ -76,3 +76,26 @@ html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
 .t-note { margin:4px 0; overflow-wrap:anywhere; }
 .t-sunday { outline:2px solid var(--accent); }
 .t-past { padding:8px 0; border-bottom:1px solid #2a2a33; overflow-wrap:anywhere; }
+
+/* Glass glow theme (Orbitron + Exo 2) */
+@font-face { font-family:'Orbitron'; src:url(fonts/orbitron.woff2) format('woff2'); font-weight:600 800; font-display:swap; }
+@font-face { font-family:'Exo 2'; src:url(fonts/exo2.woff2) format('woff2'); font-weight:400 700; font-display:swap; }
+:root { --grad:linear-gradient(135deg,#8b5cf6,#22d3ee); --glass-line:rgba(255,255,255,.16); }
+html, body { background:radial-gradient(circle at 15% 0,#3b1d8f 0,transparent 45%),radial-gradient(circle at 95% 40%,#0e6b8f 0,transparent 40%),#0a0a1a fixed; }
+#view h1, .t-card h2, .t-big, .t-time, .t-top { font-family:Orbitron, system-ui, sans-serif; }
+#view h1 { font-size:22px; background:linear-gradient(90deg,#fff,#a5b4fc); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.t-card { background:var(--card); border:1px solid var(--glass-line); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); box-shadow:0 8px 30px rgba(0,0,0,.35); }
+.t-card h2 { font-size:17px; }
+#tabs { background:rgba(255,255,255,.07); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border-top:1px solid var(--glass-line); }
+#tabs button.on { color:var(--accent); text-shadow:0 0 8px var(--accent); }
+.today .t-primary, .t-link { background:var(--grad); color:#fff; font-family:Orbitron, system-ui, sans-serif; box-shadow:0 0 22px rgba(139,92,246,.55); }
+.today button, .t-tag, .t-bar, .t-mtrack { background:rgba(255,255,255,.1); }
+.today input[type=text], .today textarea { background:rgba(0,0,0,.25); border-color:var(--glass-line); }
+.today .t-habit.on, .today .t-chip.on { background:rgba(139,92,246,.35); box-shadow:0 0 14px rgba(139,92,246,.5); }
+.today .t-habit, .today .t-chip { background:rgba(255,255,255,.1); }
+.today .t-mood.on { background:var(--grad); }
+.t-barfill, .t-mbar { background:var(--grad); }
+.t-headline, .t-watch, .t-past { border-bottom-color:var(--glass-line); }
+.t-item input[type=checkbox] { accent-color:#8b5cf6; }
+@media (prefers-reduced-motion: no-preference) { .t-card { animation:rise .4s ease both; } }
+@keyframes rise { from { opacity:0; transform:translateY(10px); } }
