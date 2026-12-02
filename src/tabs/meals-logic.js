@@ -1,5 +1,6 @@
 import { cleanCalGoal, mealsOn } from './health-logic.js';
 import { isObj, asArray } from '../guards.js';
+import { priceKey, unitFactor, packsFor } from './prices-logic.js';
 
 export const SLOTS = ['breakfast', 'lunch', 'dinner', 'snack'];
 export const SIZES = [1, 1.5];
@@ -260,7 +261,8 @@ export function planWeek({ library, overrides = {}, target, weeklyBudget = null,
 }
 
 // ---- grocery list: ingredients merged across plans, scaled by size ----
-export function groceryList(plans, library, overrides = {}) {
+// Without `prices` the total is the sum of meal costs. With `prices` (effectivePrices) the list is bought in whole packs.
+export function groceryList(plans, library, overrides = {}, prices = null) {
   const byId = new Map(library.map((m) => [m.id, m]));
   const merged = new Map();
   let total = 0;
@@ -276,8 +278,25 @@ export function groceryList(plans, library, overrides = {}) {
       }
     }
   }
-  const lines = [...merged.values()].map((l) => ({ ...l, qty: Math.round(l.qty * 100) / 100 })).sort((a, b) => a.name.localeCompare(b.name));
-  return { lines, total: round2(total) };
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const lines = [...merged.values()].map((l) => ({ ...l, qty: Math.round(l.qty * 100) / 100 })).sort(byName);
+  if (!prices) return { lines, total: round2(total) };
+  const packed = new Map();
+  const loose = [];
+  for (const l of merged.values()) {
+    const it = prices[priceKey(l.name)];
+    const f = it ? unitFactor(it, l.unit) : null;
+    if (f === null) { loose.push({ name: l.name, unit: l.unit, qty: Math.round(l.qty * 100) / 100, packs: null, cost: null }); continue; }
+    const cur = packed.get(priceKey(l.name)) || { name: l.name, it, need: 0 };
+    cur.need += l.qty * f;
+    packed.set(priceKey(l.name), cur);
+  }
+  const bought = [...packed.values()].map(({ name, it, need }) => {
+    const packs = packsFor(need, it.pack_size);
+    return { name, unit: it.unit, qty: Math.round(need * 100) / 100, packs, pack: it.pack, cost: round2(packs * it.pack_price_usd), edited: !!it.edited };
+  });
+  const all = [...bought, ...loose].sort(byName);
+  return { lines: all, total: round2(bought.reduce((s, l) => s + l.cost, 0)), mealsCost: round2(total), unpriced: loose.length };
 }
 
 // ---- tracker extras ----

@@ -4,6 +4,7 @@ import { h, card, empty } from '../ui.js';
 import { DAY_NAMES, dayIndex, cleanMeals, mealsOn, dayTotal, last7Totals, pct, parseCal, shift } from './health-logic.js';
 import { GOALS, ACTIVITY, FLOOR, cleanProfile, parseProfile, cleanGoal, resolveTarget, cleanBudget, parseMoney, cleanOverrides, budgetStatus,
   cleanLibrary, mealCost, cleanMealPlan, prunePlan, planTotals, judge, planDay, planWeek, groceryList, dayProtein, parseGrams } from './meals-logic.js';
+import { cleanPriceTable, cleanPriceOverrides, effectivePrices, applyPrices, parsePackPrice, priceKey } from './prices-logic.js';
 
 const SAFETY = 'Estimates only, not medical advice. Talk to a doctor before big diet changes.';
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
@@ -11,12 +12,20 @@ const money = (n) => `$${n.toFixed(2)}`;
 const fmt = (n) => n.toLocaleString('en-US');
 const seed = () => Math.floor(Math.random() * 2 ** 31);
 const note = (text, cls = 't-note') => h('p', { class: cls, text });
+const PRICE_NOTE = 'Walmart-style estimates, not live prices. Edit any price to match your store.';
 
 let libPromise = null;
 const getLibrary = () => (libPromise ||= fetch('data/meals.json').then((r) => (r.ok ? r.json() : [])).catch(() => []).then((l) => {
   const lib = cleanLibrary(l);
   if (!lib.length) libPromise = null; // try again next visit
   return lib;
+}));
+
+let pricePromise = null;
+const getPrices = () => (pricePromise ||= fetch('data/prices.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((p) => {
+  const table = cleanPriceTable(p);
+  if (!Object.keys(table.items).length) pricePromise = null; // try again next visit; meals fall back to their own estimates
+  return table;
 }));
 
 const read = () => {
@@ -27,6 +36,7 @@ const read = () => {
     budget: cleanBudget(load('weeklyBudget', null)),
     plan: cleanMealPlan(load('mealPlan', {})),
     over: cleanOverrides(load('mealCostOverrides', {})),
+    priceOv: cleanPriceOverrides(load('priceOverrides', {})),
     meals: cleanMeals(load('meals', {})),
     calGoal: load('calGoal', null),
   };
@@ -36,13 +46,17 @@ const read = () => {
 
 const storePlans = (s, patch) => save('mealPlan', prunePlan({ ...s.plan, ...patch }, shift(s.day, -14)));
 
-export function mealCards(workout = null) { // workout card sits right after Today's plan
+export function mealCards(workout = null) { // workout card sits after Budget & groceries
   const box = h('div');
-  let lib = null; // null = loading, [] = failed
+  let raw = null; // meal library: null = loading, [] = failed
+  let table = { asOf: null, items: {} }; // ingredient price table; empty = meals use their own estimates
   let profileOpen = false;
+  let pricesOpen = false;
   const draw = () => {
     const s = read();
-    box.replaceChildren(profileCard(s), planCard(s), ...(workout ? [workout] : []), weekCard(s), trackerCard(s));
+    s.prices = effectivePrices(table, s.priceOv);
+    s.lib = raw && raw.length ? applyPrices(raw, s.prices) : raw;
+    box.replaceChildren(profileCard(s), planCard(s), budgetCard(s), ...(workout ? [workout] : []), trackerCard(s));
     box.classList.add('m-still'); // the entrance animation plays once, not on every tap
   };
 
@@ -121,6 +135,7 @@ export function mealCards(workout = null) { // workout card sits right after Tod
     const title = "Today's plan";
     const t = s.target;
     if (!t || t.source !== 'profile') return card(title, empty('Set up your profile above to get a meal plan.'));
+    const lib = s.lib;
     if (lib === null) return card(title, empty('Loading meals...'));
     if (!lib.length) return card(title, empty("The meal list didn't load. Check your connection and reopen this tab."));
     const msg = h('p', { class: 't-dim t-tight', role: 'status' });
@@ -163,11 +178,30 @@ export function mealCards(workout = null) { // workout card sits right after Tod
         note(`Protein ${tot.protein} g of ${t.protein} g · Cost ${money(tot.cost)}${daily ? ` of ${money(daily)} a day` : ''}`),
         note(status, j.over > 0 || !j.calOk ? 't-best' : 't-dim t-tight'));
     } else kids.push(empty(`Build a day of meals around ${fmt(t.kcal)} kcal.`));
-    kids.push(go, msg, note('Prices are rough US estimates. The box is the price of one serving: edit it to match your store, clear it to reset.', 't-dim t-tight'));
+    kids.push(go, msg, note(`${PRICE_NOTE} The box is the price of one serving: edit it, or clear it to reset.`, 't-dim t-tight'));
     return card(title, ...kids);
   }
 
-  function weekCard(s) {
+  // A pack-price box for one ingredient. Blank resets to the table price.
+  const packBox = (s, key, it, msg) => {
+    const input = h('input', { type: 'text', inputmode: 'decimal', 'aria-label': `Pack price for ${key}`, value: it.pack_price_usd.toFixed(2) });
+    input.addEventListener('change', () => {
+      const text = input.value.trim();
+      const next = { ...s.priceOv };
+      if (text === '') delete next[key];
+      else {
+        const v = parsePackPrice(text);
+        if (v === null) { msg.textContent = 'Enter a price like 3.49, or clear it to reset'; return; }
+        if (v === table.items[key].pack_price_usd) delete next[key]; else next[key] = v;
+      }
+      save('priceOverrides', next); draw();
+    });
+    return h('label', { class: 'm-cost' }, h('span', { text: '$' }), input, it.edited ? h('span', { class: 't-tag', text: 'edited' }) : null);
+  };
+
+  function budgetCard(s) {
+    const title = 'Budget & groceries';
+    const lib = s.lib;
     const t = s.target;
     const ready = t && t.source === 'profile' && lib && lib.length;
     const msg = h('p', { class: 't-dim t-tight', role: 'status' });
@@ -180,10 +214,12 @@ export function mealCards(workout = null) { // workout card sits right after Tod
       if (v === null || v <= 0) { msg.textContent = 'Enter an amount like 70, or clear it for no budget'; return; }
       save('weeklyBudget', v); draw();
     } } });
-    const kids = [h('div', { class: 't-row' }, bIn, setB), note(s.budget ? `Budget: ${money(s.budget)} a week, about ${money(s.budget / 7)} a day.` : 'No budget set, so plans can cost whatever they cost.', 't-dim t-tight')];
+    const priced = Object.keys(table.items).length > 0;
+    const kids = [h('div', { class: 't-row' }, bIn, setB), note(s.budget ? `Budget: ${money(s.budget)} a week, about ${money(s.budget / 7)} a day.` : 'No budget set, so plans can cost whatever they cost.', 't-dim t-tight'),
+      note(priced ? `${PRICE_NOTE}${table.asOf ? ` Prices as of ${table.asOf}.` : ''}` : "The price list didn't load, so meals use their own rough estimates.", 't-dim t-tight')];
     if (!ready) {
       kids.push(empty('Set up your profile to plan a week.'), msg);
-      return card('Week, budget and groceries', ...kids);
+      return card(title, ...kids);
     }
     const days = Array.from({ length: 7 }, (_, i) => shift(s.day, i));
     kids.push(h('button', { class: 't-primary', text: 'Plan my week', on: { click: () => {
@@ -203,22 +239,36 @@ export function mealCards(workout = null) { // workout card sits right after Tod
       kids.push(note(st.budget
         ? (st.over > 0 ? `Planned meals are ${money(st.over)} over budget. This is the cheapest mix I could build, so a higher budget or lower prices would help.` : `${money(st.left)} left in the budget. Estimated.`)
         : `Estimated cost of ${planned.length} planned ${planned.length === 1 ? 'day' : 'days'}.`, st.over > 0 ? 't-best' : 't-dim t-tight'));
-      for (const x of tots) {
-        kids.push(h('div', { class: 'm-day' },
+      kids.push(h('details', { class: 't-details' }, h('summary', { text: 'Day by day' }),
+        ...tots.map((x) => h('div', { class: 'm-day' },
           h('p', { class: 'm-meta' }, h('strong', { text: x.d === s.day ? 'Today' : DAY_NAMES[dayIndex(x.d)] }), h('span', { text: ` ${fmt(x.kcal)} kcal · ${x.protein} g protein · ${money(x.cost)}` })),
-          h('p', { class: 'm-ing', text: x.lines.map((l) => l.meal.name).join(', ') })));
-      }
-      const g = groceryList(planned.map((d) => s.plan[d]), lib, s.over);
+          h('p', { class: 'm-ing', text: x.lines.map((l) => l.meal.name).join(', ') })))));
+      const g = groceryList(planned.map((d) => s.plan[d]), lib, s.over, priced ? s.prices : null);
       kids.push(h('details', { class: 't-details' }, h('summary', { text: `Grocery list (${g.lines.length} items, about ${money(g.total)})` }),
-        ...g.lines.map((l) => h('p', { class: 't-note', text: `${Number(l.qty.toFixed(2))} ${l.unit} ${l.name}` })),
-        note(`Estimated total ${money(g.total)}. Rough US estimates.`, 't-best')));
+        ...g.lines.map((l) => note(l.packs ? `Buy ${l.packs} x ${l.pack} ${l.name} · ${money(l.cost)}` : `${Number(l.qty.toFixed(2))} ${l.unit} ${l.name}`)),
+        note(priced ? `Estimated shopping total ${money(g.total)} in whole packs. Your meals use about ${money(g.mealsCost)} of it and the leftovers carry over.${g.unpriced ? ` ${g.unpriced} item${g.unpriced === 1 ? ' has' : 's have'} no price and ${g.unpriced === 1 ? "isn't" : "aren't"} counted.` : ''}`
+          : `Estimated total ${money(g.total)}. Rough US estimates.`, 't-best')));
+      const keys = g.lines.filter((l) => l.packs && s.prices[priceKey(l.name)]).map((l) => priceKey(l.name));
       const used = [...new Map(tots.flatMap((x) => x.lines).map((l) => [l.meal.id, l.meal])).values()];
-      kids.push(h('details', { class: 't-details' }, h('summary', { text: 'Edit meal prices' }),
-        note('Price for one serving. Clear a box to go back to the estimate.', 't-dim t-tight'),
-        ...used.map((m) => h('div', { class: 'm-price' }, h('span', { class: 't-grow', text: m.name }), costBox(s, m, msg)))));
-    } else kids.push(empty('Plan your week to see the cost and a grocery list.'));
+      kids.push(editPrices(s, keys, used, msg));
+    } else {
+      kids.push(empty('Plan your week to see the cost and a grocery list.'));
+      kids.push(editPrices(s, Object.keys(s.prices).sort(), [], msg));
+    }
     kids.push(msg);
-    return card('Week, budget and groceries', ...kids);
+    return card(title, ...kids);
+  }
+
+  function editPrices(s, keys, meals, msg) {
+    const rows = keys.map((k) => h('div', { class: 'm-price' }, h('span', { class: 't-grow', text: `${k} (${s.prices[k].pack})` }), packBox(s, k, s.prices[k], msg)));
+    const det = h('details', { class: 't-details' }, h('summary', { text: 'Edit prices' }),
+      rows.length ? note('Price of one pack at your store. Clear a box to go back to the estimate.', 't-dim t-tight') : empty('No ingredient prices loaded.'),
+      ...rows,
+      ...(meals.length ? [h('h3', { text: 'Whole meals' }), note('A price for one serving. It replaces the ingredient math for that meal. Clear it to reset.', 't-dim t-tight'),
+        ...meals.map((m) => h('div', { class: 'm-price' }, h('span', { class: 't-grow', text: m.name }), costBox(s, m, msg)))] : []));
+    det.open = pricesOpen; // stays open while you edit several prices
+    det.addEventListener('toggle', () => { pricesOpen = det.open; });
+    return det;
   }
 
   function trackerCard(s) {
@@ -264,6 +314,6 @@ export function mealCards(workout = null) { // workout card sits right after Tod
   }
 
   draw();
-  getLibrary().then((l) => { lib = l; if (box.isConnected) draw(); });
+  Promise.all([getLibrary(), getPrices()]).then(([l, p]) => { raw = l; table = p; if (box.isConnected) draw(); });
   return box;
 }

@@ -32,10 +32,10 @@ function deleteHabit(id) {
 }
 
 // ---- sections: each returns an element and redraws itself via ctx.refresh ----
-function headerSection() {
+function headerSection(wx) {
   const now = new Date();
   const date = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'America/Indiana/Indianapolis' });
-  return h('header', {}, h('h1', { text: greeting(now) }), h('p', { class: 't-dim', text: date }));
+  return h('header', {}, h('h1', { text: greeting(now) }), h('p', { class: 't-dim', text: date }), wx);
 }
 
 function askSection() {
@@ -55,18 +55,17 @@ function dailySection(lists) {
   const day = today();
   const v = todayVerse(day, lists.verses);
   const q = todayQuote(day, lists.quotes);
-  if (!v && !q) return card('Daily', empty('Your verse and quote show up here.'));
-  return card('Daily',
+  if (!v && !q) return h('section', { class: 't-card t-compact' }, h('h2', { text: 'Daily' }), empty('Your verse and quote show up here.'));
+  return h('section', { class: 't-card t-compact' }, h('h2', { text: 'Daily' }),
     v && h('blockquote', { text: `"${v.text}"` }, h('cite', { text: ` ${v.ref}` })),
+    v && q && h('hr', { class: 't-div' }),
     q && h('blockquote', { text: `"${q.text}"` }, h('cite', { text: ` ${q.author}` })));
 }
 
+// One line under the date, like "37°F · Clear sky".
 function weatherSection(w) {
-  if (!w) return card('Weather', empty('No weather yet. It loads when you are online.'));
-  return card('Weather',
-    h('p', { class: 't-big', text: `${w.tempF}°F · ${w.summary}` }),
-    w.rainSoon && h('p', { text: 'Rain likely in the next 6 hours' }),
-    w.stale && h('span', { class: 't-tag', text: 'offline' }));
+  if (!w) return h('p', { class: 't-wx', text: 'No weather yet. It loads when you are online.' });
+  return h('p', { class: 't-wx', text: `${w.tempF}°F · ${w.summary}${w.rainSoon ? ' · rain soon' : ''}${w.stale ? ' · offline' : ''}` });
 }
 
 function planPanel(ctx) {
@@ -240,7 +239,7 @@ export default async function render(root) {
   slots.habits = habitsSection(ctx);
   slots.wrap = wrapSection();
   const daily = h('div');
-  box.append(headerSection(), slots.plan, slots.tasks, slots.habits, askSection(), backupSection(), daily, slots.weather, focusSection(), moodSection(), slots.wrap);
+  box.append(headerSection(slots.weather), daily, slots.plan, slots.tasks, slots.habits, askSection(), focusSection(), moodSection(), slots.wrap, backupSection());
   watchMidnight(root, box, render);
   const lists = await loadLists();
   daily.replaceWith(dailySection(lists));
