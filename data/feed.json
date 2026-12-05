@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-05T20:58:09.625Z",
+ "updated": "2026-12-05T21:56:42.362Z",
  "news": {
   "business": [
+   {
+    "title": "USC's business school to teach course on Beyoncé",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVQ0N0lJNjFEaEt1ZGxJcDVwUkNnN2hjSko2UVJwQUoxUG9YN1N5T3VyNUF1cVZvV0dWRC1nY1BIWm5fMUpGNE1IWG56Vnd6LUxmRVpJdmdDVG5oMkRSNUxURlRGa0J2MjdHay1mY0tTczRaaVpVdXBMdUFmTTdtcWtWenIxc25QWVpaeEhoOU84SVZ6SFc5N1ZKNEFOaURUZXU4VVI0c3liM1VMUFdRZ0JrcmxLby1ORVRiSDdjQzZEdUtw?oc=5",
+    "source": "New York Post",
+    "published": "2026-12-05T21:08:00.000Z"
+   },
    {
     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
@@ -67,15 +73,27 @@
     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
     "source": "MarketWatch",
     "published": "2026-12-05T16:16:00.000Z"
-   },
-   {
-    "title": "Chime Financial, Inc. (CHYM) stock price, news, quote and history",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EMjBjUFNwdnpHRDJlcTU5SGFzTzdIaUdqSjZMSDZNenBualVSYkI1R2IxaXY3X1ZKSlQ0dl9MNzc3RW55TGljbks1NVZIczU5LWc?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-05T16:11:36.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
+    "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-bold/",
+    "source": "Highsnobiety",
+    "published": "2026-12-05T21:43:38.000Z"
+   },
+   {
+    "title": "Kyle Wilson's Getting His Own Swaggy Skate-Engineered Air Maxes",
+    "link": "https://www.highsnobiety.com/p/kyle-wilson-nike-sb-air-max-95-sneakers/",
+    "source": "Highsnobiety",
+    "published": "2026-12-05T21:14:08.000Z"
+   },
+   {
+    "title": "The New Balance 2010 Toys With A Tweed Foundation",
+    "link": "https://sneakernews.com/2026/12/05/new-balance-2010-tweed-release-date/",
+    "source": "Sneaker News",
+    "published": "2026-12-05T21:00:51.000Z"
+   },
    {
     "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
     "link": "https://www.highsnobiety.com/p/jordan-1-mid-quilted-red/",
@@ -129,24 +147,6 @@
     "link": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
     "source": "Hypebeast",
     "published": "2026-12-05T10:00:13.000Z"
-   },
-   {
-    "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
-    "link": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
-    "source": "Hypebeast",
-    "published": "2026-12-05T08:00:27.000Z"
-   },
-   {
-    "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
-    "link": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
-    "source": "Hypebeast",
-    "published": "2026-12-05T06:00:24.000Z"
-   },
-   {
-    "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
-    "link": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
-    "source": "Hypebeast",
-    "published": "2026-12-05T04:00:46.000Z"
    }
   ],
   "tech": [
@@ -155,6 +155,12 @@
     "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "published": "2026-12-05T20:56:26.000Z"
+   },
+   {
+    "title": "Yo, one of the most pointless apps ever, is back",
+    "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+    "source": "The Verge",
+    "published": "2026-12-05T20:55:57.000Z"
    },
    {
     "title": "Fortnite launches its ‘next era’ with a new way to play",
@@ -211,16 +217,10 @@
     "published": "2026-12-05T15:00:00.000Z"
    },
    {
-    "title": "FDA's new tech targets childhood cancer",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Cem1WZ0FpNkVlaDk4ZGJ3VmttaUVhZ2k3MXdDUTJMc0ZxcTg0NDhNUFpITUk4dGJYRWxPSjhxT2lCVkx6NHo0Sy1NOXU2ZUdtT2k1Rkd3?oc=5",
-    "source": "Fox News",
-    "published": "2026-12-05T14:57:34.000Z"
-   },
-   {
-    "title": "After his team blew a 19-point lead in its Big 12 title game loss to Utah, Texas Tech coach Joey McGuire says officials weren't 'at a championship level'",
-    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWmNKU3BLOUJkcXVwWGtSZ1JRb0J5Vk01azVfZ0tnamdjMVlJeGM5XzV4UmlRdnVLbFU3LVBhdEVhUlhnX2M1NjJmZVVlVWs5RFdVbVN2U0ROZWtCWF9mbHJTSjVYNmxJTWJBMkdDOU13M21nWDk3bXAtdUFRUjhhQzdTeE9MeHBYWG8ya2tiamw3eGhZeHZ0SnhlUzhFbG9Kc1B0XzYxNW5sRmFmc25oWjQxamJQVFhnRGFiODJaRUthem05TEdlaXM5bHpSQkF6SlpCU2NCVlFTSWM4LWhMQ0JNMmtFSFR2V2I4Nl8xNGh4aVJ0MjdXNVNiYXpFRjJNR1NLNm9XVjVDUDhaYmgxR3BhTEZXVlc0dnpLMGRHcjV6YWFFck9YUy1iRUNocmlfd2gwSzFPZVVWTHh3TXpIaTVaWkJDZ3VBZktoMA?oc=5",
-    "source": "Yahoo Sports",
-    "published": "2026-12-05T14:11:17.000Z"
+    "title": "Datang Telecom Technology(600198) Stock Price Today | Quotes & News",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQNkdCamlnejBxVndxVjdYTTdWdUxZN0h3UU5IOEItLUFxVFVQcGI5RVFPbU5MeE5nTi1YZU4yZnNULWY5SEpiUE1PZFZPZE05WG1peWxkbmI3NmM2RUY2VjJpQ2I2OEVPQ3I0Znk3RW5mMEdXOF9tNWM4dXVSZ3A4RlBqS0x5cVRJT3dOenlnRG9hNkQ1ZVVTX0NxRVRUQ0VrTFk3V04ydlRiM2JBc0RrYmJiRHpPdmNIaGFXampvbExnQ3NibzhSdVdtLTB3dDVhMlZkU1ZNUThJakVVMTFhYTIyWHo5T3ZJNGpkdVQxYkVSaVM2TmlWMl9aRzZPUDB1d1pYZ25lRktGbHhsUzFxcXlqcWdFSFFfQnZtWWY0OThLZVQ0WElxYg?oc=5",
+    "source": "Moomoo",
+    "published": "2026-12-05T14:59:33.000Z"
    }
   ],
   "world": [
@@ -228,73 +228,73 @@
     "title": "US military executes Fort Hood attacker by firing squad",
     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-05T20:56:05.000Z"
+    "published": "2026-12-05T21:48:29.000Z"
    },
    {
-    "title": "Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlGSkVYVGJhdnJBa3JZNEJmUFNwb0JGNFdaM3FKUmNVOC14Q0JOQmllaEhibUNaMnFWUksyaW1ZQWlrZFlobk45SXBmdVdaV1JCVk5CUWJpZnpjdlh5VW5NenAzNmJCcl93blhnd2RRaVFWdkNxZmN1aVhBaEVmQXp4bWp4Z3JxMFVJQ0xZMk9hMHB1S2owaWg3WkRwMUl6WlBCRUFFeXBKaUJNM0dOa2Utd1g4akl4bTBn?oc=5",
-    "source": "Audacy",
-    "published": "2026-12-05T20:35:00.000Z"
-   },
-   {
-    "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+    "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+    "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T20:34:40.000Z"
+    "published": "2026-12-05T21:44:31.000Z"
    },
    {
-    "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+    "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T20:34:22.000Z"
+    "published": "2026-12-05T21:37:14.000Z"
    },
    {
-    "title": "England seal Women’s World Cup berth, Iceland reach finals for first time",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3ZQeVJodE56dHhLajJRWnpiY3ZyOUxWejRjck1oWV9GWDBZcXVhQ0RPWlJIZzltclk1ZndObnhRR3ZkbDFhR0kyVzBHM3ZwMnBkQXdTT2x6MWk2bkg5cDBwUXU5WnVyOTVBZkp3RFNPNTBmcHdIM1BiVkNTSkRveGcxVFUzMW9acERfVkNBOEJLNTlkZDJ5SFplZ1RfbExsTUVhVlFrZm05RUg4bFQzM3Jidw?oc=5",
-    "source": "Arab News",
-    "published": "2026-12-05T20:32:14.000Z"
+    "title": "World news today: US F-16 lost near Hormuz, Pakistan mine attack",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNkN4Nmw4alpaVnpFYklhem1iUWVZenlSLTdIMS14NWY5RkNkYk9GOVg2eV9xdkdublJtV3lwVEozQUVIOTRPenVrZUdlM0FiUUZOcHVsblprdmU0SmM0c250SzBxLWVDYk11dnFMdw?oc=5",
+    "source": "DNE Africa",
+    "published": "2026-12-05T21:25:00.000Z"
    },
    {
-    "title": "Hezbollah supporters block roads in protest over disarmament",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+    "title": "Russia Ukraine War",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWNlYXdFYWx0RXhvaWpPYUJWa0laRGU0WlU3dmdmMjU0emlaOXVqNWlKc3h0TDRrRHlsNGVINWxfcW44SmttS1JNcHJFWnNWbWMyWE1nV2Q1WEdFdVR3a1FBSlEwT2lTSzV0TUc4bTZmei1QLWpYeS1hYkpqbDZhM29VaThmZDhwN2N4UXZIRmMxT1VKTmFoU0hSX1pjNG5FWE9DY2dGMA?oc=5",
+    "source": "WV News",
+    "published": "2026-12-05T21:18:52.000Z"
+   },
+   {
+    "title": "Iran’s national identity in the face of the US-Israeli War",
+    "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T20:31:14.000Z"
-   },
-   {
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-05T20:30:55.000Z"
-   },
-   {
-    "title": "Takeaways from Huang hearing",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblN2ZlZPNHJVVW5Na0RfbUh3emhkRW1UT3BRU0ZnOVNneWtBUVl2NTY3ejlFSjREbXVUMzVUcnlaemdRdUVpeXBQLVZ5SnQ1d3hqUFhtaUZXeTF2YXB1NlVzVV9CNHBudmtXV0o2Szk5ekhVX3ExSkxWMW5oZURKWHN3N1d4LVhod0ZDZEtOeDhSTFNCMnliTEFaZjNiUEgtYVY4YzRibVJyaG1GSHR6ZTlLTlNXUEJzbXJVc1QzeDY?oc=5",
-    "source": "news8000.com",
-    "published": "2026-12-05T20:30:00.000Z"
-   },
-   {
-    "title": "Greece tax site temporarily taken offline over cyber-attack",
-    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-05T20:16:36.000Z"
-   },
-   {
-    "title": "Is Iran’s influence weakening in Iraq?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-05T20:06:41.000Z"
+    "published": "2026-12-05T21:11:39.000Z"
    },
    {
     "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmNvc3pTV1pFMmlfcGZPcllrbDBZMEtHMzI0dHdoeC1VMkJVZUZsZTJHOXpnQmNjOE1FcDZyYVV0MzVDWXNkWDZ3T3FrMUlBNHhJUzM5WGxSdUhpaEV0Vy0xRFVROFdscmFsU1BwUy1TbTB4RkE?oc=5",
     "source": "CBC",
-    "published": "2026-12-05T20:04:04.000Z"
+    "published": "2026-12-05T21:11:24.000Z"
    },
    {
-    "title": "8 killed, including foreign workers, after militants seize hostages at Canadian-run mine in Pakistan",
-    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZVNLOVJUVnVzRnZ6SUdOZ3NiS2R6dHR1cnZ0bFZ4WEhZT1RiTHRsd28wd1RxcEhlTlROQXBSbVIyWUFmR2JTRXVLRk5qel84Wmhici10UWJfOTNGeGMwdlY3SjlHM01WdS1vWWROckhjanV3WmJBWkphTHNZY3lVUXQ3bU5pRkQ4LWxESVRLaVA4MFZKd1ZTV3E5U0hmN2ZWUWVpcExNNFZDTUpYd29rUmZndGRGclh1Q3hBcWgycTBrTHlzb0RMbWxfRDhWemUyU25Fc3V2MGhQbk1qamY3bU0zNmtrMUI1dFRtcVNuMXdNclJNSTh2dmpjcVVyT2ZNMk1Qenk5Tl9CSmJFX0FzQWxHdGpySU9KeS1GdmJuXzRSQQ?oc=5",
-    "source": "crossroadstoday.com",
-    "published": "2026-12-05T20:04:01.000Z"
+    "title": "Scottie Scheffler Announces Personal Family News Amid Hero World Challenge",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHZEOVJGYjZQY2pGTTBxWmNLdkNsR1FmMkVLQTQzQklqQ1h0TEpjUGpZa3VSc2IzYlhrWDg3WVFURUM1UG5MTm01b1otZ01yamZWMkdEbnJQeDlkZjFpaFBuejNxRjh0RW5sTkw4MTc3WnRCT0JnbXdBcjJNSC1DeXFUYUVHVUhGU19Td2VKa3FaTGQ2a2lOLXhBWG5OQQ?oc=5",
+    "source": "Yahoo Sports",
+    "published": "2026-12-05T21:07:20.000Z"
+   },
+   {
+    "title": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlp0RnJGeW5reDhjN2phZURqMHVISXZNc25nRXhpS25TZkVrZ3RsTHgwb1U1R2x6VC05Mk1GblJCTEliM3JVNlpsV3Y5alZPbnZwbGYxd1A3ancwaU11U1lmYkJQdHdCTS1NVDlLY3d3T3plNGJkQWR0aGxjVU1xOUh2NzBveUJ6NU9aUjduREpJZ2lkU3dTQUR2djRzQnd3emFLdnJUV0p4aWoxZTZfYi1oUFl6UQ?oc=5",
+    "source": "New York Post",
+    "published": "2026-12-05T21:04:15.000Z"
+   },
+   {
+    "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5",
+    "source": "UN News",
+    "published": "2026-12-05T21:00:00.000Z"
+   },
+   {
+    "title": "Man United fans block team bus, delaying Coventry match",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-05T20:52:02.000Z"
+   },
+   {
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T20:46:13.000Z"
    }
   ]
  },
