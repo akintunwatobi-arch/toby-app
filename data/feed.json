@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:03:55.637Z",
+ "updated": "2026-12-05T20:58:09.625Z",
  "news": {
   "business": [
    {
@@ -77,6 +77,12 @@
   ],
   "sneaker": [
    {
+    "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
+    "link": "https://www.highsnobiety.com/p/jordan-1-mid-quilted-red/",
+    "source": "Highsnobiety",
+    "published": "2026-12-05T20:14:08.000Z"
+   },
+   {
     "title": "APB Just Stitched Together the Most Gorgeous Nike Dunks of the Year",
     "link": "https://www.highsnobiety.com/p/apb-nike-dunk-low-2026/",
     "source": "Highsnobiety",
@@ -141,15 +147,27 @@
     "link": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
     "source": "Hypebeast",
     "published": "2026-12-05T04:00:46.000Z"
-   },
-   {
-    "title": "We Asked Everyone Their Favorite Song at Apple Music x Highsnobiety’s Replay Gallery",
-    "link": "https://www.highsnobiety.com/p/apple-music-replay-gallery-2026/",
-    "source": "Highsnobiety",
-    "published": "2026-12-05T03:17:48.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T20:56:26.000Z"
+   },
+   {
+    "title": "Fortnite launches its ‘next era’ with a new way to play",
+    "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "source": "The Verge",
+    "published": "2026-12-05T20:33:04.000Z"
+   },
+   {
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "source": "Ars Technica",
+    "published": "2026-12-05T20:24:32.000Z"
+   },
    {
     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
@@ -187,12 +205,6 @@
     "published": "2026-12-05T15:58:00.000Z"
    },
    {
-    "title": "Two-day symposium on technology, AI, cyber security held at JU",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSE5FSGFRRmItdFhfdnYwSmNSUXl2RlZvSEhSdVdLc2UtYnBGdUNqbjNIMWgxckM0ZmRJWVpoZWpHTURiVkJQckhiZw?oc=5",
-    "source": "Bangladesh Sangbad Sangstha (BSS)",
-    "published": "2026-12-05T15:23:36.000Z"
-   },
-   {
     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "source": "The Verge",
@@ -209,18 +221,6 @@
     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWmNKU3BLOUJkcXVwWGtSZ1JRb0J5Vk01azVfZ0tnamdjMVlJeGM5XzV4UmlRdnVLbFU3LVBhdEVhUlhnX2M1NjJmZVVlVWs5RFdVbVN2U0ROZWtCWF9mbHJTSjVYNmxJTWJBMkdDOU13M21nWDk3bXAtdUFRUjhhQzdTeE9MeHBYWG8ya2tiamw3eGhZeHZ0SnhlUzhFbG9Kc1B0XzYxNW5sRmFmc25oWjQxamJQVFhnRGFiODJaRUthem05TEdlaXM5bHpSQkF6SlpCU2NCVlFTSWM4LWhMQ0JNMmtFSFR2V2I4Nl8xNGh4aVJ0MjdXNVNiYXpFRjJNR1NLNm9XVjVDUDhaYmgxR3BhTEZXVlc0dnpLMGRHcjV6YWFFck9YUy1iRUNocmlfd2gwSzFPZVVWTHh3TXpIaTVaWkJDZ3VBZktoMA?oc=5",
     "source": "Yahoo Sports",
     "published": "2026-12-05T14:11:17.000Z"
-   },
-   {
-    "title": "Solitaire is having a moment",
-    "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-    "source": "The Verge",
-    "published": "2026-12-05T13:00:00.000Z"
-   },
-   {
-    "title": "A great new app for saving almost anything",
-    "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-    "source": "The Verge",
-    "published": "2026-12-05T13:00:00.000Z"
    }
   ],
   "world": [
@@ -228,73 +228,73 @@
     "title": "US military executes Fort Hood attacker by firing squad",
     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-05T20:02:03.000Z"
+    "published": "2026-12-05T20:56:05.000Z"
    },
    {
-    "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+    "title": "Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlGSkVYVGJhdnJBa3JZNEJmUFNwb0JGNFdaM3FKUmNVOC14Q0JOQmllaEhibUNaMnFWUksyaW1ZQWlrZFlobk45SXBmdVdaV1JCVk5CUWJpZnpjdlh5VW5NenAzNmJCcl93blhnd2RRaVFWdkNxZmN1aVhBaEVmQXp4bWp4Z3JxMFVJQ0xZMk9hMHB1S2owaWg3WkRwMUl6WlBCRUFFeXBKaUJNM0dOa2Utd1g4akl4bTBn?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-05T20:35:00.000Z"
+   },
+   {
+    "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T19:24:53.000Z"
+    "published": "2026-12-05T20:34:40.000Z"
    },
    {
-    "title": "8 killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
-    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWWlLaGRIZjlnNTUwWk9MTzhJdVRlelBUOEUwV2otcnBzbFRYOEg4aVJPeWo1bzVNUjJkNm1MRGVxZWh5dHUyZDViSmxUOU1nWWg0ZXNrX0hmWTBXYjhRS1hWV3pzYjhHVXhxV1A1Q1dlRGR3WWcyMFF0RnBrZXU2TkVod3B5ZnY5Y1Nad2RadEt2dnJoNUtpOWJydmFtNVNxSm9UVl9zQVM4X3BXWUlqdlRCeExUVzhwbjVDLWJnbVY3a0xPOUFRUzZoVG54bTkzLVBRak93Yk9MUWtzLTZzTWRxampXTU5TTnhSeWFROFNGYU1ZZ2xmYnFoMHR4Mkw4RVdGOGhCX2NKQUVTa1N6aS1sTTQzbWlsUUlJT2huX3pTUQ?oc=5",
-    "source": "AppleValleyNewsNow.com",
-    "published": "2026-12-05T19:22:09.000Z"
-   },
-   {
-    "title": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEF5SG9tZDg0VEs5NFNJSTRNcG9rYnU5M1VvXzFGVnVtR282aXZUQXVkcFVCYUpNYXd4bFRGUXlNbWZoX2treE4yM2UzeGpmRnFBQmNkVndqLVNoZVBwcEFlREp5ZUVxUHFJLWVoZi16dWYtdGpuZWM5OGN1VEoyZVR4MmdtVk1oTkhFU1VxeUZqcVdWSHYwTTR6MVlOd3VJOHJZRXY5a2U4dXdaNzlZUDJfZzdpZV9yZVlIazRGSjJYM1JyVWRLSjM1N2N1alRYTXfSAdcBQVVfeXFMTmxqQjhtcldCdy1hSVdJUXdRUGx0ZGdtZExKanAyenp2eW4zdW0wQjdGMGNjM1ZMYTVtakZoRjQteFF3SjQ1VzRzTGM0QjVNNVByMGFwU1pCWWE2clRmekxyeXdDRnZQTHozd2dLVklhLWcxTEoxX1ozMVhZM25peXFKY0NSakpoN0NscW55UTJFSjNScGlFQ0xOMUlndkRTV3kzZVhvM05uU3E3eTdLUGdnTEViMnBUMHdMX1BIazAwVUNaRFFraWdaWEtRaDhfblFJUUxTNkk?oc=5",
-    "source": "KELOLAND.com",
-    "published": "2026-12-05T19:19:28.000Z"
-   },
-   {
-    "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+    "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T19:17:39.000Z"
+    "published": "2026-12-05T20:34:22.000Z"
    },
    {
-    "title": "Daily life around the world, in photos",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3doeUVQczVQV1UzTjBzMjAxMTBiVmRJXy1EVkNaeXBPM0NjaGthUWVxZzVhQU1IbHd6cG9uUnJjb0JPS2dFYzIxN2FxS2JHbi1fQXJ6N0dET0M1ZDJUN2ViTXBLWlVvdXA0VzJHN29pN0JWbWlLLXF5dzVaODhrNw?oc=5",
-    "source": "WTOP News",
-    "published": "2026-12-05T19:06:58.000Z"
+    "title": "England seal Women’s World Cup berth, Iceland reach finals for first time",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3ZQeVJodE56dHhLajJRWnpiY3ZyOUxWejRjck1oWV9GWDBZcXVhQ0RPWlJIZzltclk1ZndObnhRR3ZkbDFhR0kyVzBHM3ZwMnBkQXdTT2x6MWk2bkg5cDBwUXU5WnVyOTVBZkp3RFNPNTBmcHdIM1BiVkNTSkRveGcxVFUzMW9acERfVkNBOEJLNTlkZDJ5SFplZ1RfbExsTUVhVlFrZm05RUg4bFQzM3Jidw?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-05T20:32:14.000Z"
    },
    {
-    "title": "Massive fire engulfs two warehouses in St Louis",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+    "title": "Hezbollah supporters block roads in protest over disarmament",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T19:06:12.000Z"
+    "published": "2026-12-05T20:31:14.000Z"
    },
    {
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-05T19:04:15.000Z"
+    "published": "2026-12-05T20:30:55.000Z"
    },
    {
-    "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T18:58:12.000Z"
+    "title": "Takeaways from Huang hearing",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblN2ZlZPNHJVVW5Na0RfbUh3emhkRW1UT3BRU0ZnOVNneWtBUVl2NTY3ejlFSjREbXVUMzVUcnlaemdRdUVpeXBQLVZ5SnQ1d3hqUFhtaUZXeTF2YXB1NlVzVV9CNHBudmtXV0o2Szk5ekhVX3ExSkxWMW5oZURKWHN3N1d4LVhod0ZDZEtOeDhSTFNCMnliTEFaZjNiUEgtYVY4YzRibVJyaG1GSHR6ZTlLTlNXUEJzbXJVc1QzeDY?oc=5",
+    "source": "news8000.com",
+    "published": "2026-12-05T20:30:00.000Z"
    },
    {
-    "title": "Hezbollah says it is launching political movement to defend its existence",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-05T18:55:01.000Z"
+    "published": "2026-12-05T20:16:36.000Z"
    },
    {
-    "title": "Amerindians who died in Paris' 'human zoo' arrive home in French Guiana 134 years later",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2V5TGFpVjl2WklFMk1CN2kwNzk4WHlYNGE3YXB5WWgyLWl6WGpjc201Rm50VGprSFpDUTRQZVc2a1BJSjctQ2RrT0RtSVNRNTJkRTB4NEpmQmtYdnVSdmM5ZV9lY3VUMjhIZ3p3N0tKdDVMVXhpTnIybmY1b013VFJ5b29tQUhmRGdqbmtWSmtIaUd5OGo2ZGhROWVJX2RmUnRKbkZJd0N5dzVZZVFNTDZoWGJQNHFtWTJ3dkQwYVhUeUt4NmJv?oc=5",
-    "source": "WSLS",
-    "published": "2026-12-05T18:50:13.000Z"
+    "title": "Is Iran’s influence weakening in Iraq?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-05T20:06:41.000Z"
    },
    {
-    "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLV9zQnpxSVdJbW10VmdyTEpXSEtjX3JUTVNXYXBXaG1rbjVXMFU5ZkZqZGtwZ2liNGd3SlAwRGRMdmVqYnozNmE2TTZwYUktWWwxODdRWlV3NnVWQ25mZTBMZ29oYTRCWUliWTZsRFJrVl9QUncyblZaODZQSHJpWE9qS0tpdEpZdGtydkJUdERDek1Fa1dGcHplM0xnOTlUOUVFVg?oc=5",
-    "source": "WRAL",
-    "published": "2026-12-05T18:08:51.000Z"
+    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmNvc3pTV1pFMmlfcGZPcllrbDBZMEtHMzI0dHdoeC1VMkJVZUZsZTJHOXpnQmNjOE1FcDZyYVV0MzVDWXNkWDZ3T3FrMUlBNHhJUzM5WGxSdUhpaEV0Vy0xRFVROFdscmFsU1BwUy1TbTB4RkE?oc=5",
+    "source": "CBC",
+    "published": "2026-12-05T20:04:04.000Z"
+   },
+   {
+    "title": "8 killed, including foreign workers, after militants seize hostages at Canadian-run mine in Pakistan",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZVNLOVJUVnVzRnZ6SUdOZ3NiS2R6dHR1cnZ0bFZ4WEhZT1RiTHRsd28wd1RxcEhlTlROQXBSbVIyWUFmR2JTRXVLRk5qel84Wmhici10UWJfOTNGeGMwdlY3SjlHM01WdS1vWWROckhjanV3WmJBWkphTHNZY3lVUXQ3bU5pRkQ4LWxESVRLaVA4MFZKd1ZTV3E5U0hmN2ZWUWVpcExNNFZDTUpYd29rUmZndGRGclh1Q3hBcWgycTBrTHlzb0RMbWxfRDhWemUyU25Fc3V2MGhQbk1qamY3bU0zNmtrMUI1dFRtcVNuMXdNclJNSTh2dmpjcVVyT2ZNMk1Qenk5Tl9CSmJFX0FzQWxHdGpySU9KeS1GdmJuXzRSQQ?oc=5",
+    "source": "crossroadstoday.com",
+    "published": "2026-12-05T20:04:01.000Z"
    }
   ]
  },
