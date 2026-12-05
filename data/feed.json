@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T05:19:37.931Z",
+ "updated": "2026-12-05T07:25:14.415Z",
  "news": {
   "business": [
+   {
+    "title": "Thousands of toys on offer from £1 at charity sale",
+    "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T07:16:33.000Z"
+   },
+   {
+    "title": "Edible Garden CEO calls Webster City factory strategic",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVlMZEkyS0dvdWV3QnZTSTFCdzNjenRzOUtROENSM2Rnc2s4VzJmaGJfakh3c0ppM0lhS1pXeFZuVDNMNUVPX05vODR0alp5SkZGMGg0Y3ZodENUU2I3WDJpZjVZdFpmVnZUaGwxU0tJNEFvakl0czNONmV0bDNwYWlVcEVhSWU4SFpleXItU1JLekQyUUg3alB5WFBNWElNbnp5ZUZlTGhyV1NxR2ZuUjNvZw?oc=5",
+    "source": "Messenger News",
+    "published": "2026-12-05T06:25:34.000Z"
+   },
+   {
+    "title": "BUSINESS BRIEFS: Dec. 5, 2026",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTJyQWFPU3M4R3NtYnlodFlNNHN3YU5hV3JSZUx2NndXSTlIamxqU3hoa25UNkNtMDI2MjhteEdyd1UzdHR2VFRIWlNHTTJHaXA4dHMydEJ1cTFrd0lLNWZWOWdBZ1pjcDEwWXhxM2s4cWNhcmFWNTRLTzN3R216MXpyY2Rja0JwR012RXZQNVoxNjNLR2pNV0NuemZ4OVZFbUFhYnhUZ2hET1o0?oc=5",
+    "source": "Goshen News",
+    "published": "2026-12-05T05:30:00.000Z"
+   },
+   {
+    "title": "Business bankruptcies increasing in Central Oregon",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeFhqdFlxNHJlZEdoT3plbjVKc2JvZExNQkZDWFYyUFlwc1JpUnRpX01XbUQ1R3laSkFpbTBSNkRQUVZZUzhXTU5xV3dydUcweFU2QjNsRV9ISVN0bWtGUXI2LWlQbkxjV053MzJsN0lraXBkLW9ndUM3VVFpZXIwNFJJdlk1cGNfWmV0VFRRaGpNWWF3VWJsZGQyQ1ZPNldpcG5jMUo3TGhJOVRhbDNoS3RKbVVjVm12X3hoTTk0TlpnUlktOHA5Qk1UOFhxWXZWNjRubkhBb2ZyNlNCRElZeTJfeTFwVXM?oc=5",
+    "source": "Central Oregon Daily",
+    "published": "2026-12-05T05:05:00.000Z"
+   },
    {
     "title": "Business Briefs for Saturday, Dec. 5, 2026",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGhlNmFmX2dYUmFVN1NtWTVWNXZCQXJqMElXdzVLSG1zMFZ1V3R3U3VWT21DcWdqSmdTcjBFYmhZS3VBc25zbG92XzJTaC1hbzIxM2JKWGU5dTNhWHZLM0hBX3JSX2NCS3JXVzV3b2JUdzgwTlcteVd3ZGxDNVlNVGlHQndwS2ZRd1hza09fSjJCeDNDNTgxalIzYzVod2wycnNDUXBpdFI4WjFZaGI3OExHZzRlOUFteVZCNHFlV0l2dXBtQmxPQUdR?oc=5",
@@ -49,33 +73,15 @@
     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
     "source": "MarketWatch",
     "published": "2026-12-05T02:02:00.000Z"
-   },
-   {
-    "title": "Businesses leaving plaza",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFeHg1bzgzVEk2d3k2RHpvRWVKMXRfaU1TYUdlMW93Y0JNN1h1aEdvRnl0SnJyX0ZWQ2VuSWdJLUpDZm5PajhiTWFXdkxwd2dTUkIyekxMOXNQdEhycFZGYmxHWFlodDY2NXdjcFd1RVViYnFYX3c?oc=5",
-    "source": "Sandusky Register",
-    "published": "2026-12-05T02:00:00.000Z"
-   },
-   {
-    "title": "Business bankruptcies increasing in Central Oregon",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeFhqdFlxNHJlZEdoT3plbjVKc2JvZExNQkZDWFYyUFlwc1JpUnRpX01XbUQ1R3laSkFpbTBSNkRQUVZZUzhXTU5xV3dydUcweFU2QjNsRV9ISVN0bWtGUXI2LWlQbkxjV053MzJsN0lraXBkLW9ndUM3VVFpZXIwNFJJdlk1cGNfWmV0VFRRaGpNWWF3VWJsZGQyQ1ZPNldpcG5jMUo3TGhJOVRhbDNoS3RKbVVjVm12X3hoTTk0TlpnUlktOHA5Qk1UOFhxWXZWNjRubkhBb2ZyNlNCRElZeTJfeTFwVXM?oc=5",
-    "source": "Central Oregon Daily",
-    "published": "2026-12-05T01:55:00.000Z"
-   },
-   {
-    "title": "20th annual Product of the Year winner announced",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnVMc0ZYb2M3Q2hvNmI1Vm5KbEFYWV9OU3lMZXJ5NG5wVnRDX215d09CNWNQT3BYdWpyNXZITVoyTW5TdV92Mi1IdXdBMU9ocVNtcTJHUUtrWVZFMk5pOWNPVUhFUTNUcnh0RDJyMlk1bDlPNTFKOC1McGtnOFlQdGZ3SkE0ZmdORUV2VzBuNnpGMDBnQW5oV1RlWEJaNDNOcldabzA3MA?oc=5",
-    "source": "New Hampshire Union Leader",
-    "published": "2026-12-05T01:51:39.000Z"
-   },
-   {
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-05T01:45:00.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
+    "link": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
+    "source": "Hypebeast",
+    "published": "2026-12-05T06:00:24.000Z"
+   },
    {
     "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
     "link": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
@@ -141,15 +147,39 @@
     "link": "https://www.highsnobiety.com/p/ald-new-balance/",
     "source": "Highsnobiety",
     "published": "2026-12-04T20:38:52.000Z"
-   },
-   {
-    "title": "Virgil Abloh Through The Lens Of Christina Paik",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenpGVnpzSXY4WnB0aXY0NkJYNHFxeFgwdmw4TWNUM3lneUxGc1dSMjc4SWc5dWJMWG9ETnJoenRndmV4QjEwemk0eGZLUHV4T0YyQ1dtM0YwcW0yQ21OVFJYUi0xaFRxMWthNWRJeTNYRmIycW1oMWZ1STdoV3lGY05LVWtoVEg0MmRyMmVYVUJpU2Jv?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-04T20:32:27.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T06:57:02.000Z"
+   },
+   {
+    "title": "5 thoughts from Texas Tech's loss to Utah in Big 12 championship: Can Red Raiders still get in?",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0JSRXVtb2w5U0NPUDJCd0c2WWlrS25BbHN3X0Q2ZmVJekp1Ync3NUI5cUxfV3plNTBfMmJZOTRURm9yQ2VIcG5nMGNTc0sxZW5qT3dzUlNrZWdyUVFoeHZDTy15TmJjdzlIaE50OUNLaWxlZjNKUnh3WUhBbE1qck4tMEhyRER4WGYzTUxqX0QtcF9nSFI4TEZZakpTdENGMHlTOEtrNTFtUGRxVjZjOTE0SQ?oc=5",
+    "source": "Dallas News",
+    "published": "2026-12-05T06:32:59.000Z"
+   },
+   {
+    "title": "How social media reacted to Utah’s huge comeback win over Texas Tech in the Big 12 championship game",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdE9GNlhINVpKT21lUWFYdDdLblE5dmlGQW9kNDVVclB0eWhtSEtsZURyYzZZRHd0eVRDSy00Tjg0eU13T3RQNktEUWhiQjNUODczaGZWSl9ZQ1J3dl9WaWRLNWFqV2h3akRYTk90UXd1Z2pNd1FCTVJZV01iUV8zak5GMnRHNDVPMURYbk95blk2NTctVFpwZE42NDd3Zw?oc=5",
+    "source": "Deseret News",
+    "published": "2026-12-05T05:49:00.000Z"
+   },
+   {
+    "title": "What does Utah's win over Texas Tech mean for College Football Playoff scenarios?",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFNDQ3hMdWdPOEo4NWhHRFR4ODNJS1VlZnFHMndlOGdwVlJENmltVVRJU3NjM3B1djNVVEY0SmJJQ0IxZ3NfeFMxa1oyaEVDQkllR3FTYnFYeFhHTXBodGtIWnJzTkRSbzRmeEVKQWZoaXpuU25QNlNwQ3pGcnlaV1Vqak1sTVdfSnMtLW9hajhUTWpIZEpQdnpGeHV3QUlkU3JaRnJUNlY?oc=5",
+    "source": "On3",
+    "published": "2026-12-05T05:14:36.000Z"
+   },
+   {
+    "title": "Australia Passes Digital Duty of Care Over US Objections",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNGJ4RlFubTdGN2V3bkhPVWZLNkxER3E2U1VBN3ZJb01XUlRlZzE4cWhGWXQ0MzhCNmpmUUdyVnk4R0RPUmNWSjVxNXBKbkxaWlJkUDlYUFlXSXF5ZWs4VWp0MkhpMTlaUXlaVDZkSEpYSkJnUGtoNUpVcTdodGttNzNIbTNnbTBlZXViRmM2NzFud3I5SVJFZUkzNWs?oc=5",
+    "source": "The Well News",
+    "published": "2026-12-05T05:03:20.000Z"
+   },
    {
     "title": "The biggest revelations of Jensen Huang's week in Washington",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
@@ -161,6 +191,18 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5",
     "source": "CBS News",
     "published": "2026-12-05T02:05:06.000Z"
+   },
+   {
+    "title": "What Players Should Know Before Using BingoPlus",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2JWb3drN0lCcjEtNHY1NkdyWVpMQ1l4TUY3YnN3YlRUOXcwcGhsdzc1eXh0VGJhZVF0WS1idl9uSEQ3SGk1Si1TdXdHSnp4d0wxTzVtemNHdjF5cWtxTURaVnlIaXFmeHRpNTR4MjF1SGZjRjdtOXBpMmk1eEwwaGtR?oc=5",
+    "source": "GISuser.com",
+    "published": "2026-12-05T01:40:44.000Z"
+   },
+   {
+    "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+    "source": "Yahoo Tech",
+    "published": "2026-12-05T01:20:08.000Z"
    },
    {
     "title": "China releases video of new humanoid robot soldier as rivalry with U.S. tech expands",
@@ -179,122 +221,80 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmkzb0dSUGNzZTczdDlaWFVpNzZZV1BJTnlZR01iRFltbGxCOFNFYmg4OGJzTnVOMFAwZ193d2RBQldvSkNLYmZYeHV4WnhFY2NfaXRmOGxValhEd0JWN2FSWDZrMUNGMTFSS0xsRkI5NTF5cnEzTFVaUHMtdE1WR3lMcmxYQnJucXVmZjV2V29qQkkycmwyZFpB0gGfAUFVX3lxTE9TRGpvMTZOMkpBeWp1ODBSQ0R5ajZLV1BfQkZWdUY1U0hTWDdpQkFtNE5GYVplV1lHZ1VPUzFxbjhzd2JhNk5RT1F0VmV2OWtlV09KNF9IaDJLVEJHaHEyd3FvSXQwQzNEeEtZZzFJV2ZSVi1OOGxSUnlNWnN2QnB1RVJrVVlsNEJnaktqbmFEVVZBemhMeHgyZ3RlYklkWQ?oc=5",
     "source": "WPRI.com",
     "published": "2026-12-05T00:40:25.000Z"
-   },
-   {
-    "title": "UKHotViews",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jaGhtdDUxam9jN19DNDFfSlEyY1gzZEVEekQ2Q001bGtGSTRkWU12TC1tdUJMYVlTWFQyYk9pTzRtMDBfWklYU3JjUUctelZ5ak5ELQ?oc=5",
-    "source": "TechMarketView",
-    "published": "2026-12-05T00:08:56.000Z"
-   },
-   {
-    "title": "What Players Should Know Before Using BingoPlus",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2JWb3drN0lCcjEtNHY1NkdyWVpMQ1l4TUY3YnN3YlRUOXcwcGhsdzc1eXh0VGJhZVF0WS1idl9uSEQ3SGk1Si1TdXdHSnp4d0wxTzVtemNHdjF5cWtxTURaVnlIaXFmeHRpNTR4MjF1SGZjRjdtOXBpMmk1eEwwaGtR?oc=5",
-    "source": "gisuser.com",
-    "published": "2026-12-05T00:06:37.000Z"
-   },
-   {
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "source": "The Verge",
-    "published": "2026-12-04T23:32:35.000Z"
-   },
-   {
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-    "source": "The Verge",
-    "published": "2026-12-04T22:57:28.000Z"
-   },
-   {
-    "title": "Drugs aren’t good for everyone",
-    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-    "source": "The Verge",
-    "published": "2026-12-04T22:57:14.000Z"
-   },
-   {
-    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-    "source": "Ars Technica",
-    "published": "2026-12-04T22:52:03.000Z"
-   },
-   {
-    "title": "Nvidia share price plunges 8% - as tech giant will delay financial report",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTExvN2kyaHUxNGpleWJPSjAtMkhEc0dpelVpTl8ydmdnbFJHNGxTSXZMSzRjNjRDRTctdndmTzYtWTVCUXBCd09LZGl1eG1PNVR1ckh3N2tRMGVWZklKSVV0cnBMLWZpM0xqcDhBeS1FSG1sMWtvQzVTWTdVT3ZjejBleXVNMnJrUUVGZGR5ekh5VzFFQjJ5OXg4Q1lGeVM2c1Q1ck4tcjBSUQ?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-04T22:41:12.000Z"
    }
   ],
   "world": [
    {
-    "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcDNjVVF4UHE5b3RKeFZZQl9Id3NaRl9ndzB6Ry1TdG9WanB5RllPaVRlQUllaVh1M0hiMU16N1B4bFVaMGRvUURybWdBTGloRzJyWno1YTg1eldGZ2pTRW1mNnl2bmVOSU55dkdDZVk4Qi1sX2lGQm5NZnctZndSa29WcXRCRDNkM0haVUtsbDJ0Y3JYQy1Samg1eGc4eUxZcnhaT1I1OFRlaUY0ZXVpcGlrb3FudGUzT0NlWlVzaWR2TjF0aUVOcG5xRm8?oc=5",
-    "source": "WRAL",
-    "published": "2026-12-05T05:07:15.000Z"
+    "title": "Nvidia misses quarterly report deadline, citing weaknesses",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03LVJhV0w1cV8wcEZNTlB0RzRSMWpYUVV2NktZc05uT0Q0YzQxTm9xNjVBTFcxZzF5T0x5ZWs5N0V6dzE0OElMajRrb0RUNW9xSWJ4UlphbWhvYkFFNV9GX0Q2dw?oc=5",
+    "source": "NHKニュース",
+    "published": "2026-12-05T07:00:24.000Z"
    },
    {
-    "title": "Trump mocks California county, renames forest after John Wayne",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+    "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+    "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T05:03:35.000Z"
+    "published": "2026-12-05T06:59:57.000Z"
    },
    {
-    "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODU3X0lzOUNmVTlZRDRsUi1BRktSYTc4TDNwcm82NFF5Q1oxNUt0c2tjN0V4VXNNSWpjNUs1akdGRXZzWEVxc0xtbXRYVmp5VnhCWm1iNzdkd2tPYVFYY1pud2lmS2o4NE13WVdkVlcwN0ZhdWozWExIM0JmZHp6X1ZMZGo0THE5S3djMC0zLW9WVXV5bHhDVUxDZExaaHhyU2hKUldSSTkyVGtSR2J5SEU3eFRRSGF2?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-05T05:03:00.000Z"
+    "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-05T06:59:50.000Z"
+   },
+   {
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T06:57:02.000Z"
+   },
+   {
+    "title": "Meet the face behind a viral AI chatbot",
+    "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T06:56:25.000Z"
+   },
+   {
+    "title": "US F-16 Fighter Jet Downed Near Strait of Hormuz",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNC1Wa1hoWGlvS2pDT3AtQk1wZExyZmw1NWZ4SG1LcjFsRGNfYXBLNldPZjVyLTUzRjNOclN4WVhsdC1Vb3F6Vk4xc21BMjQwTWFyQ2hoUlYtYWp3eDViS2JrQUdFU0IxM3otOUNBMURjV0thVGdoQ2pDbFdna2RwODRqWGswYkppN2x3eDY4b0NnVEhkTWc2Yks5MmtYajJpaTRF0gGoAUFVX3lxTE1iSUhsWEtEWTdKZHhsNWFDS1l5NTdYVjhVVzR5Y05Hb1hmYVVjbk1mbUZndTBxLUktVzJOQnBwOG9aVXkxcEo0cXI1c1VHMHJ5MnduNTVMOFo3cHE4M1JwbDRyU1JXbDRWMF9RVk5wUDBxTVZkZ2FKNzVaMEZIeTI4WVNIWnVmRmRleklBMkVOSFVMeUZNekVuZjNwZERTNXA0MmFjOXZ5cA?oc=5",
+    "source": "Tasnim",
+    "published": "2026-12-05T06:56:10.000Z"
    },
    {
     "title": "World’s ‘most beautiful’ village cracks down on overtourism",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTlVydTV0RVpQeGdPSF9jOVhQNlF0QVMxWnh6eGRHb0duS1o0aEFUMm5LeFBpeXJLejFiR0ozU3FjRHB4UVdDWHN6cjJsZGZjdlMyT1dLdTZoamRYdWdlZXowTW1aNkdDTkR6c3J0Vll5R2Z0X3o0b29PLWhURnZna0ZoT1JKRW1Wa09vRF9fcDdFRnB5WXFYVmRFZzJXZVZHYkxnaTl4ZmxRbGRoY0tpRTRleUw2aXNzTGdzMmE3SC1zVFhpcnhhY3g3RkVxQWFJZ2R1bGtweU1ySEhSbFlfLWhfQkNJUQ?oc=5",
     "source": "Nonstop Local News",
-    "published": "2026-12-05T04:45:26.000Z"
+    "published": "2026-12-05T06:45:43.000Z"
    },
    {
-    "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
-    "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+    "title": "US F-16 Pilot in Good Condition After Fighter Downed Near Iran, US Military Says",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXZ0Z0FuZ0pHSlFSWm1BenJPVmtvSGN5X2p4R1k1aWctMnZMQzkydVVaNkI3akE5OGNkdzRXRjhBZUpmTTZEU1RuZUZ1X2hZTFJncExCWjFaX0d5M3hGamNCS3h3OXJQTHFEcUNYbzFOcVlrbVluZVFEOVhuc3RVSVltdEZRRnRCZmpZTks5aW5HTTE2ckJUcVpHcjJmYWhuUk5hSzNnZHFNaTN2Y3JZYXNCaGZHczdmRkE?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-05T06:45:00.000Z"
+   },
+   {
+    "title": "US Army Prepares to Execute Fort Hood Shooter Nidal Hasan",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk1GWmxjNjQ3UEEyVHFPQTJVZ2Q3Um55b1pKUWJtREZ1Z2lieFJSY3Y2UXZ5Q09aZlJUMTBpREZOTFdXbG1IdXJpcWl1UUtuUzcyRU1fQWhoX0ROMnYtOFhUeVA0VWNSa1lDV3lqTGZscWtXLUo2d3VjMWdwekdMQkJlTUFuZDhSVXZmbVdNV2tXWldka2RCUTRraXg1RGdNeVpKTnhJcnE0cTRyREpGZA?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-05T06:36:52.000Z"
+   },
+   {
+    "title": "The peril of affordability politics",
+    "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T04:42:38.000Z"
+    "published": "2026-12-05T06:16:32.000Z"
    },
    {
-    "title": "2026 iHeartRadio Jingle Ball - Los Angeles - Arrivals",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUjc2RVR3MDF1NVlwSHFIcVJLNlQyV0dNR2ktQ3VkNFZzLTNweEJLLUZydUZYOU5iSUdiUGlOSVBtMnE5ZVhmQVNibE5EUXFSTEFmTkFvRVZPaWVOaEJ1Y0VudG9oaVlDaC1HNnA3UmtjTDNwajVqNnBFMGZLMnJwOGRaenp4QlRudUZWaTVaNlJmc2pNdEZQNEpYU1hZcFlwYmRkUkdWQ0Q5ZDJ2aUdVbHIxcmVTaTFmbTBXVS1uRW1RcG1rRl94MjI3ZE5YeVJJLWc?oc=5",
-    "source": "WV News",
-    "published": "2026-12-05T04:34:55.000Z"
-   },
-   {
-    "title": "Man in hospital after being shot by ICE officer in Texas",
-    "link": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+    "title": "Why Europe is struggling to contain the rise of the far right",
+    "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-05T04:33:57.000Z"
+    "published": "2026-12-05T06:08:25.000Z"
    },
    {
-    "title": "After Airport Snub, Trump Renames California National Forest After John Wayne",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNanBONEVScGlCVFJTZFZ1S3JLVElScHJ4N3dLUjBIOGluZ3QwcTdlczJWUlRTMXRDNEJFb1FVRVZxT1FMbnBkR1ZBYmxFS3ZWVjZOTG1DWmNCM1VIVFQtdF9JZUpkNWZoUlppVjBJUlQ4NnF3eTY4VDFRNmF5czhNTlVBQnBkS0o0aGhoZXZYTFROclIzUGptQ040M2VVbjAwR3BQREVUUVQ4YjlVcDgyYWh1aUtRd1JoLXRzSHVRZlfSAcgBQVVfeXFMUGduRFpCc19RVEtMeW5nTGpTVWFBUHRHc3R2Nm1LR2JQd0hUeXdyaUZWN0JvZk1ralE0RHpjY1dSNmN4QW4yaTVKSFJ0LTM4ckZvWXA4QjFRNkNFRWVMYWM1VUZyMWdUMS1CY1RTdW9yelluVUtCNGx2cFJmTWFhNVVycVhLd3ZhTVF2aU1STWZ6cnNVVG81cWlXWmszNVJsYW8zUkl0ZmN0VnJ4ejZnM0tNYVdlaV9HeEFYX2ZEZDBxUmh3MlUyVE0?oc=5",
-    "source": "NDTV",
-    "published": "2026-12-05T04:24:16.000Z"
-   },
-   {
-    "title": "Trump Names UN Ambassador Michael Waltz As New White House Press Secretary",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGc1S1BoRmFCbGJweHhObWNma3FVREtaNklYM2ZjUmEzOG5qX2lUd2p4WU55TDdYVnBoY2VudXBiTWd1YTZJQWVvVksyQWxlM0hRYVVMWU1pelQtNnlQV1BJMXI0eHNjZlpYZm4yREctUHZYTlZzTmkzQjhxWTBLZW9BS0hNTjZYTWVvaXVGVFk2MFJtaW5vREc1V0s5dm5GMXNaVWl5UzJlcS1kOTZaS2xLTlVtZmpiTTBadEZmblFicHNnWmZCMktsY1BvS09lR0VZ0gHbAUFVX3lxTE5xbmNaZW92WjdUeUFIYWhHTzMwdjdSMWNGRHVtZUdmMU1QUHUwUmR0Smw2dTd0YnVKMUM4M3psZmpZRXY5LXFrWnNRMEZZXzRkYmRONlJHNzJJSU9XUkduMmNsTUJVWWp1aHlUeHZTbVAwaUd4ak03RVUyeUZ2Wmpmd25tLUFJWW96NWhtZVR1VU16aDd1dlZBX3FnNE1rQmNkSnYwTjFxTzBkUEdITmxrN0lLRWsxVmJQWnlreXNFM203dEN1VjlEek0zUER2WGVKcF9HWTRVUWxUcw?oc=5",
-    "source": "NDTV",
-    "published": "2026-12-05T04:23:54.000Z"
-   },
-   {
-    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-05T04:16:28.000Z"
-   },
-   {
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-05T03:57:42.000Z"
-   },
-   {
-    "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
-    "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-05T03:48:59.000Z"
+    "published": "2026-12-05T06:05:38.000Z"
    }
   ]
  },
