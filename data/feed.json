@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-06T03:00:29.062Z",
+ "updated": "2026-12-06T04:07:48.925Z",
  "news": {
   "business": [
+   {
+    "title": "Roscoe’s Chicken ’N Waffles Suspends Operations After More t...",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkJMeFMzUmdlRHFPbDExdTE1cnpYRi1nU0xfWHdnQjdYRzJkamVXMzBWYXpFVkg2NXhlMlJmTWlqWjlhb0haWFo3ZHh5U2g5Vy14Q2hXTW9qOVZxMjdhUzhRWXRZc2dxZ2FTazJvNzN6RTVIbVpQNFRJT0FUakxqX3VkTDNFYXZ0VUFLNGsyNzVnT1lhczI0WXFiUmZkb3hpX1NsREFvTm9FMGV6UEpCNVVmYTRad0hVSmhWclBJOXBHWjNxSmdr?oc=5",
+    "source": "LA Focus",
+    "published": "2026-12-06T03:51:30.000Z"
+   },
    {
     "title": "Marcus Johnson Blends Music, Business and AI at Howard University",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0swWmcyN1J4aXBkaXlYY3R5NXRxY0laanF4Yk1KWk1OVjdKTEkySWEwSVRVN1M0TTlmWF9CRUpMZlBISG1TR2drdThhQjJxOFBqQkJ5NGc4blpsbTFCNkhSVEdtMUJmeDNnWEItbkV0bUV0Q2g5eTViMTUzYkdNcjM2cjlKYkJPWi02eDJiZHptWUc3U0RCaE9CMTBjclBfZlUyZlpKOWpzak1q0gGyAUFVX3lxTFB6SUJSb01sd29oZUNTTGVGMlU2b29IcU54S2s3NkY5NllELUVINVduLWJvQ3p5MnRPNWJWTDgtU0Q4alBWWlZ0MGQ2M0VUTFRjT292NmJBRlJyWDlvT2l6bVZDWG1BNEJ4eTFWLU4yRDBrNUlhcEF2dUF6aGpFSk1Mbk5sajdUWDlFeWl2ZHh3RzZjbzdQS3ZlYXRraGQzajF5d3gzMFZyRHJFRTNDY2o5N0E?oc=5",
@@ -67,12 +73,6 @@
     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
     "source": "MarketWatch",
     "published": "2026-12-05T22:00:00.000Z"
-   },
-   {
-    "title": "Celebrate the Season with the Chamber!",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnlyOU9JUHdSSE41UjBnQk5TVUhWWlBJZ2QyM0NFSF8zWnpLYnhHd29jM2wxTWFXZUdTRGZJQlZKSTBZVEFEM0JId21ha3IyS21ucVBZV0FPWmFTaE5LZ3lfdUVnLWpEU0lqVnUwSkx5ak5aSy1UQVh3ZENsSFdneDR2WGhpUXhkeTlNWURpM19seGpmTGsyeTFkbEpIVHZPd3VnV1d0SFd3V19YSV90OUhnTXZrYWM?oc=5",
-    "source": "TAPinto",
-    "published": "2026-12-05T21:55:55.000Z"
    }
   ],
   "sneaker": [
@@ -143,13 +143,31 @@
     "published": "2026-12-05T19:00:00.000Z"
    },
    {
-    "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXoyYWFQMlEwSzI0dU9tVkh5U1RVYUQ0aHBrcDR4WVg3UmNIUVZqbDRHTnhsN2Z1UUt6VE9fdi1aNGRZMmk1Q0dwaUk3NWhjdG1aaUIwX3VrTEFXZUpqend6TFFjNlpoWUF5V1FsNUtweFFHZEVqRUNaSzlZaW1fOVh2eVU0anlKLU4yd0E5RGtoeVN1aGR3cS1n?oc=5",
-    "source": "WWD",
-    "published": "2026-12-05T18:53:10.000Z"
+    "title": "The New Balance 1890 Keeps It Cool In “Slate Grey”",
+    "link": "https://sneakernews.com/2026/12/05/new-balance-1890-slate-grey-altitude-u18906s4/",
+    "source": "Sneaker News",
+    "published": "2026-12-05T17:00:01.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVlBmY1RxMGxyTE5kQXlSRkJNQ3hpOHBocVhuNU9FSnNrV012d0FjWGxrTl9ZcnRjYnY5WmRoY3dJOHdLUngxSjBhZmxLM0l0OXQtMTNYWERrYkJmLVBxOGkyemdfSXRURlRmSjM0eV9aUW5NSDRUWjg1SkFoV0NJbWlZWm94N3ZaSnVyV2oyNE9LeWJuTTJYNk4zNG9GQ2tQRHNYQXdablpzS21qN0RkdFBxakhhd3lIdTdKUmxnbFN0WGNXMW8xc3dSQUF3LV8tOTNCOC1qN0hTSE5hRVFuSk1Gd2JWbFdNcW4zREYxX1lXdTR4VnpsMjZRdmNVSThQdm5LRHYwWXY3bzVEV2d6SGNjZzNBenVjRmhTYmUyeFl2RTc2OWJkeWYwNlY5TTdiY2FzVndmMktUTWlwalR1aHBn0gHHAkFVX3lxTE5tb0VzNTQ5WVVKOXJyUm81Y2JSMUJMa2ZwNTI2Umxtel93bl9Mc2xWQ0oxU09uM2N4amtqem1qQzRTWV9pUUxWT1JSSzU5cTFVbFJvVG4xdG85eXBUMUFKeG53ck9VUGpnM2pMdnRfRzZ6N3VQUWI2VEw2cHppcGowV0lmVjJZdFZZby14eG9VVldnMkdoaEFoM1VuVDZEVnowQ3ZPenJKazl6M2pwX2lPYXJJNEpsN2pHM1BNWmF4T0N0NjlDenl5QTdKdjRseTNMUkVwbFpKcVdSMVBDTmVRdjAwRnV4ZEdmZXh3OExUT3BibUFzaC1UUnYzaURwbnZnN1pfQVcxVXVaaU5GZ0VRcW5CT1Ric3JVa0VkTGJ3MmNpMnZYMkhrbHVTNlVIdXJSX1JPa01LXzd3cjRRT1ZUWm80MXdUVQ?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-06T03:42:00.000Z"
+   },
+   {
+    "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTXd0YXI0d19MdUtoY3RxdFp0RzZHM3pfZ1IwVVdxWVo3UjRWQVdwcWpwWjg1UFJEdGxjWUF2MEcwVEtoS0djLUhiWGM3RU91Z0hEeUI5M21xSXFibFVwVE1VcnhYeEw5MmxxM3h0dFhfLXJGM2cxNGdoVnF4TTRXUVhpRXV2MGxDTXZCZzduUTc2UFVGQmFFZ2RXV0lxd1lvUEh0WHFiSFp5MU9ad2p4ZnliTzMzTjRwbm9GN25iamFpQzJZV3NvNnpfWVZYbWJ2RjF2eFVPaUJLYUZDaGJxQWZVRjF4Z9IB7AFBVV95cUxNV0RjZk5IengtQUJoS25QV1RMNHl1X29Xdk9BSmJDcnh1cDBBZVNtT2wzOVZ1T3Z4dXlmTDZIaENiLUZ6Njk0bTBIZkNVVG5ZWVhqaVJRUXJ0WG1ORDE2Wl9BRl9kV2FhelN3SGR0WmZ0V1Z4UnhKeUlIQUtoS0RRNXN5dGp5alpOWWtCMEFiXzRnVjl5NDdIemlYeTFIdC1DZ242Nk1fSTFqSUJQbU9BNldhSHd1aWV0N0tBTzNBZ1JraWxlQWpsM2M1X0hJaDczVGx6YmVXa2FOeHJZaXM5T2dsODFFUUJ0ajhtOA?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-06T03:28:57.000Z"
+   },
+   {
+    "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-06T03:25:26.000Z"
+   },
    {
     "title": "Trump Announces Historic Investment in U.S. Technology Dominance",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONF9WcFNxLW5TSzlpSVFlYmstODhPTmFESjdQajZiV1hka3FzdHBsYWhfWGhtZ3JhbDJJTWx4R0g1a0pZT0VsZG1rUGR0Z01IbWxRSUdid3ZJY3c5d0d2dWFjTWJvSWZuZ0pEeFBOcThGZnJtam51cU1zYnhNUHF3eHZ4MA?oc=5",
@@ -188,7 +206,7 @@
    },
    {
     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "published": "2026-12-05T20:56:26.000Z"
    },
@@ -203,32 +221,32 @@
     "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
     "source": "The Verge",
     "published": "2026-12-05T20:33:04.000Z"
-   },
-   {
-    "title": "US official: China tested a new kind of space weapon nobody else has",
-    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-    "source": "Ars Technica",
-    "published": "2026-12-05T20:24:32.000Z"
-   },
-   {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "source": "The Verge",
-    "published": "2026-12-05T19:49:32.000Z"
-   },
-   {
-    "title": "Arab Views: Thomas Friedman on US vs. Iran, Gulf divisions, Houthis’ use of technology and Israel",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWpHTnh5RWFSdWFuYll0TDR0N0ZaWkEyazE3YkI3eDJlZ3BGZWFRbWJIR3BRTFZ6ZXJIWXJnNjRqUUJZQm5tTmk1NG5pRHU5c1lCRFdJUHQ4U2VjQ1JGdk13TFlhSndrdlZ4LUk0c19qcnV4LWlCRzZvbGY2M3pYY0dLeWlzS1JBakN1ZkFpX2tVRWJ3TkFkS2cxc09hN2JXSG1KV1hsdUNpWXVwWHpaOXlEeE8xRm9EamhuX25keDVIVEQ1eWtUY0l2eGdTdzVaYTNJ?oc=5",
-    "source": "Arab News",
-    "published": "2026-12-05T18:36:15.000Z"
    }
   ],
   "world": [
    {
-    "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1h2UFBMSm5tWjFyUzFSYlNYZExYVzRXNEFDbHlmcTNFUjVLbXowWGl6ZWFjcVVjc19Xc3NWcWtzUy1kTXJobVpkRjNWS3ZVa211SnFwTHFwam5nd2lUbkdkaGJRT3Y4YjMwZ0YzUVFqdWFJR3NFSjlnX0x1Q0ZJTjdHVFlwUWFDMEN4ZWNZUzhCLTRpUHJuOTJXNHhCWUdXa1p3Sl9IOGFRd1RRMktOM0FsOEd6VXpCN25ROV9NRjEwRFV1QzVpaXM5Wm5vYzVVOE5jM25JUW83OXU0MjBF?oc=5",
-    "source": "WKMG",
-    "published": "2026-12-06T02:39:48.000Z"
+    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T03:40:01.000Z"
+   },
+   {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T03:21:21.000Z"
+   },
+   {
+    "title": "Hamas used Gaza humanitarian aid warehouse as base for waging war against Israeli forces: video",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTN0SmFSM2tWSkZQZU5aV1NlREpCUjlKZHpjd3NQTzc2SGYyV3g0ZDFMcGUzV3Y3ay0taXVPdWhhcWRmSXFSNklQTnE5dlRwbmU5VFdaLURrMTVRYzhHaHZTMVgxbVVLbDR5OVFUUFFrOTVPR3IySlNFdkRjMVQtekk0S3hHUm0xbGU3OU1rZ0YwVWF4SVRUZGtscFc3WEc3MW1WdFo4OTFEN1Q4d3A1ME5MREtUdC0zSTVlV0ZPZjRXVlNCTkExLV9rLTJMdGtNRFE?oc=5",
+    "source": "New York Post",
+    "published": "2026-12-06T03:21:00.000Z"
+   },
+   {
+    "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T02:51:02.000Z"
    },
    {
     "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
@@ -237,10 +255,16 @@
     "published": "2026-12-06T02:38:00.000Z"
    },
    {
-    "title": "Dec. 25 Christmas origin pre-dates pagan festival, scholar says",
+    "title": "Ancient document shatters narrative about Jesus Christ’s real birthday",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzhZTTNvZnB0eVFLdVdBNnJFdTZEV2QwNkFubFRWclJEbXFSLXI5N1ZxSkpFZmFxNDJFSmwtZGJrbEc5d0J3akE5bkw5YkZWMHdLOUhDUFBkU2lUWlUyM0dvdXpZMnFzWS1UT2Q4Sm5MTnY1T251WkxyLUQ3TzI3dkFhdlhLN0M3OGEwOXR4a3ZEbEpyR1I0TXJmRWc2X3o3dW9Qc3Jn?oc=5",
     "source": "New York Post",
     "published": "2026-12-06T02:38:00.000Z"
+   },
+   {
+    "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVp6dW54UWMzZndiLUVqSHZpVHZ5aEQ2a1ZuQjBIdTExOXloRW85bC1uN0c1VTNDcFhtUURFOVNfeUh0Q1NCNndlb1I5XzFyVXNwWmdCcTlveTZpWEJQU1FYUkdudy1RQTJzSTNaTEp6UmpJNUVMN3RWLVFUQzRobkw4ektPMG9tNXNVZmlLN1hIdHN0M2RIbFBFdFVJRy1QOHhsdUMzTGRkaV9LVzV0U0JjcFd4ZTFqSE1TWg?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-06T02:36:00.000Z"
    },
    {
     "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
@@ -249,10 +273,16 @@
     "published": "2026-12-06T02:28:16.000Z"
    },
    {
-    "title": "Russian attacks kill 12 in Ukraine, injure children",
+    "title": "Russian attacks kill 12 in Ukraine, injure children | NHK WORLD-JAPAN News",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HWlNBNGhkcE1odFM3TGc0S1ZBTDUwNE94bDZKeVJqek1rMm1sM3JfdzF1cUNWWnNROGRSWDdpd3RTNXM1NU1OeG5OMTdaMG1qbjVleEd2WmVyZDRPTFRhUnpjOA?oc=5",
     "source": "NHKニュース",
     "published": "2026-12-06T02:22:45.000Z"
+   },
+   {
+    "title": "Russia Unlikely to Weigh Deal to End Ukraine War Until Spring, CIA Chief Says",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHgxdnlCQnVIc1pHUVF2ci04MUFKeERoWnFtUlZxdnFmYVpWR0tDYkpQS2N6b3k2T3JNS3QxNkh2ZE9RSTVHNElUTVE0bUxlbks3MVFyVTZnWG9WbEYzSzFoNGM0VElST0RvbE9XVjNDekN0bV84MzlXY1IyVFJua2VtR3RHZTBOV0docVVZQmRqek43ZWlOemtHUHA1ajh5R3FIWWExeUtCcFhQbWRjY3hBOXhSMG52OHRaLXh2Q3pISGtlYXRhV0J3?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-06T02:20:16.000Z"
    },
    {
     "title": "Grenade injures Lebanese security forces during Hezbollah protests",
@@ -261,40 +291,10 @@
     "published": "2026-12-06T02:19:56.000Z"
    },
    {
-    "title": "Russia Unlikely to Weigh Deal to End Ukraine War Until Spring, CIA Chief Says",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHgxdnlCQnVIc1pHUVF2ci04MUFKeERoWnFtUlZxdnFmYVpWR0tDYkpQS2N6b3k2T3JNS3QxNkh2ZE9RSTVHNElUTVE0bUxlbks3MVFyVTZnWG9WbEYzSzFoNGM0VElST0RvbE9XVjNDekN0bV84MzlXY1IyVFJua2VtR3RHZTBOV0docVVZQmRqek43ZWlOemtHUHA1ajh5R3FIWWExeUtCcFhQbWRjY3hBOXhSMG52OHRaLXh2Q3pISGtlYXRhV0J3?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-06T02:18:11.000Z"
-   },
-   {
-    "title": "13 Rifles, But Only 4 With Bullets: US Military's 1st Execution In 65 Years",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMDM5YjFPREYzTzNZeC1QRmtOc3B0SHZMM1F5R2RTd0JfNDBucGtsRUx3U09KQ2NRcUdNa2p4YXVGRjNFbnBLTng0T2FxYzJlb2lkZ3h4Z3ZIUWs3X1ZMUWhFM0pQTjlVSzhDcHJLSVloOHBzTDI1ekJsNDlCSkNHZEowVkxaaHJub2ttb3VhMFpBZ2R2WlFIYS1CMm9uekJjTHYxcm9oYnozOXE1UVIxaHkwa1lvVUFoVDhpcDhINDR6TllMUHBwYWhvWF_SAdQBQVVfeXFMUHNwdzgzZE1ETk1nVHg4YWZDeUNIcDdraUVrbWRFclIzZ1ZCWkdKdDZaNTl6N25leXN3YjJrZF83Nkx0Wm9XWi12YjJENjBBeXdJT0pZLS1FMHNRTURHUy03MlJuMEJiak5MelRYdHFNc1BmMVpJTHJ1ck8wRlJoMUN2RFAxakVlMl8tTTJucjNMdUJmcEYxV1dqYlJyUDczVXhIYUpBTy1iQ3JMSTJadDlkYlpKOHE3R29weDNFNWpIUU9PN2ZyNU5NNTBvOHZEbjh5WTM?oc=5",
-    "source": "NDTV",
-    "published": "2026-12-06T02:15:34.000Z"
-   },
-   {
     "title": "China's military equipment spending surpasses U.S., report finds",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlVsbWg5TmZUNnlPaFlmbGtfeTY4NVdPY2pCcFgxd2FMalYwWmZ6Q2lJdWZoZlZSMkV3YXAtOTV2WGV4Ym5PYUQ2RDlEZ0ZyOU9pNjJfZkpoTHhPS3RoR0lIcjA0UlNNMEVOT2xSU0VVcGlGUHA0dmtfYy1iOHV2WldwQdIBiAFBVV95cUxOQzItS2l5ZndGSVJ2dFhISmYzVWdwczNTTXRQbWVpc3hNX0NrbE5KdUZVMnluOHZIWmlNOWx3TFcxOTlETEg2cGdxVnlYNEpyeVNrRk9Fb3ZCa3Jlb1ZBaktFcGp1MDdjb1pwOWhrWVlWX2dmUDdidlhwYlhuN1NBWXpBblBnSW5B?oc=5",
     "source": "upi",
     "published": "2026-12-06T02:04:47.000Z"
-   },
-   {
-    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T02:02:16.000Z"
-   },
-   {
-    "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T02:00:38.000Z"
-   },
-   {
-    "title": "France to slash Russian tourist visas by half in 2027",
-    "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T01:31:54.000Z"
    }
   ]
  },
