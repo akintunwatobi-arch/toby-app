@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-06T09:01:50.029Z",
+ "updated": "2026-12-06T10:02:10.613Z",
  "news": {
   "business": [
    {
+    "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+    "source": "NPR",
+    "published": "2026-12-06T10:00:00.000Z"
+   },
+   {
     "title": "Business People",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXdjSkk5M0YxZUY5akwzWjl4X1JkdTU4TmpVOWc1Y1hOckt4ZlQ2NDdsbkItUmtwdHZtdEtVNlRkT09Ybk5yaGtGdVZGczdGc0FsaUsyTHpac214MnZwdEJGdXhwVXdENWN1VW1wbDRUMWhOcUZBTFp5RS1aQ0k3bUc0MUNfbXdIOEE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEw2QWY3cjNmVUUxOE1uNXpBck5GaTliekJwTkZxVVpFallkOWhfNnMwdmhDb3VsWWNKR0tIWlVIZUl1ZTE5YTJWNWpjTldxcGpnZEFXTWpkQ2x2WUo2UmRERXl2bHBaWmxqUU1zUy1ZSk1HX1ZXRHhEMU5HUEpFd1ZoX1gwUQ?oc=5",
     "source": "The Arkansas Democrat-Gazette",
     "published": "2026-12-06T08:49:00.000Z"
    },
@@ -42,7 +48,7 @@
     "title": "Grand Canyon Teachers Earn Top Honors",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ0dPTFJQSkxVV2dXdTR4d19KUFlWYTROSzJMbEdKYmZlcHdnQ2F4OXE1OUpaNGR1U21TSE54b0JESnBKNHg3ZURBdUZzVzdlSEloU25MdHNEYWNkVmZ5bW9UX2EzWFZFZTZaWGgtVGYySGJtNFk0bGNneDB4SndRSlVn?oc=5",
     "source": "Flagstaff Business News",
-    "published": "2026-12-06T05:46:51.000Z"
+    "published": "2026-12-06T05:49:05.000Z"
    },
    {
     "title": "Each Voice: A World of its Own",
@@ -63,16 +69,10 @@
     "published": "2026-12-06T05:02:39.000Z"
    },
    {
-    "title": "Roscoe’s Chicken ’N Waffles Suspends Operations After More t...",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkJMeFMzUmdlRHFPbDExdTE1cnpYRi1nU0xfWHdnQjdYRzJkamVXMzBWYXpFVkg2NXhlMlJmTWlqWjlhb0haWFo3ZHh5U2g5Vy14Q2hXTW9qOVZxMjdhUzhRWXRZc2dxZ2FTazJvNzN6RTVIbVpQNFRJT0FUakxqX3VkTDNFYXZ0VUFLNGsyNzVnT1lhczI0WXFiUmZkb3hpX1NsREFvTm9FMGV6UEpCNVVmYTRad0hVSmhWclBJOXBHWjNxSmdr?oc=5",
-    "source": "LA Focus",
-    "published": "2026-12-06T03:51:09.000Z"
-   },
-   {
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
-    "source": "BBC",
-    "published": "2026-12-06T03:21:21.000Z"
+    "title": "Granary business owners were promised lively waterfront that never came",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjdtaGZFV3VraE0yZkVXdE9keU5idjdFSGh4ZlZVdlIyTWdxVXZOSzExS3FIYmZaam9IWVI4VGw2TUdaekw3NXJwRWpDNkhvWkFYVjFsbkNWXzQtTERQOERNakgwR25lNU5meTVwRU5hbkhERHFqN1p3WGF3azAyZm53UENUVXdNY25tSFdCbWFwcXZFTWltYnFUNDZwN3dSajliaXYxUjBzMkRxVmZVajZ6T04?oc=5",
+    "source": "Cascadia Daily News",
+    "published": "2026-12-06T05:01:50.000Z"
    }
   ],
   "sneaker": [
@@ -151,6 +151,24 @@
   ],
   "tech": [
    {
+    "title": "Bitcoin transaction signed in 20 seconds on a laptop using new quantum-safe technology",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdmtlS3paU0RRelp2VGc0T204cjd5NzZVSllSMlBKdG81RWxrYXNwUmhkZzZzVkthc0oxQklfOUxFX1RSaFVvRmhTUUlaVlRpbnNtRFA4YzJwQUVmSmJYdF9VbDJPLWNqS2IwMzdaZjIxN0R6dUJiMFhGUV9Rc0lTS1k5S0ozbHBrV2EyOWIySFk1QmZBYW9STEg3SFVDX0l3aTZHZ182NXJaUVZLU0twVXJyUnE1MHY0TTBaZkZsaUl3MExpTS1PZ3NwQlRVbmo1eHFVNVE5TXh3TldiNUhqU2JvY2xDOW9h0gHuAUFVX3lxTE45RkVUR1ZYdXZKNG5fMWtjZzVIdnZMSmszdkRDN2tOenhuZXY0cTNoY053c3BKTFhoMGFPb21XbV9IVWZRckY3dWtwTV82bnRQWkpVR1VSUDhfV3QzWVh3VF9lbEdxU2RWdjBCS0c5N19wTDBHVGtlelpuS083eTFuYnZhMnJENTBxSEpCX0hjQ3dDMlhDMUhiYTVfQ3FpUUVDbjkyd29SdzNUSUNnTWlqbjdtR3VTbi0waGd5UHA2eFhmZ3QybGVWeDF0d2hKLTYwRTJLZ0NmQU1HQ1pEU1JScW5YQ0UxT29hVUU4R2c?oc=5",
+    "source": "India Today",
+    "published": "2026-12-06T09:45:45.000Z"
+   },
+   {
+    "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T09:22:30.000Z"
+   },
+   {
+    "title": "WELL Health Technologies Corp. (WELL.TO) Stock Price, News, Quote & History",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSXowaWdQQUptVk9zMTJyR0J3M053UGp6Y0I5cDk4clRJb3BtcnNtV0lxQm12bUs1U0VwamFlcHkyelpQWUJaWE9jSEVmSkhGUUIyVHhn?oc=5",
+    "source": "Yahoo! Finance Canada",
+    "published": "2026-12-06T08:46:40.000Z"
+   },
+   {
     "title": "Fake hospital apps that can empty your bank account",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOElnWG4zT0NqZVplaVpHMUdrMmgwbWR5SERMd08waGFOS094UDhjamEzNVdlamJNTDRjMXlVMkh5aDJ0M3NfdW1yemQyZURHQ1NmemwwNDA1b1E5cnp4WnE3TVpKVXFJV0Y2eFBvY180RzFlazRFLTlJcmo3SDdTYndGYnhReGxZQVhlRHJhN25LMnR3eUJ4Z1ZDck9mcS13UnBlSkhRQzU3S2dJd0xn0gG2AUFVX3lxTE1WczF5Vi13WXh1N1RTYkozcVlRQTFWa0dlNGx1RGdTY0JXNmt3aElqUjl1TUV6QmFFbTE0TklIOTRmUWg0YmxwcEdqd2ZtbnR3Z2pXNHlHM0dJSHd0NGRjOWpKSWxKMWRqZE1QRVE4d3AzNG9CeThtdGppZEJwWmo3cGRxMEk1MlRkYXcxamZEU2IzVUdULWtNLUc4UVN4UmM4c3pMMU14ajBDOTU5WWlVYmdvN0RB?oc=5",
     "source": "The Indian Express",
@@ -181,6 +199,12 @@
     "published": "2026-12-06T05:15:18.000Z"
    },
    {
+    "title": "Lancashire technology firm crowned best business at awards ceremony",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTNoT1ZlS1NFdm1yNFR6Zy05SVJTQm5EOTZKM05QR1lCQWt3WjFCS1d4ZmZkcU5MY2pPWFBDdFA3NzRUZGNsVXYxa0U0Y1Vxa0ctQmYtYkxha0NPOXZQM1VlaGl4U20wTG9oTHMtb2xiWDdVcF9XVFc0R0w5dTVPZWtLbkdPems?oc=5",
+    "source": "Yahoo News UK",
+    "published": "2026-12-06T05:00:00.000Z"
+   },
+   {
     "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVlBmY1RxMGxyTE5kQXlSRkJNQ3hpOHBocVhuNU9FSnNrV012d0FjWGxrTl9ZcnRjYnY5WmRoY3dJOHdLUngxSjBhZmxLM0l0OXQtMTNYWERrYkJmLVBxOGkyemdfSXRURlRmSjM0eV9aUW5NSDRUWjg1SkFoV0NJbWlZWm94N3ZaSnVyV2oyNE9LeWJuTTJYNk4zNG9GQ2tQRHNYQXdablpzS21qN0RkdFBxakhhd3lIdTdKUmxnbFN0WGNXMW8xc3dSQUF3LV8tOTNCOC1qN0hTSE5hRVFuSk1Gd2JWbFdNcW4zREYxX1lXdTR4VnpsMjZRdmNVSThQdm5LRHYwWXY3bzVEV2d6SGNjZzNBenVjRmhTYmUyeFl2RTc2OWJkeWYwNlY5TTdiY2FzVndmMktUTWlwalR1aHBn0gHHAkFVX3lxTE5tb0VzNTQ5WVVKOXJyUm81Y2JSMUJMa2ZwNTI2Umxtel93bl9Mc2xWQ0oxU09uM2N4amtqem1qQzRTWV9pUUxWT1JSSzU5cTFVbFJvVG4xdG85eXBUMUFKeG53ck9VUGpnM2pMdnRfRzZ6N3VQUWI2VEw2cHppcGowV0lmVjJZdFZZby14eG9VVldnMkdoaEFoM1VuVDZEVnowQ3ZPenJKazl6M2pwX2lPYXJJNEpsN2pHM1BNWmF4T0N0NjlDenl5QTdKdjRseTNMUkVwbFpKcVdSMVBDTmVRdjAwRnV4ZEdmZXh3OExUT3BibUFzaC1UUnYzaURwbnZnN1pfQVcxVXVaaU5GZ0VRcW5CT1Ric3JVa0VkTGJ3MmNpMnZYMkhrbHVTNlVIdXJSX1JPa01LXzd3cjRRT1ZUWm80MXdUVQ?oc=5",
     "source": "The Times of India",
@@ -197,33 +221,69 @@
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
     "source": "The Indian Express",
     "published": "2026-12-06T03:25:26.000Z"
-   },
-   {
-    "title": "Trump Announces Historic Investment in U.S. Technology Dominance",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONF9WcFNxLW5TSzlpSVFlYmstODhPTmFESjdQajZiV1hka3FzdHBsYWhfWGhtZ3JhbDJJTWx4R0g1a0pZT0VsZG1rUGR0Z01IbWxRSUdid3ZJY3c5d0d2dWFjTWJvSWZuZ0pEeFBOcThGZnJtam51cU1zYnhNUHF3eHZ4MA?oc=5",
-    "source": "Mirage News",
-    "published": "2026-12-06T02:08:00.000Z"
-   },
-   {
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eENTQnJvdnAtNGpha3JrQWZRR2N3bmpraGNjQmR2THJPWFd1Wm1Bai15aW9mR2N6ZE5TdTRQU0lnbl9LWmt1Ui1kN1ZNcUEwX0Y2Q0JiVzFiZzg?oc=5",
-    "source": "BBC",
-    "published": "2026-12-06T01:04:36.000Z"
-   },
-   {
-    "title": "Hits, misses and hidden gems - the games that made 2026",
-    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-06T00:37:46.000Z"
-   },
-   {
-    "title": "'Aging well happens together': Seniors get help to embrace technology",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnlPMEZMM2k4Y1hHZm93TkstZXFFb0pJUmVjNGRDTG1mUzgtSUFQVjUtQ1NoaHFjLVF0b25hdzN1N0p3VWFybVhqS3dmVFA1NldmMXlkalNqTjF6YnZnZ1UwRlBrYzlIUV96ZVFocllhTVg0STFtSmpLclB3czR5b2pSS1BtNWw3MWNKWlViTk9ZRXI3dGxmb01zMVV2Rll6eGRTQV9IUER4aHpRVzhBWHJwSWlsNlc4?oc=5",
-    "source": "OrilliaMatters.com",
-    "published": "2026-12-05T23:20:50.000Z"
    }
   ],
   "world": [
+   {
+    "title": "Israel kills Hamas military chief Nafez Sabih in overnight strike",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmFzN2laUVBIb08zcGF1ZVhHbWhVMy1hTnlHT3ZHXzhGcUZPcXNJakVNeW5VcmlGd29qcFpWZkNELS1PSjEtUHp6Ql9kYzBSLUxDUjg4OHNfdDlzOTQ3NlZsU205ZEZSeDJ2WC1hbVh0VmtzeUR5MmVqWlAwRHB3VDVhUVdncTY0YWd2cmYzRlZiTVdIM004ZUlXYzRjNzVOSS1pU3JR?oc=5",
+    "source": "New York Post",
+    "published": "2026-12-06T09:46:00.000Z"
+   },
+   {
+    "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T09:23:33.000Z"
+   },
+   {
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "source": "NPR",
+    "published": "2026-12-06T09:20:25.000Z"
+   },
+   {
+    "title": "Lebanon's Aoun Urges De-Escalation After Days of Protests by Hezbollah Supporters",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUxEUWdhcUlUVUE0d3ZrMGJDVU1SaEVSa1Etdk55S2otMkNDVkxWc1JzN05kVExRSGVwTmVEYS15bGwyYkF1RV9zMjdMWnhZTVp2ek1OanFOWWZjMzdkb1BXcW1oVEplN21lYWc0T1RPZWk4SnlMaEFwT0NYZzMzcjd2el81cTFZVWl0UUctRnZKWGRuZDhzTUI5ZHBhc3lUcTAzX2tLb2YwNHdtMnRnWV85bXA0Ynk1NFQzOFBJanlwaU80aHpNZC02YVhjRFE?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-06T09:17:41.000Z"
+   },
+   {
+    "title": "How a global campaign against Israel took shape",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnl2MmVzNlN1c3JMUGFJWnE3bWhRUW84VEdJSHNSdTFJVlN5UTZPeDlWcWN1ZmFSQlR0Ri1IdTc0Z2xtOEM4M3BHcEowTWNDdFJUUDNXVVVnZHdxOWNReW1xVkkwM01mVlhCZWxyVGFlbVQwOGdNajZ2ODl1bklDS0xwNWZzR2J4YkhXZ0wwTQ?oc=5",
+    "source": "JNS",
+    "published": "2026-12-06T09:16:43.000Z"
+   },
+   {
+    "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+    "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T09:16:37.000Z"
+   },
+   {
+    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T09:12:23.000Z"
+   },
+   {
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T09:08:08.000Z"
+   },
+   {
+    "title": "India Ambedkar Anniversary",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTdOdExhSUZYakkwSkI1LTlCQjJXT0otUnNnVWUyWDFYSndJVHl5TEI4end6VHhaSGtiLVBQMmxtbktWU1I4MlVsWFN0UkZtRjJlZWhmeWdCMWtGWDliNi1nYjN4UUlyemxqaWlYS0NxRFh1WURCVUdBSHViOWJ5TmtpcC1KVmxpaHNRcVVBZ2VKLXZvOHBrM3Vvc2VaRmRZR0RzclRXVmZxbk5waEZjVFVn?oc=5",
+    "source": "WV News",
+    "published": "2026-12-06T09:07:43.000Z"
+   },
+   {
+    "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T09:03:59.000Z"
+   },
    {
     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
     "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
@@ -231,70 +291,10 @@
     "published": "2026-12-06T08:53:14.000Z"
    },
    {
-    "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-    "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T08:28:15.000Z"
-   },
-   {
-    "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T08:14:56.000Z"
-   },
-   {
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-06T08:13:55.000Z"
-   },
-   {
-    "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T08:08:14.000Z"
-   },
-   {
-    "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T07:15:07.000Z"
-   },
-   {
-    "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T07:14:50.000Z"
-   },
-   {
-    "title": "Netanyahu’s embrace of the far right may bring his demise",
-    "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T07:00:36.000Z"
-   },
-   {
-    "title": "Children in war zones cannot wait for another anniversary",
-    "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T06:51:17.000Z"
-   },
-   {
-    "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-    "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T06:17:58.000Z"
-   },
-   {
-    "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T05:48:16.000Z"
-   },
-   {
-    "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-    "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-06T05:45:29.000Z"
+    "title": "Hero World Challenge - Day three highlights",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFJLdm5wMGkzdVM0YldhMngyOU9uQWZXdC1nMmVwbllETHBMczluSlJQQjZlYkFwSnRVS1RXRW90bkc1OHV6dDlzcUEtQnB1R2ptQWlidkhuODZRYUZGZkdyblRob1VVNy1OZk1tY2N5d0c5bFBwdm1ST0paZTVUck52Y0REQlBVeVZZLXZYdEs?oc=5",
+    "source": "Sky Sports",
+    "published": "2026-12-06T08:49:19.000Z"
    }
   ]
  },
