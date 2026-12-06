@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-06T11:57:50.372Z",
+ "updated": "2026-12-06T13:10:34.666Z",
  "news": {
   "business": [
+   {
+    "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+    "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-06T13:00:00.000Z"
+   },
+   {
+    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-06T12:30:00.000Z"
+   },
+   {
+    "title": "South Pinellas Business News Roundup for November 2026",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakFVZWxuOGlzOG1ZVW4xUWJkb0F0ZkN1NWh1VXMzZlVLeVZ6bE9ESjdBYzIyTElFZ0JTN1B2eUNQZGxISzVpclFaWk5nblVmUFFmV2lRY2VOUERURktTQzBYdTBfMnh4U1czVUZlemdmUGxQYjBSLUpaZVhIbTZwc2pscw?oc=5",
+    "source": "The Gabber Newspaper",
+    "published": "2026-12-06T12:18:26.000Z"
+   },
+   {
+    "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-06T12:00:00.000Z"
+   },
    {
     "title": "Business secretary warns against laws to slow AI development",
     "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -9,10 +33,16 @@
     "published": "2026-12-06T11:56:35.000Z"
    },
    {
-    "title": "Chime Financial, Inc. (CHYM) stock price, news, quote and history",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EMjBjUFNwdnpHRDJlcTU5SGFzTzdIaUdqSjZMSDZNenBualVSYkI1R2IxaXY3X1ZKSlQ0dl9MNzc3RW55TGljbks1NVZIczU5LWc?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-06T11:09:25.000Z"
+    "title": "Sun Life Financial Inc. (SLF.TO) Stock Price, News, Quote & History",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KS0ZGVkJ6aGc4enRna2MzeTB6QklsZjBqQVV2Wk0wdm1kQmhKelF5NnZUdGFMeGRfZWQtU19vOWc0bjBNRkd3bzZ4UWFzNXk3a2dONA?oc=5",
+    "source": "Yahoo! Finance Canada",
+    "published": "2026-12-06T11:23:18.000Z"
+   },
+   {
+    "title": "NYT: Senator Schumer Will Not Seek Re-Election In 2028",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVN4QzNjRVdCbjR6ZURpanctWlZ3dkxvbVZtelo2em4yM041eE96WkVRZmpTdlhGT25rM1JqTnZlazhoTzNxLTJRSUJObjBqNTk0cldjZjZvYll0akdVOUNZVXVZXy1PbmlIX3ZfRVlVdnJiVS1oWHZBcDVkWnItWEM3SWNFbFpsTW5YOUhVNlNLdWRLYmlZeFhld2lQZVNSVWhTOV8tVHpSTmR1VjV3?oc=5",
+    "source": "Business News 97.5 FM",
+    "published": "2026-12-06T11:18:00.000Z"
    },
    {
     "title": "Two British men freed after 18 years in Dubai prison",
@@ -27,52 +57,22 @@
     "published": "2026-12-06T11:00:00.000Z"
    },
    {
-    "title": "Erie County NY real estate transactions",
+    "title": "Empire Company Limited (EMP-A.TO) Stock Price, News, Quote & History",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40ckRISjN1Y2VpYU1CWWZZbkFVTzdxZE5jZXRNWkQ5NzFZSGpOc2lncGw2dmRKMF9lY3lGTzVhcVNPRmx2NjJzMVpMX1JNbksyR1E3ejd0OA?oc=5",
+    "source": "Yahoo! Finance Canada",
+    "published": "2026-12-06T10:53:20.000Z"
+   },
+   {
+    "title": "Erie County real estate transactions",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjNxeVVuSFhKczJxN2hJWDI2cnpoS1dFTzRfZmxQU0d0TVR2bE85ckk5RWdlOW9JUmNsRlJsR09hVXdvOHJRNG4td01taElDdTE0SURDRWljOTk4b0MyUW1Mc3B2YXl2anc2Sk9ycGJBbDhTVWdDc215UWF3SDJVRlFPTDNwd1FmTi1QUTk0YUVpd2g1emJYcDFxZl94WjhyUV9VV24tRmE?oc=5",
     "source": "Buffalo News",
     "published": "2026-12-06T10:30:00.000Z"
    },
    {
-    "title": "People who rode the stock rally to early retirement say soaring volatility has clouded plans for the future",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd05DN0FBTjhCT1NoNXVtWWFZUW9Lc05WOFMxNlpTanZZOTEzekFZRnUySG44cTRUaEZJMmtKUWVZaG5mUjUwSW8xUXhNSWFVWm11MTY1WHY5dm84WjBONE1TeW1XZ1h1NlZoZ3RoZlNVZF9HSlNHRUJidVZLVUVLNmhUb0tzaGx5SU1LYmI0MTRMQQ?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-06T10:10:00.000Z"
-   },
-   {
-    "title": "Laura Hollis: The Socialists are coming for small businesses too.",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXdzenpDblQxVTduM3Nkb2NLLUpBZi1DY0xaM3FzX19OVV9FaTU2elJHZVlxSHNoVFVycFVSUkUwS21Bb0JRd0JyVnVNc2oxR3I3cFNCOFpoc0xRUmFyRUliTGhQVHU3Z1dtT0Y4WVNWanE0Wnk0X1VBWDdfV19KNF9QelNRYWMtMzBqYmpMejByZw?oc=5",
-    "source": "The Maui News",
-    "published": "2026-12-06T10:00:01.000Z"
-   },
-   {
-    "title": "Next generation takes over at iconic restaurant; law firm names new counsel class",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOThHUjQ4TjlMLXk1SDlSc1pDcFhrN3JqZWY4UEF0TU9rVWI4UEEzeTNDcktCd2pGWjJObnItM3Fud2JqdWQzX0ZveG5rYkRYUVNmZVdTU0JOUVBka2FoNlZFSktmU3Q5ZTBpdUNnV2xLQjJlbk9ac0pJZjI1N29kMjUxZnhCdVlvZVZjeUxJVGxpZVJXYUJSY2xELVdLQnIwcWY3M3lVeTlxSWk3NmwxSFk3Tll6YWJiQjJocTNMTkFOUTZDVlUtLWJ2a3Q1UmRBRURIT21vU1pJMUxUS3lrR0FLWEFRdXp3VmFr0gHwAUFVX3lxTE5xWHN0S2x6eWZZam1wWFhPaFd0aGtsZnllMG5adDBDWE8xN0RTR2hWSkpYVmVwOU1zZ282M1Q3cTRGU3pILUswNDFsMWpyS29TYWJwUTJrdFphT2Jycjl2SFd5T1lPMmcxckxwWUYwUnJTdVRzLUExQUUxOXRydXV0SVJHUzBiYU1EMjlzYzJGNU5EWmk1cVZmYnlJVXlNbnJEWllMdkJtUEk1WEpteTdNai1rbmx4V1JPa2psNnkwLTN0cm5pbHlwM2szM0lkOXFCOTNLTnJXa3ExZThPQzRRRlVsQ0ktdW9ZVWJUWWxNaA?oc=5",
-    "source": "NOLA.com",
-    "published": "2026-12-06T10:00:00.000Z"
-   },
-   {
-    "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-    "source": "NPR",
-    "published": "2026-12-06T10:00:00.000Z"
-   },
-   {
-    "title": "Nuburu, Inc. (BURU) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Lb3ZjUWxJSU4zZUxQczExcTdBdkxqaklqY3lGcnpyZ0JKcjJIVl81aVBKS200SzRLU2RZUzZ4ZDFETFIwRklxaEZCaDV1em9sNWc?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-06T09:23:29.000Z"
-   },
-   {
-    "title": "Nvidia board 'does not intend to reinstate' Jensen Huang",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWtjSE1NZ0dlck9UMFF1eUxQUGZLU09CRmY3TGZZcmQ3cFVKbWhlVjNoSFB2eTE1VzFZWDN1bEJwaFNURFgxZVBCMFNzSXJtbDhDRW1OTXp4YWNKRy00b3hlam40OWx3X3RWN2FQM3QteDdGbTNfR2R0TUoxVEdmcXJTRTIzZ25aOFFDSGFHVG40Y1d2dEM5VHBNWnBlZXBHcmNxYWloYUVjNDTSAbABQVVfeXFMTmhESzlMa1ljNzgyd3A5Wmd5QlhYQVBER094Y1RDeDRWZVJJZWxNUUl5NU1Sem1fcnZaNnhsQWlfNXJZT21iQnJfeFppcjJId3J6d1VnVHVJXzBrZE9LSllWc0UzSkUzRjNuSFNQazhNVUJYbndYanZNVUkxQmw0Z25RUlp1SjRNWFhnalVFTXJBVVpSVjVoSDR2TlJ6ZEozYU9LSFBJSl9KVnlIXzlCaV8?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "published": "2026-12-06T09:15:33.000Z"
-   },
-   {
-    "title": "Business People",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEw2QWY3cjNmVUUxOE1uNXpBck5GaTliekJwTkZxVVpFallkOWhfNnMwdmhDb3VsWWNKR0tIWlVIZUl1ZTE5YTJWNWpjTldxcGpnZEFXTWpkQ2x2WUo2UmRERXl2bHBaWmxqUU1zUy1ZSk1HX1ZXRHhEMU5HUEpFd1ZoX1gwUQ?oc=5",
-    "source": "The Arkansas Democrat-Gazette",
-    "published": "2026-12-06T08:49:00.000Z"
+    "title": "It's Your Business | School-spirit shop opens first storefront in Arcola",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUXhKSFdWd09CSzNvaHgtcTc2eGpiLVZfVHp4VEZuN2dJNGlaTkFSS09GQ0lVdk1Pa290MGZ0WnE1Q1FvOV95aU14ekpqMU5sRTRORTdjeGVJUzRWSFV1T3EtLXJHdzd1dGFKLXRwRXl3MEtQOV8xZ2cxVTNTelJ4RGRiaFYxa0lGU3pFZXBJNGxvT3diUFJicVYxZGhVR0RsbEtlSFVGODdqQ09CeU4yU3RaSHNsRlZ4OEYyaVhwZFJNdXYzXzE0dEdEWkNjbEgzUXNRVkJHbzlkY1pjNmhPZDZWMi1sa2JLeVY3ZlNubkZJQ3Z0YS1vbHJZZjF6QUJG?oc=5",
+    "source": "The News-Gazette",
+    "published": "2026-12-06T10:15:00.000Z"
    }
   ],
   "sneaker": [
@@ -151,6 +151,24 @@
   ],
   "tech": [
    {
+    "title": "There are too many yearly app recaps",
+    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+    "source": "The Verge",
+    "published": "2026-12-06T13:00:00.000Z"
+   },
+   {
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "source": "Ars Technica",
+    "published": "2026-12-06T12:15:42.000Z"
+   },
+   {
+    "title": "Virtus Artificial Intelligence & Technology Opportunities Fund (AIO) Stock Price, News, Quote & History",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQUc0TTFBUWhvczBickJuWElqQllENDJxa28ycm9udm9WUHRWQmRzeXlmcXd3b1IzUWdZTzhCRThNdFF5R1JNQU0wb2NINzNp?oc=5",
+    "source": "Yahoo! Finance Canada",
+    "published": "2026-12-06T11:00:21.000Z"
+   },
+   {
     "title": "Keysight Technologies, Inc. (KEYS) Stock Price, News, Quote & History",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QYVFIVDQ0SWJfWTlCY0xORDVWNlNkS2t4UDhnLWdpUDU5dGpyYkprdUV3OHBuRUlaQXAtdXJJV1p2RlhudGtFOEZPNXFKRmxlRVE?oc=5",
     "source": "Yahoo! Finance Canada",
@@ -173,12 +191,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSXowaWdQQUptVk9zMTJyR0J3M053UGp6Y0I5cDk4clRJb3BtcnNtV0lxQm12bUs1U0VwamFlcHkyelpQWUJaWE9jSEVmSkhGUUIyVHhn?oc=5",
     "source": "Yahoo! Finance Canada",
     "published": "2026-12-06T09:48:56.000Z"
-   },
-   {
-    "title": "Virtus Artificial Intelligence & Technology Opportunities Fund (AIO) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQUc0TTFBUWhvczBickJuWElqQllENDJxa28ycm9udm9WUHRWQmRzeXlmcXd3b1IzUWdZTzhCRThNdFF5R1JNQU0wb2NINzNp?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-06T09:48:55.000Z"
    },
    {
     "title": "Bitcoin transaction signed in 20 seconds on a laptop using new quantum-safe technology",
@@ -209,74 +221,44 @@
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rRU1MUUtkQlhVWGNWemFEOW9BYUxiYm91MjJULXlRbHZKVjFUb2dvLW9FcklpT2R4Ul9DRW1zaWhSSFptX19kU2FKcEs1cXNna3c?oc=5",
     "source": "Yahoo! Finance Canada",
     "published": "2026-12-06T09:22:03.000Z"
-   },
-   {
-    "title": "Fake hospital apps that can empty your bank account",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOElnWG4zT0NqZVplaVpHMUdrMmgwbWR5SERMd08waGFOS094UDhjamEzNVdlamJNTDRjMXlVMkh5aDJ0M3NfdW1yemQyZURHQ1NmemwwNDA1b1E5cnp4WnE3TVpKVXFJV0Y2eFBvY180RzFlazRFLTlJcmo3SDdTYndGYnhReGxZQVhlRHJhN25LMnR3eUJ4Z1ZDck9mcS13UnBlSkhRQzU3S2dJd0xn0gG2AUFVX3lxTE1WczF5Vi13WXh1N1RTYkozcVlRQTFWa0dlNGx1RGdTY0JXNmt3aElqUjl1TUV6QmFFbTE0TklIOTRmUWg0YmxwcEdqd2ZtbnR3Z2pXNHlHM0dJSHd0NGRjOWpKSWxKMWRqZE1QRVE4d3AzNG9CeThtdGppZEJwWmo3cGRxMEk1MlRkYXcxamZEU2IzVUdULWtNLUc4UVN4UmM4c3pMMU14ajBDOTU5WWlVYmdvN0RB?oc=5",
-    "source": "The Indian Express",
-    "published": "2026-12-06T07:57:26.000Z"
-   },
-   {
-    "title": "BitGo CEO challenges Big Tech claims of secret US cryptography briefing",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ack00YUxmRDRtTWNORmNTSXpUbmhVLUUwUGZWLXF6S1BzcGpQRXJTWkpSMUNpTENfeURGSHpSM1QwVFhTdEVtT1E2TF9zRERnNTJhY09ybE1wdkluZG45S1pyOUlUZ3BRb0pfM293T05oQQ?oc=5",
-    "source": "Crypto News",
-    "published": "2026-12-06T07:57:00.000Z"
    }
   ],
   "world": [
    {
-    "title": "United Airlines Makes Spirits Bright with Fantasy Flights Around the World",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkZjcHZiZ0FiZnYzOExxTlRSQ3ZRcTJYRkhrSlVzM3JPZW1qUjdXaDJvS01mNExoTTYwM1dkd1JIa3R1SnVZdTZXUExVOVhrY2VJSVhWOFVoVTZEbW5yQWZKemQ3NDF5dm5SbEUzTExMWHd0TTJQMktFdHFveGI5ZXpURzluZDVYR25Wc2ZvMkhNelUxUnpsand5dVVhcExEaVNaS1hlZlMxd3haT3IwcWVXUUUtRGNqRWE5Nm1ZY3A?oc=5",
-    "source": "Breaking Travel News",
-    "published": "2026-12-06T11:38:45.000Z"
+    "title": "One year on from Bondi Beach shooting, Australia remembers",
+    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T13:04:25.000Z"
    },
    {
-    "title": "Bondi Beach attack victims remembered one year on",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUdaMzJXR0dVSml3ajBBVHJmdVNUa1hlNzduZGx5d3B3MFJZOTBRUWJadFFNMXhHMWVXMG5ETjYxc2hsQzEza3ltU2p3c2dDYmRDNmdObHFxXzRYTlZtS1E3UmFuNzIxQ28yS2EtQjNzUzV1SV9jWjZkZlJxZXpXLWFWdHZTSW5JcDhz?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-06T11:37:44.000Z"
+    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T12:19:57.000Z"
    },
    {
-    "title": "Vatican Pope",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3loZEtndi1tcG5PRUM1WVVDbl9BZHA0QkQ3cEhDVDhtSGZBd3FsLVJ1V3d4czdXZ2taRDBlT2FTRDh4eWFMMG44NzEtWHk0eHplSk1kV0ZELXJ5MGxNTVlWRGEwQjZ2eHBzM2lKZHpkczByOVd4SUdDbEVOTTdIV1ZvUGJKdFdEdFhKOXJvZjEzbjY4OEVCTUNtUE9FTVE?oc=5",
-    "source": "WV News",
-    "published": "2026-12-06T11:34:07.000Z"
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T12:17:02.000Z"
    },
    {
-    "title": "Nepal Flood",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVBzR3BHbjZiVTRQbG5wWlpBNWZrdXlsUzFiZm9QYmQyaS02Vk5CSDFXaEkxckpLT3c0bVV0WUlEOXQ0SmFhUEZ6QzZwdlk1ZFhnZzQ4NWtJVnNaelRnYjJ2blJPU3FoM3dLWTdDSTIybEFOSm5LYk9lVHpWTFFDSElhR3BIOTZIbFdfUDZ0VktqVWlrMTExZkZWVDBfZw?oc=5",
-    "source": "WV News",
-    "published": "2026-12-06T11:31:13.000Z"
+    "title": "Chicago Med star Marlyne Barrett dies aged 48",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-06T12:09:52.000Z"
    },
    {
-    "title": "Japan's northern Kyushu region hit by torrential rain",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85Vy02cXl6VVRva1F3RDZMSHcyZF9XcTE4c0QwZnFMajFxRmFleWpBeUttQ0RPTHlHQXh1R1dkcnZpU3FXRWVOeXVsc3U1aVBSc1l4U2Vaemd1Nm1hZk1za3NYcw?oc=5",
-    "source": "NHKニュース",
-    "published": "2026-12-06T11:28:51.000Z"
+    "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T11:50:04.000Z"
    },
    {
-    "title": "Huge Car Bomb Was Used in Pakistan Gold Mine Attack, Regional Minister Says",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3JnaVdqY0JJSHk5Z1JEbjVkV282NUlWaHp6UGJfNHVqTEowbk1iTWVuSTFVRTZ2M1dld0MxQm1kWm5SWGlraEMzdGZCdDhpWWJPallTR2tndTIwcVJFemVfS2ZleElHbGRJVHNYX3hYaGhyMmcwMTlkVmEtanZNVzl0aFJYRFU4YUFVU0lNTkQ1c3pralpfanVFS2RfWDkzWXVfWmZOT1M0YjR4dkNRaVZXYkxLbkFUaFd1cF9ycENMVFZKTnQ4?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-06T11:16:35.000Z"
-   },
-   {
-    "title": "‘Lost opportunity:’ What did America’s 250th accomplish?",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRUNHMC1td195QmxER0hJTVRxN25oSlB5U0d1NWkzWTNUYUZyNUQ0QXJRaWRpNlBaNmVEdS1qOVNlOVhiQmQ0ZUJ5aE5hcHlEMkZpWlctejk0bFdLZUFQenlGa0lqTHJCLXRvQy1xRUV1bUVHV01YcEpqY1JaSHVQTjJYVm9CYjRoN0RUUVpIM0RnMXFrOFJ0UERidVlSTndiU2pzTTVNSmdMQ01ocGs4UUFGM1NVQTNtTGJPcUh4VWF5WlVfNHVSRFhoN0xraDNHVHFUaDhlSHBDbWJZMlRROUxxZkgwSk5Vc19V?oc=5",
-    "source": "Central Oregon Daily",
-    "published": "2026-12-06T11:03:44.000Z"
-   },
-   {
-    "title": "Latest news bulletin | December 6th, 2026 – Midday",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanBxdm1lZENGcXRNdW1kUXBlU09IUnM1QXg0YVgzTldMSFR6aUE5ejVHOXNZMHR3eUZHc215V0FkU21YSHpiWlhkZE5SZGtLS0tkMkJSTzdfRXZCSUljZklFZ0wtTWJUVXY5UFg1MmFmYVF3Y1pUdEhobGJ6MWNqSG9vZFFYUXdXVXM3Qzh3Z2sxelNK?oc=5",
-    "source": "Yahoo",
-    "published": "2026-12-06T11:00:15.000Z"
-   },
-   {
-    "title": "Israeli Military Kills Chief of Hamas' Armed Wing in Gaza Strike",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGN0R0R1MVljWU80OHNJODJFWjA5TTRwZWJaaU0zcTZjRlc0VEUxNnN5RUVHT0I1UF91QnhPdE93c0ZsN0tveG85Rkl5dFZIdTFqYVdkcnItYUhXdFdiOUdnSFhiWV84QURjSEFEZGptSDRRVTlEN3k3bE9zcnk5ZVByVGRfRVo2a1J6Q3U3WTVwQUdJeVlfeFJRNUpBTEcwZWVWVEpEcjFqSm1NdXlUSVVibkl1d1VRYmdxSmJoYWM?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-06T10:57:59.000Z"
+    "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+    "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T11:33:05.000Z"
    },
    {
     "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
@@ -291,10 +273,28 @@
     "published": "2026-12-06T10:51:18.000Z"
    },
    {
-    "title": "Germany Weather",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmdjVkdqVlFLX2tNdVlfSTFLN2g2d25tUWdwRGt0TGxXa0w1Yl9IUWtiY2JrR2lEUEtuaTBUMW5qQ0xFdWJXcmxJczEwdjZVYVNmd2NkUHVjRGZUMkJjRGhzcEdSTHYxZHo2Mi1LNW5OMUxsdTU0MERHOVVWVG5JYy14MTMwVHFVNDhBMTRCa2F3b2MwYzRYeHd6TnZWc1c3RnVj?oc=5",
-    "source": "WV News",
-    "published": "2026-12-06T10:41:58.000Z"
+    "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+    "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T10:30:54.000Z"
+   },
+   {
+    "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T10:25:33.000Z"
+   },
+   {
+    "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T10:23:58.000Z"
+   },
+   {
+    "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-06T09:54:37.000Z"
    }
   ]
  },
