@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-07T03:10:26.405Z",
+ "updated": "2026-12-07T04:27:58.791Z",
  "news": {
   "business": [
+   {
+    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-07T04:25:00.000Z"
+   },
    {
     "title": "Malawi: From surviving child marriage to running a business",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nVHpJeGk5bEw5dVI2WG5xNzdGSVJXV2tYY1dmMERPemEtelpsbjlFb0N4MEF1bHdwNnFWQllENHRqU3EyOHFVSFl2TmFQVldKMGY0T1RCTQ?oc=5",
     "source": "UN News",
     "published": "2026-12-07T03:00:00.000Z"
-   },
-   {
-    "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-07T02:50:03.000Z"
-   },
-   {
-    "title": "Houthis strike skyscraper in Saudi Arabia's capital, escalating tensions",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDUtVUsxOHNwU25EZlZwcGlwTlJ5anpYYTJha2RiNkFScFNxN09mZVRTWlEzUXRZUEM5UzhJUEczNVdibllCYW1nOWRPb09WTUNTUEIzWUhCLXRTMW1iRGI1VzZLOUJRTUdvYVdldmR5RUVOYWx1Rjd4WTFSQS1XM29GRXFpaXNrOHRnVERHZWZQd3Vqa3M3WHY0WWk5amcyWEplY1pFZUR5NjhaTFJjMFlTSDN5ZC11TlgzUWhncVBOLW9uWHZDUmVzc0p6U2hpMXfSAdcBQVVfeXFMTlV4VXhlTHJWTlZ3a25aaG9yYW91THA1bm4tS3hUMWJSaDdzdXBGTlpmWnExX1NtUF9zcEprTG5rSmhwMFpMc0F0OWEybnMwYUVaaXk0WnEtejRjVE9LWlpveHM3blFCWVpsY3hIWWtCUmw4SG5jQVFERTlsZjhlWllkZGpiZVdxSW5nUHRDYjNKcUxDQTFfVTJweHFzNlUxM2FNZWM3aHdSY1VyVmp1ekwxcXM5ZDdyQkJmSWxHNlFmWkl4aDYxRmFBZzJwRFpvYktLMGF6Rms?oc=5",
-    "source": "Business Standard",
-    "published": "2026-12-07T02:47:24.000Z"
    },
    {
     "title": "Surging fuel prices push cargo shipowners to sails",
@@ -43,6 +37,12 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjFEUGU2cWV0YUxIcnc2NEdXbWVyV09kOTVUMUlSdUVNdlV6TDVCSzNVZEtRd21IV2puVUV4b2hCazZuWnEwb011RXMxMlpuWEc1VnFUOGdfM1VHWDNhNUdBLW1jUlktUVN6TU10RG9UMXh2ek91UUFGcG5tRXdXcG9WbzczTWhuMU1nNlJsLU5PUzNzNHY0Z2VlNG9QNXVCdlpEZXdPVnhfQzNHdEtHQTFBN01UOWdtMVp1N1ByaFY2Q0pQLV9r0gHPAUFVX3lxTE5NSkEyZ3Y3Wl95Y1ZsYzVGN09QcDIzODBtZDdFaHJUWTY3cXJWSDMybkdka2Q5X2k0YkUtSmlsSk1jV09mZWtYc3VBTVRjUXZaOUYwSEdjUmFERFBUTm1jU0xLb1lzZE1kSTQ5eFEyOS1RbkV2X25WaWhuU3cxRUVteWNQTnFVaU1SRkU3a3FFZ1o2YVJyTFc0d2RhNjhPd2Z6WWhXUXA2cThORm1aUU5UTFJ1MGREdWZIV1g3ZDU0QU9JWlFVb05HRV9RVU1iZw?oc=5",
     "source": "NDTV",
     "published": "2026-12-07T02:13:51.000Z"
+   },
+   {
+    "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmV5d2F4N3hOT2ZVYXdjZU94ZmpDY2piTFZwcnlfcHNSanNpZkEteldYMmI0OTZiWm80RlJOVTJYaS0xSlVVSnV5aHM4eUY0YzM0SEZVOHlnSXpQek1QdV9wX19WMkJmRnRRX1RFSXBnVzlhYi02bFY0NGtmZkZxRkZ0QjlTa0xWUWtrXzVkREJhdTJBekZpVFFscVZzMzRSX01aeHU5aEtpaVRfMVdkUXNCdzNzRm8?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T02:11:44.000Z"
    },
    {
     "title": "Report: Late fees, other credit costs hold back U.S. households",
@@ -76,6 +76,24 @@
    }
   ],
   "sneaker": [
+   {
+    "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
+    "link": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+    "source": "Hypebeast",
+    "published": "2026-12-07T03:38:22.000Z"
+   },
+   {
+    "title": "Drake Unmasks as Captain X and Draws Over 19 Million Players to Record-Breaking 'Fortnite' Concert",
+    "link": "https://hypebeast.com/2026/12/drake-breaks-digital-concert-records-over-19-million-players-join-fortnite-live-event-revealed-captain-x-news",
+    "source": "Hypebeast",
+    "published": "2026-12-07T03:18:12.000Z"
+   },
+   {
+    "title": "Julia Roberts Hunts a Masked Cyberterrorist in First Teaser Trailer for Sam Esmail's 'Panic Carefully'",
+    "link": "https://hypebeast.com/2026/12/julia-roberts-hunts-masked-cyberterrorist-teaser-trailer-sam-esmail-panic-carefully-thriller-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-07T03:00:07.000Z"
+   },
    {
     "title": "Klay Thompson Climbs to No. 3 on the NBA's All-Time 3-Pointers List",
     "link": "https://hypebeast.com/2026/12/klay-thompson-third-nba-all-time-3-pointers-list-surpasses-ray-allen-milestone",
@@ -129,32 +147,38 @@
     "link": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
     "source": "Highsnobiety",
     "published": "2026-12-06T21:22:39.000Z"
-   },
-   {
-    "title": "The Nike Air Force 1 Steps In “Hyper Pink”",
-    "link": "https://sneakernews.com/2026/12/06/nike-air-force-1-low-black-metallic-silver-hyper-pink-ja3791-010/",
-    "source": "Sneaker News",
-    "published": "2026-12-06T21:00:55.000Z"
-   },
-   {
-    "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
-    "link": "https://www.highsnobiety.com/p/nike-air-max-90-fringe-black-white/",
-    "source": "Highsnobiety",
-    "published": "2026-12-06T19:01:53.000Z"
-   },
-   {
-    "title": "The New Balance 2010 Brings No Sew Overlays To Its Cordura Build",
-    "link": "https://sneakernews.com/2026/12/06/new-balance-2010-no-sew-cordura-holiday-2026/",
-    "source": "Sneaker News",
-    "published": "2026-12-06T19:00:42.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUU9mM1B6MzctZG5wanl3Z0ZPWmt6QTdvU0RrRU90MWYzQ0pXN2IwcXBfWUFWUkR0UlFxVGxjOXZlbGJmMU5VQkd5a0tKR2dVOTBfVWVuRHoxTWhxbTU2YnJzX2FVTXVVdXFkTEJlWHh6cjE5UjloUHkzcDZOaUZhN0NGR0xBeFRUVDluOU9mTUN3VlRLcjg0QzVBSG9oRWwySTFWRUtlY2hhcGJHcWhCV0hQYlNFN195Tkg3OW5iaHRUaEY3YzB0Z3d1Q0h6MnZpbjE40gHaAUFVX3lxTFBjOGxLbWkyNVhQYWZLUm04YldHeDVFa2VkbnVFUDl6LTBaMFlQc1ZsckpETGF4V19NemFodS10RWh3UDkzaUFPdG5aWVFjN2wybFN0Zl9rbFFuZTNWcWpPT0VnZmF3bHdDQS13bHFnTDhrOS00M1pVMXVfVmpEbEJicFZqSDdDZzgyOU9LWUtfY05wUHBaUWp0azFDZlU3ai1iT200blF0bEVwT0pXckluSnJoZ2dJbnYtc3RuNTZBLVFJVXBNaVJ4S0dqNDB1MW5uSVdPeEZRUHN3?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-07T04:03:05.000Z"
+   },
+   {
+    "title": "Youtube CEO Neal Mohan says the company will exclude fully AI tracks from music subscription payouts; Mic",
+    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPTVBUT1dTU2V0Qy1od0ptMUxRa3A4dkdtZm9CTUZzRW5OcHJxY3RGa05JTEhOdUdWUWZBcVlSYlg1N2NFWVRTaUZ6d29vQVpNUl94VmVSMmdvYkpNcUFoNUtveE1WNHdGdE5aT0JJNHFIcWd1UW01c1ZacTliNUkzTm9IRE5tVUZBWkloQXgzSmhaMWdHcVFLd0x0MG4zMm9KWmtqdXFJajE5RFJCZVZYV2hQajZVb1BrUlZ4d1lKSEFOa09sRkdxZHZNaWFZLVR4Znh4XzFRSTRXeWpNOVBmS3BSQUluUTM5SzgzNkVBdGVwOTRKS3E1aWNWVTZmREZLOC1DdVBzT1FmejRkQ2pKLThRNnBMbXRQYTBnai1BOFJjTjlVYUNFc2YwNWRSSWdGUGZrcWwzbmlpdmFYY2tpTms2TG44VFpNc1ZPdXRVd3dIZ2s4cFFEcUI3aUk0aWZmWUtBSWZjR1VXcHhKWW5BQzVCeVBxV3FrNkRSbNIBggNBVV95cUxPbDVXdFJVanFsdzFocHRTX3JWekxMZnA4LWMwY3M5NE12NjNUTVRXaFYtZkx0QktYRXptb3o1c1lLV1VmMkxzd0hTLUNudkEzRHdYVTlRck94RTlBOVRQa1BaUnNheHNFbDhWeGVkVi1BZ1ZQd3NtTXVPbHhGeXhzWXhZMVdoc3NvdWZQdFdZOFVVdHA4NUhFX3ZxdGh1aGItbmMtTjlzUDVXTEpZRksyNHFqUEtNcHU2U25iLTY0TWpjTmFaLXIxY1F5WnRWVngwMUk2akxTSHRLRlQxb0ZSVnphaHV6V19LMEJGRDR2ajg4aEdLQXpmcmFUZFdCUnRNcllIOGIzMjFMX01rWUpPZHd3dU1JaTc5MjRTMF9RM0VPb0lzMnpWWUlKWERuQ2VYME5ha2E3dF8tYlpUVWRTamxrSHRqMjNsNHUwQXVkcHRIYVBkUnBJT2FUQWZpeERGTHRzRWs0M0FndDdYNFBUWGp2NnMxYkd2Q3BSbU5mMlBTUQ?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-07T03:48:00.000Z"
+   },
+   {
+    "title": "PacificWiT, NiuPay sign three-year deal to open technology careers to young women",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYkJNdlJ5ekl3MFg0anhfSWhyTFVPZTB4aDFEWDlNVUJNS1pkRUhHQzd4ZDBKR0NTcTc5a2lSNmsxRENGUzQwUGNXeGdOZ2s0YjFuNk8yajAtX0lLMThPbGdNb3JnOGt2cVhiZGp5eHdZTlJXcFVxcHJ3Vks0dmhXZU5vRTBsdXdaT0p6blBGaFJkblUzMk5zY1VoSXVRMXFtTmxLVFNvdmJhd1h6cFpMYXFaYVVLd2lDeWlEUQ?oc=5",
+    "source": "Islands Business",
+    "published": "2026-12-07T03:04:20.000Z"
+   },
    {
     "title": "OpenAI and Anthropic to everyone: Stop getting scared, these weaknesses 'are in the underlying mathematic",
     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPLVRseWJOOXkxckc5U0hSSFlYc3JPZUdiZC1LNTcyODZkY21BT3F3Q3VuNUtxYlhaNS1YUkJ3MGNHV25RUERZNlRkV0dpVVUtanotSjhpX3pTRVphVUt0VlBzbHhWYVF2dlM2bUhzTGFpSk0wQ3pycFc4YnhwVFN3enlwbTB1UmRjRmV0Ri1kaXBUQ21NN0l5eEl0SFNHYmhjbG1vT21fdE9FbFlEcE9BN0hZVVR2UkswOGR3elhmeXJ3S09yYmpIX1hoUTM0b3lMajd3cm1LY1dyRlA5NGh1UkZ4Wmt0THZYWDl0NlBmcE1zVGtiUnJ1VXhwN18wazVKYXpWLXZ5dlhLRmUxeVZOQUowQ1k3MW1ka2VibVNHN0ItQW5FcEsyS3hvTThISy11akhiV1ZJb3N2bGE1bEVDMzdXRi11WlF0QWx6T090MUdXTjNiaUJtMTN2NW9wbjjSAeQCQVVfeXFMTlhWTjE0Rmg4NExhb3JsOHd0ajBvbXc3VzV0VnJBUmU5RlczZkR3R19nLVZnRzBrd2dmVGJYQzZZcVpobE1OdVNUTkxWdmNKc3d4dmdJS0l2bnJSQklXRHJZalJmSjFGNE5KODBlVGtqb2c3Q2NZRlN6Vlh1Z0RIb0x6U3AyY3JqVzFDVm1jOW92ZF8zam4tZ0Z3V25NRzl4RDFhSlR4NUUxS1Z5bHFnZkFfWmNLNXVrNFhyUlhfZTRJTjNjTC15S1lzMFNTUVpaTUVzQ2JJMXZ5clRfTGRXQjFDSDhBNFJRUUFONVNZaDE3aGFmb1AtZzFNS2xQQXVCMG13SnQ3MnlDQm9Oc1dmTU9UR3dsVXp6VHZibHNXYnlfV0FkMk5lcEM5TDRYYndzbmFWcW1LREtxeV9aUjlkTWJfaTAwT1lhVGJZZzdRTDdCYlFHeDBFMmc2aXRXNFNUVzBDeUc?oc=5",
     "source": "The Times of India",
     "published": "2026-12-07T02:44:00.000Z"
+   },
+   {
+    "title": "Step out of your comfort zone and embrace opportunities in technology - Tirikula",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3dXa08tRlFsanJTYlZ1VnN6VWZiRG5hd1gzN3FqVGExWF9ScFAwT21Fak1SSVFlVWRXN2E0VHFjTkRQdlMyLVdRUXVicGREZUl2eS1HWTZOTnd3X1FRRGhnU3hJeFJjMzRDdjhYQmJlbi1VWUNZeVBhQm8tVkdqdzhuQ1hCRm5UTjVsOEk2ejU0dzlUT2l1V2laekY3M0NBQzVnYUozZ2V0RWFUSVNoUXFEQVF5VmNNRkFz?oc=5",
+    "source": "Fijivillage",
+    "published": "2026-12-07T01:12:00.000Z"
    },
    {
     "title": "Days after Nvidia CEO Jensen Huang's summoning by US lawmakers, Alice Huang may face 'criminal probe' by",
@@ -163,28 +187,22 @@
     "published": "2026-12-07T01:10:00.000Z"
    },
    {
-    "title": "OpenAI, Anthropic advance quantum-safe shift",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTElvYlREZDlIbEViWGhGODJ6aUNfa3NPV1NJZVhOdWFaZjU4eFhqTDVraEFjaHZ0MV9iSDBKMWloNTdoU1ZsR3dkeWUzRnlJb0tpaHRnNWdueWdmWkxDbHNkZGdFZFg3TmFBSmVzcHdqN2h5N2JrVzhTSnBfMmkzb1Q1S0dxalRDNkE5X01fSktTbXV1czRjZ3g5ZzVya3YzLWc4Wl81MDZnQdIBqgFBVV95cUxOTElvYlREZDlIbEViWGhGODJ6aUNfa3NPV1NJZVhOdWFaZjU4eFhqTDVraEFjaHZ0MV9iSDBKMWloNTdoU1ZsR3dkeWUzRnlJb0tpaHRnNWdueWdmWkxDbHNkZGdFZFg3TmFBSmVzcHdqN2h5N2JrVzhTSnBfMmkzb1Q1S0dxalRDNkE5X01fSktTbXV1czRjZ3g5ZzVya3YzLWc4Wl81MDZnQQ?oc=5",
-    "source": "The Financial Express",
-    "published": "2026-12-07T01:06:17.000Z"
-   },
-   {
     "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
     "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
     "source": "The Verge",
     "published": "2026-12-07T01:05:21.000Z"
    },
    {
+    "title": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUzJScFJqT0swQ1JWOVM0QlJQQ0VfcTJnX1EwMzBoZDBWWXRZMWYySmVER2JIM3hSdUpjTlFKT3pMN05JWEUwWkd4Tnp1SnFPNk5GR00taVJMYXVmUGVoV1VBdUdUdEdHRlBTRU5KOWdkMWh0OWhhOVAwMVFXYlB4VThjZzB0MTgzTmFpV1lLWHdvRTcweTl2Q0FlNmRDTWtxdy1NZmxRaUJGTnlES2RoQ09iVTh1cENB?oc=5",
+    "source": "The Information",
+    "published": "2026-12-07T01:01:00.000Z"
+   },
+   {
     "title": "AI company’s call for security: Digital protection must keep pace with tech progress",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT01aLTJ2cmhVc2FTc3BlRlFJMGphX3A2c0NFT1RnNFNibERLeXJ5S1FvU0IxOEgtZE5RS0J2MmxNRkYxcG1wcDBmT2Ftc3JIdThrc1haYXBWZ3Q0VlVESVN2czVmOFgxZ2MxMnpLNzZfVUZ6OFhra2ZSZ0JuVEo2UUJOQ2RTUmxLcTcya0UwRDU2WGFkTGNTaE5RRXdyT1RlZ0w4MmhUdlBVTWpZUVdTSTJGWTBZS3hNZU5zTFhXUEJFZDNUYVVfZzk1SDM2dnh0RWticGM1aGwzQUIzOUHSAeQBQVVfeXFMTkEzWVJvSjBEa00xY2lZc2IyVkFBR2dHcFhOWVAtMTdGZVQ4c3JGamdjb2x2dmg5Y2o0MFAyV202YzhHZi02SDFOOTRlZGJQcHRwOXB0d3M2OUVJRFhRZEQ0Z05hOFN3Zkh6VW0xamtTZXJ6N2VQQ1dZekJwblFjQXBGQ1g5RU9xYzNJTHhfd3UxYUxVWVU5TlRSSlI4aUh1bTQyOC12QWxQQjFmbTFNV0R5RjJqS0xOQWpsbnR4WV9ObUk4N1BqWWNzM3pUX0xHdkg0VERqU1VfLVhSMXh0V3RyVk9L?oc=5",
     "source": "The Indian Express",
     "published": "2026-12-07T00:45:50.000Z"
-   },
-   {
-    "title": "Siemens Energy AG (ENR) Share Price Today, Live Chart and News",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90TDFUdWhkRWFhcjVjeEJyNzlrTzlRRGxsSXY3RnRvYWt4Y01UNm1sVGg2WXpiLVF4M3RfQ19EQ2k3YzBlbncwUXNTSlZtaUF0c2tpc2lmc3FEVUU?oc=5",
-    "source": "TechGraph",
-    "published": "2026-12-07T00:36:24.000Z"
    },
    {
     "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
@@ -203,98 +221,80 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1hhYlRudVJaTkJ6MmZjUHRuRGphd0hFZmxBU1Jlb2R6SnFEZVZiRnQtbnA3bTc3R0x5cEQzWnp1WWE5U2s3RkFmc2RZenpCTFQ5VldwZHVnVEQ2OEVQXzczLWwxQ2hrcE15bzhyNUpLVVhZUlQzTXBWQnRxN2JLQVZHV3FvZUc5akR6S0hMc3V0b1VYUGRWWmpwX3I3ZU1Pa3RVWGxCVDhXQmdZVWU0dHhORVRkbVhyWk9Z?oc=5",
     "source": "Barrie News",
     "published": "2026-12-06T23:03:38.000Z"
-   },
-   {
-    "title": "Cognizant Technology Solutions Corporation (CTSH) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11S2xfNzhLZGg1ZGljN3BIdVJaY1NuSmN6TENpWVRyUWQ5UGxzVUdIaHBZOFVLRVpoZG9hXy1TUlFQdlB4aU5GS2pFc3piTC1EdXc?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-06T21:17:34.000Z"
-   },
-   {
-    "title": "Tye Preston Library sets two January tech help sessions for adults",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sUEFWZ0UzR25XcUtJeXQ0RUhTSVZnR3FQU3pBMVRGRTNQT0tDeDloa1JQLUxvc01jYXNyM0s4cjg2YU50SWJvQmdDYWZxV0lPVFhBYmxzWERVNDg1ZmRTVERUWjVyOW1XZ0t6M25BdnVUa3gx?oc=5",
-    "source": "comal.news",
-    "published": "2026-12-06T20:41:38.000Z"
-   },
-   {
-    "title": "Live Blog: Retail, restaurant, tech, and stock market news (Dec. 6)",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXhURVZSa04xVU9lSHF6SFFoRnJEWDhQNlV4eXRtc1lIUW0ySEZXdGoxWnBlMGZYb1VsTm5yakh6Qm9URlRiZ2h0b1RYaUd1cUVvMHRVYUtBdXlKUFk3R3IwVEdNMWxvOGRwd0J4RG9yaWVQSENsNjJrOU9NWnVjVlFmSDUtZUxsMEhVNDZoeDZUVHVjWGNaYTR0bzkzdlQ1YUF4ZnZlekg?oc=5",
-    "source": "TheStreet",
-    "published": "2026-12-06T20:01:48.000Z"
    }
   ],
   "world": [
    {
-    "title": "US Senate Democratic leader Schumer to retire in 2029",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzZnVfS0s0Z0VNR0dleHFWRGxtX0ZHSVJDWXRpckNfbTUtV0EzcU9pWTVpT3VWbkdPaW83V0lJQXNrdXhFbjR2TEtsSzJlT3hmTTBaV1ItMXY3dHhKNExjQ0lRQQ?oc=5",
+    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-07T04:25:00.000Z"
+   },
+   {
+    "title": "Anthropic, OpenAI discover cryptography weakness",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iVmJOemVfeVdKWGJjakk2dG9yTTdwVkRKMkJuMHBIYVZhQWZCRTRkM09DQzREeFExTEIybmNMTEx4TENORjZpbWxlQXBpSGticy0xdEt0ZFNYNHNZYTJfRXEzcw?oc=5",
     "source": "NHKニュース",
-    "published": "2026-12-07T02:59:06.000Z"
+    "published": "2026-12-07T04:15:22.000Z"
    },
    {
-    "title": "Human remains found after shark attacks surfer in Australia",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkdkdDVfbjM1ejUxdkZqVm9CWFY4Uk1WZ2lZaS1pek5ZXzdOLXR4N00tLUxFSThiUjNwdnB1SWRxazIzanpiRkxReGk5LXQ2SlBoYUVlSXVsakVRTnllVmNUT09FTzBWWWZ1YktFVFJCUXp5T3dhcjRJbVNuRzZxR3psR2pNRmxreDBOYURYVGg5MWxXYnZKOU84UlRaZw?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-07T02:47:43.000Z"
+    "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQS1DTDNhSFVrRE1qeTN1SE5iTFd2aG92VXBGRlJyUjRQLWFwa3ZUWkF6UE9jSnlBX1U5bTlxaHgzNWowT0VRWC13dzJFOWhwamo4QWUxZl9nNjcyY0pGYl9TRC1ybHFwc1hyWW4tYmZQVGJvSGVOVFQ1WWVYVjBHRUxUeUl2bmdDOVlKV0RoWWpPc1ZTVU9NdmdycC1LbjBrZjl1dkxCU0ZrZlBRVndNS3l1SQ?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-07T04:14:00.000Z"
    },
    {
-    "title": "Dusty Baker and Bruce Bochy, World Series-winning managers, unanimously voted into Baseball Hall of Fame",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYjJRQnNUeXRFdTRmREgwaTZ3MEhNQWd5aWtLNG9ELWxQdEliZ2VsSlY0dDQ2OVAwUFJ0X1J3UDU1RFpuMVdoc3hSQjkzRzd6UVZIckphSmhDMV8tQjluQndmY1RaOHFRQUdEVzdVY2Vwd2FkMzhZUkpfYmtNUlN4SExlNnpRelNmYm9PdklISkpuUF82ZE5XT2N1eFVRTmlYN1dRbFg5VFY1WFItZjJhc0dJckNRRkZJQm4wZzUtNGo3YW5QSUVQYg?oc=5",
-    "source": "Fox News",
-    "published": "2026-12-07T02:42:58.000Z"
-   },
-   {
-    "title": "American detained by Israel, US Embassy refused to help",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+    "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+    "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-07T02:42:51.000Z"
+    "published": "2026-12-07T04:02:28.000Z"
+   },
+   {
+    "title": "La Scala Gala Season Premiere",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTlKN2FyRElyY3htZUxURjdKdmI5Y1ExM3pjX3ppbGpZbVdEN3NZYzJPM1YxbFY5bU9TdWpOaTMzVEpyUnNFaTE1OUpzdlAwMVU2dXBhaEZjUmc1bkZSM1VhZTFlS3JndmFKMUx4c3BndEN5SUdHcEdGalZwcUMtZ1dRNjc3UEg4cGsyT2VyWFpsaWt2WWw4U21FdHJ4UVM3Z3E4TDlIdUxOeUpvOGlJRlhzYTd2Zw?oc=5",
+    "source": "WV News",
+    "published": "2026-12-07T04:01:27.000Z"
+   },
+   {
+    "title": "Watch World News Tonight with David Muir Season 18 Episode 65 Sun, Dec 6, 2026 Online | ABC News",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTThaaFhpR1NDTzVtSzRWSzZZVnNmQUlzSFZxbHFkazNoTmVlcVZKdUpyaFdUQUhaTllMN05Tam9uaFZLVTJPdWRkbmtLWmg4NHdKb3VRZHJKZkh1RlJ3SVE3NzVhUWd1bzZMd0JwVkRac1UyYVY2d3YwYUcwc3Z2bkpZVThOdnUydWp1UDFJOG5PZzVEY0FTYWlEYVRmZHJlM0dXQ2xPU3ZUUEg4WGlJNmZZZmRXLXpLTVJEWm0xalJpUkJZeElGbg?oc=5",
+    "source": "ABC Network",
+    "published": "2026-12-07T03:43:47.000Z"
+   },
+   {
+    "title": "Malaysia Sends Nearly 1,500 Myanmar Nationals Home in New Wave of Return",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGlzOG1IS3dpMUo1SGVneHhPcEhFRlprNExaUEE5cExONTZySUhBNEZNajNxVlprQ3ZnRkxaal9ObTZCc09DWXl3VC11c3lIYnJja2o0ZWpvaXFVLWNYV2lmOWlFTk9EX2lCQTdnOEx2aFVMTFRnNnFtLUNzX2NnalRXX3JXbk94YVBLMkNqdEZjcXZBR0p2MlRHOElJemIyOWQ3VWxacUpSUER2VVFpLWxFWG9hUUlROUpHbkhtRnU5QjBX?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-07T03:39:00.000Z"
+   },
+   {
+    "title": "US admits F-16 shot down by ‘friendly fire’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-07T03:38:10.000Z"
+   },
+   {
+    "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzV5Q1JCVUY1V082dmN5MmlGUkFiNHlmVGVaQVNKNkNIRFZQdTJRYW5oLXdWWlA4M3R5ekZFZHZjUFBCTGx4MEFSZ3FVZGpGUTEwWFpaZFZ6ZklublR1cnJmZWJaMG9rWWx5YWMwUDJzUFFzdi1fWWJNWXVQM0RaTTZZV0d5NzJZR2xTb1l2UXZHTWJHTldZNnJpQkQ3dkRSM0tmRzFmWU1QaXZGNnZ4TzNJY2JsZ3JpTGJPeWlRTFQ?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-07T03:36:00.000Z"
+   },
+   {
+    "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3V2NG9NamVWUVM1RXRYVjQzTWxxY1Vvd0Z2bWpDN2d2clhKa19CRjEtMVV3MFdMMy1tX0gtOVBhMXpDbS1sa2k2V2pEanlhV0ZRRkZVTU9TY3pfZjNZM1N2c2xvLVVuSEZNSW5laUQzMUhwd0ZCdUhaQXZiZ3dfOWpzcWxBekxZbXYyVVMxQkQ0V1VBWWhlc2pySDVKcmJXVnA0SnNrY19Id0lfb2NCaE1HWFo?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-07T03:34:00.000Z"
    },
    {
     "title": "China Airshow",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRHYzT2hjZ19wUlU3X2lLbFZmUjVLSmZJdVNRUDFaWUdrQlV0c1NRSFZablRYNTBtU05vTzRMLWRVRnhuUlZMOFF4Nk92ckNCOHdfNzZhOUN1TTNQVm45ZUQxMjQwQVRiaGNkVTFKTkZiTzBkZzFUYWl2RzlJWloxMXNna1dGZElYUHpTcG5hclRxV0VCN2UtLUd2SnVfOFAzMURBaFFjTQ?oc=5",
-    "source": "chronicleonline.com",
-    "published": "2026-12-07T02:40:31.000Z"
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSjhQVGxQYXhPRGJUN3Zyd3B6bFRXbFhyTzNvalNoNDJnLTVpbDhHNFdpejNVelZ6eGJjUHZGbFh4NHlYR0UtaFdSTDl2QTJVeGQyUXBkUk5KSURCX25RaDhBMk5aOVBqVGt4NTEzWF9MbnkyNTF0cXlEVVY4ejctcFFTY09haHMxa3hQVFBRcTBKUXNadXp1OGdjYkJhcDMz?oc=5",
+    "source": "WV News",
+    "published": "2026-12-07T03:32:37.000Z"
    },
    {
-    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUp6Q3lZRWc3dkNQRVNMajhvVHN1RWEyMEtjeFprUUJ0UHlHMVY2NVlvcjhtRmdrU0drYnpqN1hmVkx5U1FlUEV5dW05QUhhVVFTRDlqRkxKb05XSERzNV9VejVCcEY4NGVPVS02SzdYVWFXcUp6c2NpQ19lRFpLLUlhTm44Y2c?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-07T02:35:00.000Z"
-   },
-   {
-    "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaTVrbU5ZLVl0UXFrY2gyWmk1TTYyckxzemdiNmxtbGplNWVqbmdHRGNEN3o1QnNzQ3BCdmNXVllBRi1KWTI4TS10WW9GUHFxSGU3UGo3RXNDOHo5d2p6cGxNbjkwU0xvaEtERnl5MkpJREZLV1E0ekUzeTg3ZGlpR2V6TnBsdVNCUFNOM3phd0dKMF9rQkpWRTJnT01TOUJhSXQzd2NR?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-07T02:34:00.000Z"
-   },
-   {
-    "title": "Pakistan says huge car bomb used in mine attack, blames India",
-    "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+    "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-07T02:28:46.000Z"
-   },
-   {
-    "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 6, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vd29NWU9ET2VVMkR4V2VXZ1R1SDdVUU1iTmlZa0RMc0VLUEg0ZC1odWtVekZUTGhmMnJHYzhjTWo5NFlPNXNXNnp3dkNLbUpTa1FsVjBnd0NHTHI5N0xv0gFcQVVfeXFMUG1YdjEzR1hoU05WTGFaUjlkenVyWUI3R0tXN2dxdktHOVQxYWViN3EzRG13VklWYTRmOHlqbFhpWUF5cmQ3S0NVY2FEV19HU0M0bEUtS1Atb0NJdjE?oc=5",
-    "source": "Modern Ghana",
-    "published": "2026-12-07T02:20:00.000Z"
-   },
-   {
-    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-07T02:04:00.000Z"
-   },
-   {
-    "title": "Scottie Scheffler news conference after winning Hero",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVNmT1MwVWJqWHJJZW9VUFVYUUdPSDI4MjU1cGZtSXF6ZzhnYjY1Y0ZESUlzX0QtSzFJdldjVUNEZ0QtdGpUWnFmOGVRUzA4VU1TbzB5MXdaX1NqUVZydjZlZVRiOHdJREhLUl92emh0dzQ2Z3JmeFFSeTdReFRPSFp0eWxrYy16Y05DbF9VYlh4UDRyaWxmSW9kNkRUMkVmNVF4djJoUWQ3MDdJ?oc=5",
-    "source": "PGA Tour",
-    "published": "2026-12-07T01:50:06.000Z"
-   },
-   {
-    "title": "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWtSb0plSTg5X0dqM3hvWHAzT0hOc3hlMURNSnE4RjNIRjJuc0N6NkVyT1hNUk1UMzVIWk8zUkNRdEozT0s0ZGtiT1llTlZUSVgyNXpaejB4VkRvczZRTWJCWmxWV3UtU0hNcGhQblN2Um0ycGwxRDNiVm1GMkliR1J2cXBGU1lQZ0ZOYWwwTHNLN2lBWmNUa3FXejB2OURzdDVIaUF6cm56QUXSAbMBQVVfeXFMUHE3Y0s3R2x2c0dCdUstdXpuMzVwZEhxS1RIU1BObC0zbnp4TkctbWdZcTNFdkxVLXUtWG1KNWdXelppOXFTdjAxbHhvMW5PNmN1LXQ1YXhnS1VLVElRdzdnbGVjZ1FwbnotSzJZSnlvUmFITGc4VG51eFItX1I1UmpkaUk0YzNYOGdyTmdldHJXcTZkSzJNRHNPVEx5bnBQbzBRcjIzSFZqM0FzQkszRl9HTkE?oc=5",
-    "source": "NDTV",
-    "published": "2026-12-07T01:37:45.000Z"
+    "published": "2026-12-07T03:24:48.000Z"
    }
   ]
  },
