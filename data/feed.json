@@ -1,42 +1,48 @@
 {
- "updated": "2026-12-09T17:42:45.596Z",
+ "updated": "2026-12-09T19:16:15.342Z",
  "news": {
   "business": [
+   {
+    "title": "Why the US central bank has raised interest rates despite Trump's calls for cuts",
+    "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T19:12:42.000Z"
+   },
+   {
+    "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "source": "NPR",
+    "published": "2026-12-09T19:05:41.000Z"
+   },
    {
     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
     "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
     "source": "CNBC",
-    "published": "2026-12-09T17:39:22.000Z"
+    "published": "2026-12-09T19:05:14.000Z"
    },
    {
     "title": "Businesses told to patch systems over vulnerability in Microsoft software",
     "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-09T17:34:16.000Z"
+    "published": "2026-12-09T19:05:08.000Z"
    },
    {
-    "title": "Business Spotlight: Moon River Customs brings customers’ vis...",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3NOM3dyeDBHa3g3aUhlYWNxbTRGakktNVlFVGdoWXRUV0N6VFNERTJPRDd1dW5ad1ZuQk1Mai1NN1dkQ1dWRmhXWVRiVTZTXzVMRGlOTHp5VWt2ZlB0T09qSkFrTThNZzQ5RU5UMEhuLVNZdGhoQUswaGdJWEdXeHRKNElkajJmS1Y2anJOMGNvMTZkTEs1aXFBX0NEUC00TnFRTThpRks5T0VadkI1SmN3?oc=5",
-    "source": "The Argus-Press",
-    "published": "2026-12-09T17:31:50.000Z"
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "source": "CNBC",
+    "published": "2026-12-09T18:31:49.000Z"
    },
    {
-    "title": "The House Tees up a Short-Term Government Funding Bill to Avoid a Looming Shutdown",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmxpY25paTU3UDVPaHNESkMyczQ5R0MxM1hEbU5sQWs3a0hEc0RqNFgtMGYwaGtOQ09vbk9UZW9TZWFEdUlNV1l6cDlINmIwanlHZDRzMTBRYk0ycnE0RVZLV3dqRlowd1NfMGR0REppaVpwU0JMakcwaEN2ZWFxdi1LdVQ5UTNRR190blF5eXdaVjZ1LTFPbkRDUV81ZWtlY0pHTTlGYklpTk1sR0FyZWk5UU1fbjhYMzgyNFRUSnE4R1p1OUthZ0pxci1UZkRLc0tuaGhn?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-09T17:29:00.000Z"
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T17:56:54.000Z"
    },
    {
-    "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-09T17:24:00.000Z"
-   },
-   {
-    "title": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
-    "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-09T17:23:00.000Z"
+    "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+    "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T17:45:48.000Z"
    },
    {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
@@ -45,37 +51,49 @@
     "published": "2026-12-09T17:22:45.000Z"
    },
    {
-    "title": "Hybrid Cooling, Aerogels Lead EV Thermal Runaway Defense",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3R3M3pybk03bGJHZHB1aHBDdi1MVjNvLUFOemwzNzROOXhQRXota3FMdzNwcGt5aDlISGhBNExJa0NtcjdpNVQ2MWpWQm5TQXk4U2FBcWU2ME1hbnU1NUI2T0F3Sm1PNlRDdVF1MEZTY3JNZGVrdm9iNnlLcEJSMHhSMENhbnlWdDFSb3VUdmZja2RiN0UzdU1hcU9Sc1pj?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-09T17:16:31.000Z"
+    "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+    "source": "NPR",
+    "published": "2026-12-09T16:20:13.000Z"
    },
    {
-    "title": "‘I’m just glad that I’m still here and serving’: Sal’s Pizzeria celebrates 20th anniversary in downtown West Bend",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmo3b1hnMUpxSzVHZFA0Z0YxWFVBbXktOVJCSDhDX1BGT2hjUnR5Zk5oZ25rNnVjTl9obDl5VThfRjZzajB5c09kVFp2STJQQmNZSUxqZnhYZG94dU5MRkxJU2IwQ2NpTkV5aTRJZHlDcWVjelNDSnFZdE5ja1RHamRtcVFCeTZWenRycDVTdXU4REtiWlUxUUFnclhXeE1EelNVenlSb2pjWWZWZHJCYUlqanFMN3RRb0pRMER1aFo5akozTmpMVw?oc=5",
-    "source": "Greater Milwaukee Today",
-    "published": "2026-12-09T17:04:21.000Z"
-   },
-   {
-    "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-09T16:59:42.000Z"
+    "published": "2026-12-09T16:08:33.000Z"
    },
    {
-    "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-    "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-09T16:58:00.000Z"
+    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T16:08:16.000Z"
    },
    {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-    "source": "CNBC",
-    "published": "2026-12-09T16:47:59.000Z"
+    "title": "Third of adults struggle financially, survey says",
+    "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T15:52:06.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "What Went Down at Instagram’s ‘Saved By’ Opening in Miami",
+    "link": "https://hypebeast.com/2026/12/instagram-saved-by-party-miami-art-week-event-recap",
+    "source": "Hypebeast",
+    "published": "2026-12-09T19:00:44.000Z"
+   },
+   {
+    "title": "A$AP Rocky’s Rugged PUMA Straycat Goes Stealth Mode In Black",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yd1BHZzIxYWJ5X1JZcU9jV1R0dGJZaHZkM3NOTDI2UW83eEF5NWhkaVJOWXFKbkJxVmFLZmdhODhFV1ZnblBESTc2REJQclA2akJRZTVMQk83a0RzZm5ZNHpGcDFubFVId2gwdVA3VlFuUGNzMkZBV09EdWc0d9IBfkFVX3lxTE4yd1BHZzIxYWJ5X1JZcU9jV1R0dGJZaHZkM3NOTDI2UW83eEF5NWhkaVJOWXFKbkJxVmFLZmdhODhFV1ZnblBESTc2REJQclA2akJRZTVMQk83a0RzZm5ZNHpGcDFubFVId2gwdVA3VlFuUGNzMkZBV09EdWc0dw?oc=5",
+    "source": "Sneaker News",
+    "published": "2026-12-09T19:00:00.000Z"
+   },
+   {
+    "title": "Nike Preps The Air Force 1 Low For The “Year of the Goat”",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXZDX05XZEJfLThzTHpnZnN5OVF5T2lwaXpSRWw0RUl4U2VsSXpWZDRUWVVYTkFsX2ZVVE5Rdzc4YjRETXZFQzJKSmlURXFXRUZFWlA4TVFuT29OeWZveFU5N2p5Qi1wNjE3SjFfckpMSEZWUGdZeDBneUltM1hoU29PcTU2T1F2VkQ3Y9IBjAFBVV95cUxNMXZDX05XZEJfLThzTHpnZnN5OVF5T2lwaXpSRWw0RUl4U2VsSXpWZDRUWVVYTkFsX2ZVVE5Rdzc4YjRETXZFQzJKSmlURXFXRUZFWlA4TVFuT29OeWZveFU5N2p5Qi1wNjE3SjFfckpMSEZWUGdZeDBneUltM1hoU29PcTU2T1F2VkQ3Yw?oc=5",
+    "source": "Sneaker News",
+    "published": "2026-12-09T18:00:27.000Z"
+   },
    {
     "title": "Google Gemini Taps Antoni Tudisco to Stretch the Limits of Our Imagination",
     "link": "https://www.highsnobiety.com/p/antoni-tudisco-google-gemini/",
@@ -129,172 +147,154 @@
     "link": "https://www.highsnobiety.com/p/lil-yachty-nike-us-force-1/",
     "source": "Highsnobiety",
     "published": "2026-12-09T15:29:01.000Z"
-   },
-   {
-    "title": "This 990v7 Nods to a Very Bright Future",
-    "link": "https://www.highsnobiety.com/p/new-balance-990v7-black-cement/",
-    "source": "Highsnobiety",
-    "published": "2026-12-09T15:28:40.000Z"
-   },
-   {
-    "title": "The Most Coveted Kicks and Collectibles Worth Wrapping",
-    "link": "https://www.highsnobiety.com/p/goat-last-minute-christmas-shopping-jordan-nike-lego/",
-    "source": "Highsnobiety",
-    "published": "2026-12-09T13:48:23.000Z"
-   },
-   {
-    "title": "8 Drops You Don't Want to Miss This Week",
-    "link": "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip",
-    "source": "Hypebeast",
-    "published": "2026-12-09T13:30:04.000Z"
    }
   ],
   "tech": [
    {
-    "title": "The transition to post-quantum cryptography is urgent but confusing",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-    "source": "The Verge",
-    "published": "2026-12-09T17:34:17.000Z"
-   },
-   {
     "title": "Businesses told to patch systems over vulnerability in Microsoft software",
     "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-09T17:34:16.000Z"
-   },
-   {
-    "title": "TENNESSEE INVESTS $43 MILLION IN STATEWIDE QUANTUM TECHNOLOGY NETWORK",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQU5jQUV4VGFsbThXdk1uaWR3Z1Z2OU1FTTJUUlh6bkczM0pQLTM4M2oxLWp0ajFiQjdCWkdSdm9NQlVTODJ0SGJXWkFfVWp1c0w5Qmw3ajFiMEdsQkpQV0hleGFlTjVqM0VHUTZMS0J6UFh5aXp5SXpwbkNod1NkXzlrQTNqZTdPOGtxZ0tVUjVqWjdNaTlmOQ?oc=5",
-    "source": "3B Media News",
-    "published": "2026-12-09T17:19:50.000Z"
-   },
-   {
-    "title": "UQ technologies target stubborn ‘forever chemicals’ in water and waste",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1dQb2xhNDdDQkgyU25sV1NnQkhNcnJHSVFXQ2ZieGpXYWZZY216QklGQlRQOWktcUtrdTRUblJPUk5KOFpORC1qTnltQ2RGUXZVd3FpdzgzbWlZekdCVVZHelpmNEJBY2MtNkNyc2QxekRkMlFsVEE1Qy1pT0M5a1VJc0xkQkhJc09FWFhzdEpuRWZrcjBaWFRBR3A?oc=5",
-    "source": "UQ News",
-    "published": "2026-12-09T17:08:09.000Z"
-   },
-   {
-    "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T16:59:42.000Z"
-   },
-   {
-    "title": "The 6G hype cycle has just begun",
-    "link": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
-    "source": "The Verge",
-    "published": "2026-12-09T16:59:24.000Z"
-   },
-   {
-    "title": "MIND Technology Shares Q3 2027 Fiscal Results",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDBRVi1HY2RwSEhNaXNnQ1VFall4Zmo1WWxZTTctYTJWUFpJN2VLazBVYkwwcGxPMWdXSDFzN2hQazNqdFY2SWt4ODJaVS1lQ3JySHMwS3N2QUs3b0s0eEJBdERHLVVsT0Z0SkYtck5fdU9tdFhhNzIxOXhfWEdJTFFHOXVleElE?oc=5",
-    "source": "Marine Technology News",
-    "published": "2026-12-09T16:52:30.000Z"
+    "published": "2026-12-09T19:05:08.000Z"
    },
    {
     "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUk5ZzUtWElMZVZKbnZVX0ZzWDEwaW5kUHc4MkRYeGkxTVRqRlQwNGJPNzkyQTVGcWFfNF91ajBrZGxQQnBkVm5iZVdSem83TzM2NWNPcUJVTzlfSUMta1A4R2NOVVhzTmZUQnZVVV9wbE5pTExwVnQzSjdSR05zcFlxQVVQbVFycWhoZGxnOFo?oc=5",
     "source": "MIT News",
-    "published": "2026-12-09T16:47:08.000Z"
+    "published": "2026-12-09T18:38:38.000Z"
    },
    {
-    "title": "Offloading Memories to Tech May Free Up Brain Space",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDRORFRDaVFMWDJnM3dTTGNlVDJxZlhNQTI4aVdxTmNOZ2J1aDdsQ2ZzejJBcm11dGRNMU5WS1FoMGd6ZGxFeHRQa3ZyaERDbXJjdHpBTEFYS2l4Z3ZORkJTdFN2eF9hN0JLUTVBUl9zWENxZzFoNlRySXc4UVdUSHZHb1B4SHBm?oc=5",
-    "source": "Mirage News",
-    "published": "2026-12-09T16:32:00.000Z"
-   },
-   {
-    "title": "The Verge’s guide to the best gifts under $100",
-    "link": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+    "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+    "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
     "source": "The Verge",
-    "published": "2026-12-09T16:00:34.000Z"
+    "published": "2026-12-09T18:31:46.000Z"
    },
    {
-    "title": "PPL Foundation Helps Fund Penn State Credits for Schuylkill Technology Center Students",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnozMW14dGRFWDJFRDBLckoxZzhwRkZlS2QwSGg4ZUdpVGM1cjVUdWszTFZ2a1lQTmRubHRnZER3VEZVOG5LY1hYOVdOMFlWSGtvZHlMdDRnOEhYZFl4VEJSTURnOUZwLWVmUjJIeFE0ZVpzOVFoQXBHOUp0QWYtRg?oc=5",
-    "source": "Skook News",
-    "published": "2026-12-09T16:00:00.000Z"
+    "title": "Politico hires Tong to cover California tech",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0xyN0RZT29Kd0J0c2ljeW5FSml2b3hEMTdyZnNLSGZBU2tzSVY1Zkk2MG02Y25EUy1Eb01XTjBoajVDR19JMDB4Q0NDblU3Z3JhaEpjSVgwVkhKTENrMTcxalhPNW9yMV8temRhVnI3THRETkliWFZmZHZZa1NIcWxfOXg0ZzdwSEFV?oc=5",
+    "source": "Talking Biz News",
+    "published": "2026-12-09T18:20:29.000Z"
    },
    {
-    "title": "Microsoft is on a mission to improve PC gaming with Windows",
-    "link": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
     "source": "The Verge",
-    "published": "2026-12-09T16:00:00.000Z"
+    "published": "2026-12-09T18:20:18.000Z"
+   },
+   {
+    "title": "Kodak brings back microfilm as a backup against digital data loss",
+    "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+    "source": "The Verge",
+    "published": "2026-12-09T18:19:40.000Z"
+   },
+   {
+    "title": "Polymarket says gambling on anything is a First Amendment right",
+    "link": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+    "source": "The Verge",
+    "published": "2026-12-09T18:17:38.000Z"
+   },
+   {
+    "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+    "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+    "source": "The Verge",
+    "published": "2026-12-09T18:15:00.000Z"
+   },
+   {
+    "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T18:12:55.000Z"
+   },
+   {
+    "title": "The Verge’s guide to affordable holiday gifts under $25",
+    "link": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026",
+    "source": "The Verge",
+    "published": "2026-12-09T18:00:00.000Z"
+   },
+   {
+    "title": "I dread the word ‘optimize’",
+    "link": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation",
+    "source": "The Verge",
+    "published": "2026-12-09T18:00:00.000Z"
+   },
+   {
+    "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+    "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+    "source": "Ars Technica",
+    "published": "2026-12-09T17:57:19.000Z"
    }
   ],
   "world": [
    {
-    "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-    "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T17:40:01.000Z"
+    "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNang3MktmLU5VMnh1c0hsRjJyVk44THZZQ3NsU05IN01RM0diTEZtNm9lNThqT3VnUVlwbnhhd3U0UWJZYkVLRmc0dGpPS09VbmgyX0RJQjk0aFVyaHdmYWU1S3BqRWFVWUU1S3dTN0tremZjT3gxMWoybEthc0hhY3VhWXBiYktIbWlFTzNNSVpKSE1Od3dDVEFIRFFTdEVOYnA2aHgzOTgzWWdnU0VSMVBmRmRxaXBnVDBXdTB4TFV6emNJSE9MUmRrOUw2Z0Z5?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-09T18:54:00.000Z"
    },
    {
-    "title": "Debt, aging stadiums and World Cup pain loom over Italian football leadership vote",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUy1paldTSm1GT19WWHBQRlBoVkwwbmF3bE5OQl9ndWJFLVlNZVlNSnNjenZ2b2F5YVR4N19BZ01HZDRaUVBoRUNJWDVtbXBrMG1LY0lBVlJPR1JYVUxTMHRSX1VVNk1fcWVZcE9Gb1NKb2I2MlYyeWZrenpNUXVrWEY2a1Zma1picXVrSEo3a2hRTVV2S041Y3dyZEgwRmFzbU4yZGVrUElabWVFXzBnSmIzdHRZOTZFZExiYW41aFA?oc=5",
-    "source": "Arab News",
-    "published": "2026-12-09T17:30:15.000Z"
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T18:53:01.000Z"
    },
    {
-    "title": "Child among two killed in Israeli drone attack on northern Gaza",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T17:28:18.000Z"
-   },
-   {
-    "title": "Impeachment motion against S.Korea chief justice submitted",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CYlJtMW4wd1BmcXcxemw1SnpQRV96RERFSE1WeVZoQmlreUN0bTZLeVZBcVpjWXUybU9JOW9TN2hMLWY3bmFUcFpFVHBCaDZTa200MHAzT0hTRkxPbXdWanpVNA?oc=5",
-    "source": "NHKニュース",
-    "published": "2026-12-09T17:27:27.000Z"
-   },
-   {
-    "title": "Mountainside Medical Center Recognized as a 2027 U.S. News & World Report Best Hospital for Maternity Care | Newswise",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeW03elhrdHBXNXIzOWtTNGJZcXFrY3JBM251djJ6X3EyM2VRcVlJUHRGLWFlazNiaWxaTTBXdkxlSUFFc3JQUVAtUTM4Q2p3SnNRSG9CRDFSMjJuMzVUOWIzTEZmdnA1Q1NoN1JRWFNmT3pzVlhxTWFVN3g0cXphRG5kbF9kY2dDcllVSWFwb2RldU5seDVpOUNFN0VwV1VaRTNIaGc2U1NIcW16X1hReW5kVE5ha0N2MnNSTmVqbUxVS29oRGl3djNKWmZxMGhIdEgzZ0pQR0JERlJIY1FaYV9jOFRxTEVKblNhbtIB7AFBVV95cUxPeW03elhrdHBXNXIzOWtTNGJZcXFrY3JBM251djJ6X3EyM2VRcVlJUHRGLWFlazNiaWxaTTBXdkxlSUFFc3JQUVAtUTM4Q2p3SnNRSG9CRDFSMjJuMzVUOWIzTEZmdnA1Q1NoN1JRWFNmT3pzVlhxTWFVN3g0cXphRG5kbF9kY2dDcllVSWFwb2RldU5seDVpOUNFN0VwV1VaRTNIaGc2U1NIcW16X1hReW5kVE5ha0N2MnNSTmVqbUxVS29oRGl3djNKWmZxMGhIdEgzZ0pQR0JERlJIY1FaYV9jOFRxTEVKblNhbg?oc=5",
-    "source": "Newswise",
-    "published": "2026-12-09T17:25:00.000Z"
-   },
-   {
-    "title": "US Plans Space Weapon Test in 2027, Air Force Chief Says",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQy10eUljYmFFQnpXZEU0RVZtQmNNN09lNWRZYU9VUHMtQ3VDaW1oWlBYbl9UN1hIVkREZERSSGJBZE1TV29adEF5T0M4c0tldXA3T0FfZ25pZjM2Z3VaYThTSnJYQjlPTWh1aHFpbDNWLWVUdTc0ZHk5bW4zbWVXWFUwV2ljRGtCbFFfbkp0Q2o0eHpkSnZMellLTHpFQmhfZm9xUmRlR3Mtc3pYekE?oc=5",
+    "title": "UK Lawmaker Calls for Action Against Iran Oil Trader",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjdHMXlwR2lRVV9hSGdqZk9LU1hieW1IZnF0ZVRTdHlLZC1jdlIwWnFORjNsUzctX2FMa2lxMnNqR3Y1V2ZWb1VEUjJ4bUt0YWlrX1k3YWc1SGliVXBWV2xLdWsxa1NMVUh1cVBuWGd6di1OTXVsWXNLNWZiNlNCazlZZTE4ckV5NHM4dzU3R1VYeVlBSEhGdHhCcnVwUnV1VGVzT3BnVWtMdw?oc=5",
     "source": "U.S. News & World Report",
-    "published": "2026-12-09T17:24:00.000Z"
+    "published": "2026-12-09T18:51:00.000Z"
    },
    {
-    "title": "Civilians wounded in strikes on eastern DRC",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+    "title": "Why has the far-right won power in Germany?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T17:18:52.000Z"
+    "published": "2026-12-09T18:48:59.000Z"
    },
    {
-    "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Pa0tocWV4dXVfRnNnN1h2SGExbHdBcDZmWENWWDh6cmNmV29MQkFleHY0UXNCYkhUNmFwV092cE1qQjA1c2k3NkIzVTZCZVZCbml6NzRaMVRVbGx1MzhPWFZYVG8?oc=5",
-    "source": "The Mercury News",
-    "published": "2026-12-09T17:18:12.000Z"
+    "title": "Mountainside Medical Center Recognized as a 2027 U.S. News & World Report Best Hospital for Maternity Care",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUTczZEZQZGxIYTF6WG1TczliNkNiWllCQXYzYzdXWnFkT0ZjS0FGX1RDNlBVWFBITDc4ZERSM1VvdnNDN0UxNXE3UTV3a2tKT09BSEF0LTk4dnUyY2gyTFRTcVlqeGVMMGdWdXF0dlIwRzlNaWNNb2dOd0tyZjY3aW5qX29CaUZicjQxY3FCS3dfQmxJcFB0S1VuN044b1BEXzJBTEFFUzItLW5rblJ0aEx0dkVxay10dzFQcTBYSTU5ZXRrMjZld0xtTTNvdVhBbjdPdlRIcw?oc=5",
+    "source": "Montclair Local News",
+    "published": "2026-12-09T18:43:25.000Z"
    },
    {
-    "title": "Relentless blackouts hit US Virgin Islands as residents demand emergency declaration",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTkdjemdiVlBrMFkxM002d1JOVVVaSHlLVzJpMlRSdGNPRWpUOGlYc29RcFBtOHNTV3R4MmpVSmpNYlpnZE5Jb1AyUG9lMnBhcGxNcHJYN0g4dkZGVlIyV3FzNEQwVnBkM0s0NVg1M2hlYTVQY2docFBVOWktWVk2SEw4R2tCc2hUU0VURFNGUklKQmtPdmhjYnlweF9xRmJWOEgtV1g3TmtHbXo1WDdETnU2S2tyb3FId2o1Q2JGZVdHRExoVlA0?oc=5",
-    "source": "WSLS",
-    "published": "2026-12-09T17:09:52.000Z"
+    "title": "The Iran War Faded From the Headlines. On the Ground, It’s Widening",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzd6OUdqSUNaMkxKUmRxR1lwaGg0WHh6X1F1VWRGZmo5Q3NQWmFmOVhYLVZ0NHRQZ1ZuU1N2dHN3bnlXakJrdXM1Z09vTkJ4Yk5LMktTRFZ4ZFJ4dmVTcTV4ZXdvWk05OUtzVUsxYWVodjY1cWh5VlpvSUg2cUxOdm1JRjh6TEVidmNBaUVjNGlabnNkWVBsb005NGRPTm03dXRIWjVYMlVWSHpZYTQzQw?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-09T18:42:58.000Z"
    },
    {
-    "title": "The 1980s in the Arab World: Politics, Economy and Society",
-    "link": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+    "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T17:00:00.000Z"
+    "published": "2026-12-09T18:34:55.000Z"
    },
    {
-    "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
-    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+    "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T16:59:56.000Z"
+    "published": "2026-12-09T18:32:24.000Z"
    },
    {
-    "title": "UN rights chief renews call for tighter AI regulation",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T16:59:44.000Z"
+    "title": "Iowa City declares Nov. 1 Spencer Lee World Champion Day",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLS05bzlZWDRGMkwyTThqLXNmaVE5d255aHRXTE9xMWRHTnZNYUZhRmUydkdjc1ZvUWV0amthckZUa09RVjgtbXpTcHZmbmgtQWRiWkw2M3ZGWHRoUXZXeHhtRVQ1eU51WWkxbkpNMTdra045aVpZbl9qbUExQWR1VFBGek1oVEZxUlBkaUxsWGEwcTNUcGo4Vm9sM0RwM2QtZkdlUnBpQy1RWEt5bGxuZFBQdDdSeWJhWVB5TkxxVFZ6TDNqeExLX1lfTjI2ZUhSVEE?oc=5",
+    "source": "The Gazette",
+    "published": "2026-12-09T18:30:00.000Z"
+   },
+   {
+    "title": "A first-look at the world premiere of Yuletide",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFVKQW1fVUNoSkRHbURMcjNsaDBxU095MmNDTG5EQ3g2VDhjU2dqN2Z2Z2VRcGtONHlsWXd1RkxlSnJjRnRKSGtEd3FfNnVnRnRNZFFORVYzUkl5VkRGc1V5aWtGZHJlUS00SjNBdjByTmp0dWRNOGNlZnpvNzJnSXdKZlBnRk5hUl9kWEFzWnQxUQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-09T18:20:00.000Z"
+   },
+   {
+    "title": "Hofstra Opens Its Archives to the World Through AI Innovation",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMXVGR1lNN2tNMzBZbDB5VzA1X3VhN2hUSDRQckpBaEd1Yzd6TkYwd0h1V1MzVEhfSFFJMmlfaDFxZ3U3YmpLNkZzQmozR2hCUHlwM3pvSFhicmZNTVBPUzJyX01hc3BhSGtUNGNwSkxsNzlBcVoyY2p0MUlKeVh2QlNkRjdUWFBHaUZWcGUwMzJDUkU4N0Q0ZnRlMnZPMG8?oc=5",
+    "source": "Hofstra University News",
+    "published": "2026-12-09T18:10:56.000Z"
+   },
+   {
+    "title": "Secretary Rubio holds end of the year news conference at the State Department",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYl9PMzZBZlZyZllIUzFicWJ0TVM2b1NYMWd4UDdlczhnTjQybm1KMVRkdmtCSWVMakFGa0swUm90YWRZY01hb2c3VjJsajJvNl9TakF6NW9qeHNTS2pWYUdEbnladDhlVmh6M2ZoT0tuTFh2QUtTaDFpSTlncU9QSXJzdHRMTExRdjJ2bkZJZjFQZUZYYjlrc0VZS2preGltbXZxVVpxeXEwSmFMcDhjSTl4cjE2WFRPS1JqdkF5bDBpb2xzUm5fU0xkXzY2Z2tTT2UtZnRCWUNlcVpfcW1wZ1phczBXSVNSRkk3NUg1dWlkd0NkYTgxUG0xT2V1dlJ6QlZOeldtOHA5dw?oc=5",
+    "source": "Central Oregon Daily",
+    "published": "2026-12-09T18:09:29.000Z"
    }
   ]
  },
@@ -302,56 +302,56 @@
   {
    "symbol": "VOO",
    "name": "Vanguard S&P 500 ETF",
-   "price": 664.555,
-   "changePct": -0.2
+   "price": 660.51,
+   "changePct": -0.81
   },
   {
    "symbol": "VTI",
    "name": "Vanguard Total Stock Market ETF",
-   "price": 357.11,
-   "changePct": -0.18
+   "price": 354.93,
+   "changePct": -0.79
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
-   "price": 650.45,
-   "changePct": 0.11
+   "price": 647.23,
+   "changePct": -0.38
   },
   {
    "symbol": "NKE",
    "name": "Nike",
-   "price": 35.065,
-   "changePct": 1.99
+   "price": 34.875,
+   "changePct": 1.44
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 351.58,
-   "changePct": -0.7
+   "price": 348.87,
+   "changePct": -1.46
   },
   {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 132.355,
-   "changePct": 1.92
+   "price": 130.889,
+   "changePct": 0.79
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 458.26,
-   "changePct": -3.9
+   "price": 454.86,
+   "changePct": -4.62
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet (Google)",
-   "price": 280.785,
-   "changePct": -1.32
+   "price": 280.02,
+   "changePct": -1.59
   },
   {
    "symbol": "RBLX",
    "name": "Roblox",
-   "price": 67.73,
-   "changePct": -1.02
+   "price": 68.6,
+   "changePct": 0.25
   }
  ]
 }
