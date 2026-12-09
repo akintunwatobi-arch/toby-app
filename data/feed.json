@@ -1,155 +1,209 @@
 {
- "updated": "2026-12-09T07:59:28.733Z",
+ "updated": "2026-12-09T10:02:46.431Z",
  "news": {
   "business": [
    {
-    "title": "Living wage campaign sets higher rate for 2027",
-    "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T07:55:27.000Z"
-   },
-   {
-    "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T07:34:38.000Z"
-   },
-   {
-    "title": "Samsung Electronics to Acquire Data Center Cooling Tech Company Modexus for $14.5B",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVBIYWJHX3NENHQ0N0ZVdXVoZzd6T2dadUkweUZGbzRhb19RTk00Wk9JSm5TQ1JuUGt0ZjZxZVVpcFRuWk5BNWttS0ZCZWpzSTlEcjIzM1ZwaUFwSUZoeW5CVmE3cEdKWXE3TWVGMThtZ3hvcDdxc0lhZTRuQ3JIbnR0TUQ1dlViNGNCbEF3NHdTZXZ0R01XbE51cTNFUzl2YnZEWGpSZGt5ZDAycHE4Ykp5TmJaZFJVSGEtRlhVVzYxeGs3dmFJUmVxWUw0UFdPeUh0bA?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-09T07:09:00.000Z"
-   },
-   {
-    "title": "'Oil costs are so high I boil a kettle to wash up'",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T06:38:04.000Z"
-   },
-   {
-    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
-    "source": "BBC",
-    "published": "2026-12-09T06:36:58.000Z"
-   },
-   {
-    "title": "Fears over climate change impact on sugar prices",
-    "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T06:25:53.000Z"
-   },
-   {
-    "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMkc2eEZtN0JnSm5oUTBwWkpDZmwxRS1oT0czRUROdERZd1BTblhLcWdOT0gxbDhodjE4MHRkdjVuZDNFeUh3U3VqSkdUNTJ0T2FnVFpPa3N3Wm8?oc=5",
-    "source": "BBC",
-    "published": "2026-12-09T06:25:30.000Z"
-   },
-   {
-    "title": "Toy swap event cuts Christmas costs and waste",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T06:23:37.000Z"
-   },
-   {
-    "title": "'Sikh temple helped my mum at Christmas'",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T06:08:25.000Z"
-   },
-   {
-    "title": "Trump aide emailed Fed’s board urging lower rates",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkVCWWE1MDlESDQwOTl0anJ3UXZLOWNQMzVkS3ZLR3ZiUW1pU3JSOHVUdlp3NFI5RzE2ZGtnVzFSeDdTZ3drLWZFcHdTN2pTenFMMDVxRG1BelJjQWdsTUNmSHJiMmwzOVphNGhLbTJOQnViV0dVbkZqOHZKVWNISEtaNWRiRG0tWXNPZlhBcGhYQ01IVkdpSHpvRW1rSklpTHJfRVlUcDFxejhTZHRnbTU2emdGcGFsVnZndmt1YUFBX1l0R1ZOci1JLVF5RWsxUVRFYVZhUQ?oc=5",
-    "source": "news8000.com",
-    "published": "2026-12-09T04:48:17.000Z"
+    "title": "Thousands 'sleep out' in solidarity with homeless this year",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+    "source": "NPR",
+    "published": "2026-12-09T10:00:00.000Z"
    },
    {
     "title": "Ferrari boss says controversial EV was launched in wrong colour",
     "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-09T04:23:48.000Z"
+    "published": "2026-12-09T09:57:07.000Z"
    },
    {
-    "title": "Elderly woman test-driving Tesla crashes into Beverly business",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXpxZlJNNTdHZUZJTzFQX2FNelhHSzdIUkR1OUh2eUVlbUpLRHRYdVg0dkZEbWxDd3ZuM252Yi1Ea0RvZWpLR1I1OGdIeDBveGt1MnBpOFVrdGVzdWhYVkttMFpnMkdDaVphQTR1VmJpYVFNY1JIQk9meFNrWjZaUHBtWDNKeF9GY3BaZzJsSTNyUHpGMFJtWWRTUE1IUS1GUHc?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-09T04:12:00.000Z"
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T09:49:37.000Z"
+   },
+   {
+    "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-09T09:43:00.000Z"
+   },
+   {
+    "title": "IATA forecasts lower 2027 airline profits despite record revenues",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXpIZ2x2ZzF3SkVEbmpQckgycVRXZV82VVczaDdwVjFwMk5ROWYxQ1dTTG4yZnhXM0otRUs3b1M3U0dvbnZqaGVnOUVkWU9OanByeHpOVlBRUmlYN2VYTGJmVkd5NVdXVHdDM2w4cjFDN183SkVwSXNoSU5yZEdTVzVzaE5KOUdHNktpbkdxZnFQVXdJQ0w1cXVIZ2J0dXlYdTNRUkRjeXR1akozM3N5ZWxGWnJyU2x6?oc=5",
+    "source": "Business Travel News Europe",
+    "published": "2026-12-09T09:23:30.000Z"
+   },
+   {
+    "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+    "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-09T09:19:00.000Z"
+   },
+   {
+    "title": "GBTA poll: 2026 Business travel volumes stronger than expected",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWJGSW9rUEpXZlRCR2d2VzJSOXkwUEV4TzhDYnoweFpKYmpjQTFocC1KR3FMUElPRWJvTDhPVXYxdlY5WTNpenRoTGkzUmZPR0VZQUFNMWpfNno5Mlh5WGlwbWV5WXhpY1FVU2drQUk5UVd0Z01wUVJXSUpDSkdmakI1WHJQakZJVHJuZWxxUHhOSXFZLTVVWkJkMzJsdmc0QlpuLWhWSloyNVRMdVJEY3dBSQ?oc=5",
+    "source": "Business Travel News Europe",
+    "published": "2026-12-09T08:57:56.000Z"
+   },
+   {
+    "title": "Office of Hawaiian Affairs board reelects chair, picks Molokai and Lanai trustee as vice chair",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQelRzZTJUMnZ4cHhZaGxCeDdqV0U2XzZWbjg5QU5DR255NUlPRnhSU3RDckFOdTVVY18wTlBnRDdsRkRpT0Z1WnROc1FmeTVZbnpQb2pkcEJoT3hjWWYwOHlRRjlkTjk4OTBySmpndUV5aGhWbWFPNWVST0hkWGlEOHRWTnkydlhFMnZV?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-09T08:33:00.000Z"
+   },
+   {
+    "title": "Alexandria plans 14-story life-sci building near Stadium District",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9peExnUVE2NnpVcXRBRm1mY1F6dGNma082c0V5aUJpWl9jbE92NjNMTmJIN3lmNDdYRlNXb1phYjNTbFJEcW9YWTJ3Zzc0ckU1cTgw?oc=5",
+    "source": "DJC",
+    "published": "2026-12-09T08:02:03.000Z"
+   },
+   {
+    "title": "Amenity uplift in works for 17-story office tower",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vdHV0Q2Y3WHUzQ3h2Sl9IWXV1WGY4SUlCcTE0NjBhY010NUpsRWJ6dXBzZ3ZOVXBNZExfMm5jVlJ6WXlRZzZEdVZxWjJlZGdNWmhqTEY2M0FFVFBWQ3c?oc=5",
+    "source": "DJC",
+    "published": "2026-12-09T08:01:57.000Z"
+   },
+   {
+    "title": "U District's Graduate hotel finds new hands",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zaVRnLS1SbmZPSFZKaTlra09jZmZSTnJDalNnVkdGdFNFMmZKSWRia1pqdTNRdS1NS29YUVM0Z2xoWkhxMnE5THRib1ZCbHFWOS1B?oc=5",
+    "source": "DJC",
+    "published": "2026-12-09T08:01:51.000Z"
+   },
+   {
+    "title": "Kazakhstan builds its first skyscraper",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT08wX1FEYkFZT0FNSi1sT3JmWHRTdFlFYjV1V2wwTGttR0lYYmhnellIaEhmaWJVWkRUQjJyRWhTUldsVHgxZWlUeElCS1JKMXFN?oc=5",
+    "source": "DJC",
+    "published": "2026-12-09T08:01:50.000Z"
    }
   ],
   "sneaker": [
    {
-    "title": "DJ Khaled Hosts 4th Annual We The Best Foundation Celebrity Golf Classic and 51st Birthday Celebration",
-    "link": "https://hypebeast.com/2026/12/dj-khaled-hosts-4th-annual-we-the-best-foundation-celebrity-golf-classic-51st-birthday-celebration-inside-look",
+    "title": "Nicolas Cage and Bill Skarsgård Face off in Official Trailer for 'Lords of War'",
+    "link": "https://hypebeast.com/2026/12/nicolas-cage-bill-skarsgard-lords-of-war-official-trailer-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T07:40:43.000Z"
+    "published": "2026-12-09T09:38:51.000Z"
    },
    {
-    "title": "NEIGHBORHOOD and adidas Originals Reunite for Stealthy All-Black Superstar",
-    "link": "https://hypebeast.com/2026/12/neighborhood-adidas-originals-sstr-n-2026-collaboration-release-info",
+    "title": "Baccarat Reissues Virgil Abloh’s \"Crystal Clear\" Tumbler to Mark 'Virgil Abloh: The Codes'",
+    "link": "https://hypebeast.com/2026/12/baccarat-virgil-abloh-the-codes-baccarat-crystal-clear-tumbler-reissued",
     "source": "Hypebeast",
-    "published": "2026-12-09T07:32:21.000Z"
+    "published": "2026-12-09T09:05:48.000Z"
    },
    {
-    "title": "NACON Unveils Doctor Doom-Inspired REVOLUTION PRO X – DOOMSDAY EDITION Controller",
-    "link": "https://hypebeast.com/2026/12/nacon-marvel-avengers-doomsday-doctor-doom-inspired-revolution-pro-x-controller-xbox-pc-release-info",
+    "title": "Mercedes-AMG Brings Simulated Gears and Six-Cylinder Fury to the 671-HP Electric C 53",
+    "link": "https://hypebeast.com/2026/12/mercedes-amg-c-53-4matic-electric-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T07:00:11.000Z"
+    "published": "2026-12-09T08:54:23.000Z"
    },
    {
-    "title": "Kith and Nike Unwrap Kids-Exclusive Air Max 95 Pack for \"Kithmas 2026\"",
-    "link": "https://hypebeast.com/2026/12/kith-nike-air-max-95-kithmas-2026-collaboration-release-info",
+    "title": "BEAMS PLUS Finally Plants Permanent Roots in America With a Los Angeles Store",
+    "link": "https://hypebeast.com/2026/12/beams-plus-finally-plants-permanent-roots-in-america-with-a-los-angeles-store",
     "source": "Hypebeast",
-    "published": "2026-12-09T06:45:20.000Z"
+    "published": "2026-12-09T08:20:35.000Z"
    },
    {
-    "title": "The Final Trailer for HBO’s ‘Harry Potter and the Philosopher's Stone’ Adaptation Opens the Door to Hogwarts",
-    "link": "https://hypebeast.com/2026/12/the-final-trailer-for-hbos-harry-potter-and-the-philosophers-stone-adaptation-opens-the-door-to-hogwarts",
+    "title": "SASHIKO GALS and sio AOYAMA Hand-Stitch Football's Greatest Playmakers Into the \"FANTASISTA\" Collection",
+    "link": "https://hypebeast.com/2026/12/sashiko-gals-sio-collaboration-collection-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T06:29:16.000Z"
+    "published": "2026-12-09T08:20:30.000Z"
    },
    {
-    "title": "PlayStation Will Reportedly Stop Making Discs for New Games After December 2027",
-    "link": "https://hypebeast.com/2026/12/sony-interactive-entertainment-playstation-physical-discs-deadline-reports-rumors",
+    "title": "Timberland x Denim Tears FW26 Stamps the Cotton Wreath on New York's Favorite Boots",
+    "link": "https://hypebeast.com/2026/12/timberland-denim-tears-fall-winter-fw-2026-collaboration-collection-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T06:29:11.000Z"
+    "published": "2026-12-09T08:20:19.000Z"
    },
    {
-    "title": "Meet the Sambas Giving Plain Jane a Run for Her Money",
-    "link": "https://www.highsnobiety.com/p/adidas-best-sambas/",
-    "source": "Highsnobiety",
-    "published": "2026-12-09T06:19:00.000Z"
-   },
-   {
-    "title": "Amazon and Kai Cenat Unveil Multi-Year Agreement to Expand His Creator Business",
-    "link": "https://hypebeast.com/2026/12/amazon-kai-cenat-unveil-multi-year-agreement-to-expand-his-creator-business",
+    "title": "atmos Pink Covers the New Balance 204V \"Dolly Dot\" in Pale Pink Polka Dots",
+    "link": "https://hypebeast.com/2026/12/atmos-pink-new-balance-204v-dolly-dot-u204v2jp-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T06:15:03.000Z"
+    "published": "2026-12-09T08:18:31.000Z"
    },
    {
-    "title": "Watch the First ‘Ghost of Tsushima: Legends’ Anime Teaser Trailer",
-    "link": "https://hypebeast.com/2026/12/ghost-of-tsushima-legends-anime-trailer-crunchyroll-release-info",
+    "title": "GEEKS RULE's ‘Ghost Rider’ T-Shirt Lights Up Like the First Glow-in-the-Dark Comic Cover",
+    "link": "https://hypebeast.com/2026/12/geeks-rule-ghost-rider-collaboration-collection-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T06:09:28.000Z"
+    "published": "2026-12-09T08:14:14.000Z"
    },
    {
-    "title": "Rick Owens and adidas Bring Back The Mastadon",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96bkZMY1A4cjVib2pzLXhDektzVW1CR1JlMzVFb0RmeW41V3lzOFNEeF9Ba0pUWnBBWkI0bDYzOXlVckI2ck4zakJNeXQ0bXVKTWxWcUowTWoycE1CRHlhNTdyNXdDR1NMQVdac09na9IBb0FVX3lxTE96bkZMY1A4cjVib2pzLXhDektzVW1CR1JlMzVFb0RmeW41V3lzOFNEeF9Ba0pUWnBBWkI0bDYzOXlVckI2ck4zakJNeXQ0bXVKTWxWcUowTWoycE1CRHlhNTdyNXdDR1NMQVdac09naw?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-09T04:33:25.000Z"
-   },
-   {
-    "title": "GOLF WANG and the NFL Debut New Capsule Collection",
-    "link": "https://hypebeast.com/2026/12/golf-wang-and-the-nfl-debut-new-capsule-collection",
+    "title": "Netflix Drops Blood-Soaked Official Trailer for ‘Blue Eye Samurai’ Season 2",
+    "link": "https://hypebeast.com/2026/12/netflix-blue-eye-samurai-season-2-official-trailer-new-cast-release-info",
     "source": "Hypebeast",
-    "published": "2026-12-09T04:31:32.000Z"
+    "published": "2026-12-09T08:02:02.000Z"
    },
    {
-    "title": "Nike and Drake’s NOCTA Unveil the Holiday 2026 \"Marquis\" Collection",
-    "link": "https://hypebeast.com/2026/12/drake-nike-nocta-holiday-2026-marquis-collection-release-info",
+    "title": "Jacquemus Opens Provençal Winter Holiday Temporary Boutique at Shanghai's Maison Dongliang",
+    "link": "https://hypebeast.com/2026/12/jacquemus-provencal-winter-holiday-pop-up-boutique-shanghai-maison-dongliang-opening-announcement",
     "source": "Hypebeast",
-    "published": "2026-12-09T04:22:44.000Z"
+    "published": "2026-12-09T08:00:35.000Z"
+   },
+   {
+    "title": "Seiko 5 Sports Channels ‘80s Vibrant Vibes With the SNXS “City Pop” Watches",
+    "link": "https://hypebeast.com/2026/12/seiko-5-sports-snxs-city-pop-watches-hdb014-hda001-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-09T07:50:55.000Z"
+   },
+   {
+    "title": "JJJJound and Pas Normal Studios Unveil Second Collaborative Cycling Collection",
+    "link": "https://hypebeast.com/2026/12/jjjjound-pas-normal-studios-second-collaborative-cycling-collection-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-09T07:48:14.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+    "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T09:55:25.000Z"
+   },
+   {
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T09:49:37.000Z"
+   },
+   {
+    "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-09T09:41:23.000Z"
+   },
+   {
+    "title": "Spotify is cutting 5 percent of its global workforce",
+    "link": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+    "source": "The Verge",
+    "published": "2026-12-09T09:03:19.000Z"
+   },
+   {
+    "title": "Metra Group Completes Acquisition of Middle East Technology Distributor Amiviz",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcld1NGVLWjhCMVdpbGRILVFEQ1piNG1fcXhIWDh0THJ3d1Q0eWpMQ1FHZm0wS3FFWUNLNloyVG9laXNHZ0JmcWMxTGxWN284QU5PeHpZZnVyNjNVU2UyOXNneWNuY3BCZHRuZXcwWHZraXZZVFF4d2N1cmtTeUlMNDA3VjRkUWJHQTd6U0NQQXlYV2hrcWc?oc=5",
+    "source": "TechAfrica News",
+    "published": "2026-12-09T08:12:36.000Z"
+   },
+   {
+    "title": "BlackSky Technology Inc. (BKSY) stock price, news, quote and history",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80REhUU254ZU1CaU0wUWpMNkNQSGtxYnZyRVVmRktRTDRjY29Pb1RvMU9ZNlJlb2pUeDRzZ0Fwb1EzTE54MWF6aHhuRTllbTRyRUE?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-09T08:05:07.000Z"
+   },
+   {
+    "title": "PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmt2UnppQll2SXdKakloZ0NPbGNOUm5HV3dQTkJaUEExdkxVR0V1QU5jQXB1RF92c3Q0c0ozZ0VUTkpnMjFGT3NxdWRFTy1LRS1qeUJZc0ppcmk2ckVaTVREaGltRU82MDJXVTNiU2ZPVGhYNEQ2MFAwYmRZb3o0V3BmUTdFUjFKOUxxc0JMT1hmdmctdWlKeHpyZGRGbnV5Z0dZUFlkWGt1dktTMy1DdUxCONIBuwFBVV95cUxPazQxanpHT2QzSm40Skg4cFJCcFBheEZ5RUZiTG1aN0lPOEpaejJfeV9OOTJkOW0tSzFFS2xrQ1BhWl9EVUZkNndFbk85VlFsclVrTmR5dFBLZ0ZiXy1ia2pDb0pfUWlhYWsya1lDYjBFM3pCSUVQRmpfZ1pLbUZkSk8yUHlJaW9Jcy1LLXVSUUtiOVBhUnEzcHk5Q3JzWlVRaU9zcldRRHZQdC16ZzIyUV8tZFZUaHlRTk5n?oc=5",
+    "source": "NDTV",
+    "published": "2026-12-09T07:45:28.000Z"
+   },
+   {
+    "title": "Alfa Laval (ALFA) Launches First Product From Energy Technology Investment",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmZBS09YS1ZQQlRHa1FRczdleU1sdThZVlFFN3E5emRMd05HdXlUMWwyUk5DUzlIcE5BZjYxQk0xOFN4aVVFQ25ZS0NtanNaREVpOVFJcC1ZNDg2RlVjaW1NbjMtUTdXUmExSGwtV1IzRk5fR1loMU5POC1CeHM5NXFyc1RNOGg3MmVPbWhtdmdxSFNNZXNkWENMTW1QQmVxLVdnY3FyY3JURm1PaGtCYXhNbzFhcG1XRXV1TUd0bmNlM3pJTG4wLW4tcU5LTGM?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-09T07:12:00.000Z"
+   },
+   {
+    "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVW1wd1FQQXQ5Z0syWDhVeDNiOU01b0dQdHA0S1p3b1k3S05USy1ocmNiWV9KbjExZkJCTUZWWnlaX0hsLTJ6eDBab2oyckRpZGZlZi1zeHNvVjAyR2x4Z25mNEpvcUFtVG51aUhMZGZmYVFqQWloejFWb1pkNFZyeFdXRVdfbF9SalJRV1Fsa29LMGVlNTNUWnJQVzlZSjhNdk9ReWdUbWVqTHlQd2MzU2NNN0tYRXRL?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-09T07:09:00.000Z"
+   },
    {
     "title": "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHc4S0Z0LTMwdGFaeUZxc2VTX0I5ZFg4emxwWHBVTE9BM3lDWGxOT1p5X1YtOGYyV0V1Q0NNcW9taVc1eFBGeHdRQ3QzeGluekI0aWd1TGMydEJkMFJHUW9nVXljcGt5c1BzYUJzR0dkSkRuN1ZpM1JfcVFlVW9ULTdjQjdzNGEtUXduc3pFZ0VyTXZFS1JMcFBCN1FmZW9jX0RCWkRKbVM3eGtwaDhIZ1ZKTjAwako4d3RhU1hB?oc=5",
@@ -167,134 +221,80 @@
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
     "source": "BBC",
     "published": "2026-12-09T06:36:58.000Z"
-   },
-   {
-    "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-09T06:25:30.000Z"
-   },
-   {
-    "title": "Technology issues close Jennings County schools for 2 days",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkZtbDJoNXk3aTJkZ3lDRV9ORklJNlRwdXB3RS1zZ25oRm4weWRSUnFaOXJOTl9yWFI3M3pvaVBHdEpkQWE2S0UwdUxVajZtQm9lYnlfSkIzSXg4MzVhU0xCM24zM3lGdldsWmRaNTBmcmJyLVNhbV9rb0xDLTkxU0Q1S1FhbHhJVThVMm9ybmEwM0VmMU95enlkVGNlc0E?oc=5",
-    "source": "The Republic News",
-    "published": "2026-12-09T05:25:00.000Z"
-   },
-   {
-    "title": "SPIRE Academy to work with wearable technology partner, Beyond Pulse",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcXAzQnZWb0JmM3NETEYxRmhvZ2RXVTNNYmstLVh4bGtHcGtsQnlJcW9zc0IyNVJGRWlhZThTMWhwWTRrb256T0RIczRLZHhJVV9IcVVtRnRISy1YTFhoY3BJbEFmNDJtS1V1MmQ4ZlUyUjQ1c1VQOUNGdHJ3b0RjalNpNkYyS2hvWFc1ZmNVNUNvdk9aZ25yanpaZTc1T3NLakhvZy0tVzdOZG84a0lqaGtGcEhNNlgxZ1hOd2hodGxveUM4Szl5WjJUWFRzd3l4N2VFYTdTVTZqeGM3bUkzTVJjMA?oc=5",
-    "source": "Star Beacon",
-    "published": "2026-12-09T05:00:00.000Z"
-   },
-   {
-    "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQldDdHd2M2luU00tYlRBLTVUelk3czJEN1UzRWI0Rjk5N0NQNkxNNWVHSXNoYmRnMDFXdjJOX0V3VHNtMDN1ZVZiR2xSQVVwNm1QbnluZU9QazAtb0lGQmR4R2FueDVQbnROajlLN21TeTZKdnVvNjhFbGNFSXdVVDhrRnZXMmxMaGtNd0NPQUVxRE5UTENkS2xDdEZycTdnT2s1eFdB?oc=5",
-    "source": "WTOP News",
-    "published": "2026-12-09T04:36:49.000Z"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkM1QVBuUHlFSXpxYUxQN3dpbXdPT1NRWVNDSFBLcWhiY1I3Qkp5b1M3ZEhPZ3c2RjdmS3VUVUU2SGF6dWEyQ05nc1M0RTdPU1A1eldNZzUtRzRsa2U4eEdRM19RTW1SdGNFQ2VsUk1ZYkF3UjRYazdsNVdrekF2eV91RTI0ZkdPUlc0OFVuSFZiQmJTYUphSXd2dGxFOVFrc09zRzJpc3c2RjBtTnc?oc=5",
-    "source": "Inshorts",
-    "published": "2026-12-09T04:23:56.000Z"
-   },
-   {
-    "title": "A proposed acquisition could make cybersecurity Global Compliance's fifth tech pillar.",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGktaElBVXdNY0h5LWgycG9BYmdpZ0NTYlRDWmVmQ3VwRVVlZHdJblNwRXVCdXdzcG1JeG1JVVZGRHRudEk2OHB2d3Z2MkdlbXZtM2lTc1Zob2NRNTVlaHRsNEszX1NEdlJ2YnJoa3YybmpvYzItS3Y5bE1IYXB1Yy0xX0tXUjJ1THZUdlJ0V21QTHFhOWVKWEJuVE5ieTc5RkdobnY5M0R3aWNwdTZic1dnTmtpaDN1QnVMNEZYVQ?oc=5",
-    "source": "Stock Titan",
-    "published": "2026-12-09T02:46:00.000Z"
-   },
-   {
-    "title": "Anthropic expands AI safeguards amid growing concerns over encryption security",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGs0NXg5WVpBVVdHbk5JcFp4MjlzekNLNHl0WmEyaUhiQ29KMU5NR182dkl3bnB5cEwxUEZvWkpBTjlIUEEwLUw1VlptOThTaTdvVDVQandzSzQ4SEpTaTBXak1NekhFODh1OFpaU3F6V3RNSWk1VXh0ODJKQS0zY0hBdGg5dkN4LWRrNC1GZ2w3QnpHNjBxVVNlLW92aUllTzREWHdoX0FvV2xzWDhfZnlRMGdIb1NtQmdVWnNJYkdQUDB3aGdjMVBaa2h5ZGpWc2gwTVhaWGVvVnh3ekx2a2llLTJFWGdyQzc5ZV9B0gH0AUFVX3lxTE14dldNZ29DaEE2eHB3QXN0RXRidmR3VllPc216MGNkem9KYm56TE1WYWVTdmZYUHVMb0JSYkVPenNkdzhteGVvd3JzM0dIRlRTRllBQlpwcWRXNktGaUNZTkIxQnZ1azJpSGlRclhDZmp0ZG9OOWQ3cnZHSVNSQTV3WDI4bmxQTzZnNGVrc1dyc3Q1dmFHLTJTcGVFcXh2SHNEQi1xVi1IbHo1TDJaWW84OWpnOWVZSHlWZWVBSXVWazd3YlFJUVA5T1hESldqM2E3dHlUNDhBTm1wYXgwek5IYmJPYmE0RmFsXzJkcDdBTGJWYzU?oc=5",
-    "source": "The Indian Express",
-    "published": "2026-12-09T02:31:28.000Z"
-   },
-   {
-    "title": "CPD on technology shaping public safety in area",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGVqYWhZZEw2WWZpMmJjTlM3MzY3LVkybTRFdDdBS2pmRU5OSXNFbm1TOHV1R012QXVPYUFWMldOZmp0STd5NTExUk9EMDZWQ1MxT1NVYXhza1h1cGVEU3dqM2FTaTRIUEM3X05tVFQ5YmRVUGdiZ2pLVnJ2Vzkza1FBY0Q0TTZWU1k0dlYzc0J6T05kTkhXMlVRRUVqVGRuRmgxR3RKUS10VEtWWExiMGJLcjF6NHVpbm9ZcjJpZUo2aExDWUo0?oc=5",
-    "source": "cbs19news.com",
-    "published": "2026-12-09T01:37:00.000Z"
-   },
-   {
-    "title": "Olive Branch accepting applications for information technology specialist",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalAxa2xlNWVlaUw4Rnd2SGpSXzFsbno5clNyTkZUVEwwZXdybWlPNmFlOERyZDZOV0owZmxNZExaVnNkdHZWMGZRVTlRZWI0WVhEZDZjVmpTSTlnMFZHU3hlUVg2V19SQlhtektYa3B5QkozU3FtMlRZT0lxcDNVZVVhcmIzZnpPckVZMjJXdzhSRFVsSEx5NjlHYk9lVnFnQ0FWQ2gtemoxaEt1R0pzUjIwdWdpcXA2Y2t6Uzg3OA?oc=5",
-    "source": "DeSoto County News",
-    "published": "2026-12-09T01:20:25.000Z"
    }
   ],
   "world": [
    {
-    "title": "Iran in public shutdown over flu outbreak and gas shortages",
-    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "title": "A man secretly planted more than 3,000 Japanese larches in a pine forest in Ireland: every autumn, a 125-meter golden cross forms",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNR3A3cDNId1hBaUlaYkI5RElwUWFfQW90RWxEcDJfdkpiOFI5cUJOYzVQUEYtU0RvZ082YzNuWnpDVFNNWG9oQXR0aDdtMTBZLUpnYXpxX08zTEhzcm4zYzdZc3ZSbTJNTDRRYjcwaG5TeHk0dmJYTkM5Y3c4M3owbS0yS2piUEY4ZEQxUzNOalB4OXlVT2dSLXI5QUx5OGhOZHp6NzdoQ0VSNndfbFZHdk43Vk44NHNoYWk5TnVEOVNQZWxQdlJtZTJzZGlFM3ZiN1lPd3pwVlpzY1JLVG5FNzVZaU1PRC0xNmJXWlpQU0p0aWpSMXZUUFpoSlpQWDNuS3A4VmNjaWc1SXduZGhadnZDSU9JcWxM0gGYAkFVX3lxTFByMXBkWDFua0dGWHU0WklMQW9sWU9TVExPUm1zaE9MUGdHWVViZ0oxYVVVRzBfVUY1TzQ3VDI3a2REOUZBS2RYQVprNGZOeXJjWW9aaV9qbDIwcENZbTEzMnY0a1NpME9lZkZRQzBKTk5EeFg0QzVOTVloU1BFeGF4cnZRTHIwR0NOcE1qbFctQm1zNkVSeXFZZkc2dDJtaXMwQ1ZROVltRTNPb2ZuR01IZWx0NUtQR3lSWmdGR0dkSFgwbnJ0bUNIa1dfaVpaREhEdHB4Sk1qaWtpY09UbnVIenB0eTZTT1NjNzJDTHYwMzZjUl9nSWFyZXhjOV9Qc3pBaXYyd3R1ckhmUUtkckVwT3haeFI0MHU?oc=5",
+    "source": "MARCA",
+    "published": "2026-12-09T09:54:27.000Z"
+   },
+   {
+    "title": "UK Security Minister Says Iran 'Highly Likely' Behind a Cyberattack in July",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGFUM1NPb2pic2lrNHV6TVRIR1JOQm1wY3Qzb2NOOTVrYklyS3p0VmNkb0VJZEMwWVYzX0diM3RJM29NSlQ4eXp2ZERDdm5kZW5ydmJVMDlqcml0ZjFSR2lkOGJib3VPMDFQS08xMzVpeFlaNjJYV3A2ZDBGYmhpb1pJb3gxdzZGUzZBb19JLUF3b2NFd0hySmhoRmx4eUdvVlRTcHpyQ1RIb0ZYMm9yTVIzOXN1clh4UlJPN3lwd1Z3X3JwMUE?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-09T09:37:00.000Z"
+   },
+   {
+    "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+    "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-09T09:33:43.000Z"
+   },
+   {
+    "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-09T09:31:37.000Z"
+   },
+   {
+    "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+    "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-09T07:55:55.000Z"
+    "published": "2026-12-09T09:31:05.000Z"
    },
    {
-    "title": "North Korea fires possible ballistic missile into the sea",
-    "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+    "title": "For NATO's new data sharing system the biggest hurdle is politics, not tech",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHp3N3pMdlktNW5zWGgySHBlX19hVEdLbU05cTR1eGJuc2ktVTZkb0pqYVBHUl9KS1lLZFpjTXUzUE5VLTctWlFDd05CMHYtT2hKXzBoQTdHTlRjUnV3dzI2ZzhfQXZFMWd6ZzRKb3hlZ1duOHFWM3VZQkJsb1NFSHkzWXZQZG5DMnMzQnR3ZU5udzlsR0tIMElwYllFbmxNWVIzMkt3QS13ZXExaGFHQWdkRjQzWXJQ?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-09T09:26:00.000Z"
+   },
+   {
+    "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFRyUjRDQ2pIVTNMZFNweWM1N2NPN2l6V0hDXzFLaHlySXhXQ0hJY2RUVEozcUpXcnktblE2NHI0T1c1NWotSG9XTHViUU5YbnVmX1BnRmt6U1FhYnQ4d1g4ckw4ck41SzRtanBjSHF2MlBTX3ZDOE1VYlgzVmwyd2pRVzJweTI4bm15SlZieVN6TWgyYVpaMUxUVmRhM012Y1lVNGw1VWp5UkU?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-09T09:24:00.000Z"
+   },
+   {
+    "title": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T07:43:46.000Z"
+    "published": "2026-12-09T09:23:38.000Z"
    },
    {
-    "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0JUNTUyRWVIWDBRUzQxR2ZPdUZoSTlqN3U3bk0zTnJpVXVwR1NPVWJEdFpUZi1VNzFnVkRybTkteGwzWnVoT09ieUFjWjBKc3VSLUpQMEtsb1VMdDV6dngyTW9TYy02bVFhcE1xTGVQcWhmM3FTNW1xaGF2YkRtVm5GMUY5X2habmVOeWhyRG90bi1Ld1Y1WV9aM2lSX2FGZUdoZjRpc0J5QWZfWHpVYUVNbTgzaGJqb19LWlFiNUtIUUlKcndFcXVaRFl6QdIB0wFBVV95cUxNY21NcmFIVVhyNFluZUxSZHZBOW9HcnhYbmQzbWhRZ3F4d3FrcnlKdkZ6enhab0RuVWdpc2x1b0dDeTBVbnhYQ25yWWtFSDJjUV9XMm5RQnRUSHdHYUcwajByWG5pLV84OWJNNFdNTnhMT25Nbm50VlFjVnFyczVQMmlIa0RrZlBWWXQyaGRqRk5RaGlSRFhFRHVmelJ3NFNMRDZvQ2dtV2JlaHhsaWgzZDBHcVI5ODJJQk5rb2dfTlFOYmRNQnI1NWttTXVRSzFPbFRZ?oc=5",
-    "source": "KELOLAND.com",
-    "published": "2026-12-09T07:42:07.000Z"
-   },
-   {
-    "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-    "link": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+    "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+    "link": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T07:37:51.000Z"
+    "published": "2026-12-09T09:23:10.000Z"
    },
    {
-    "title": "Mamdani unveils plan to tax the super rich",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+    "title": "World Bank’s Ousmane Dione: Water vital for ‘survival’ and reforms urgently needed",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUt6azNfNHBMRTZtVVNmdlpkXzZtWDVLQmV5VTRVT09wbkNTMXpaVUx4SUh6cGp6RUdJbnpXalp3Ry1YQVhkMGR4NkZ4elBTWDZ6NEtGVGdVWmVqdkNLc1NGRXNTTXRkRTkzcGR4OGNaMnM2VUVXUjllcnhfNnBDUDN0N2Z0Vm14aGJQSENpWUpzMkpOUE11NzA3Xzhqb1JMN2ZVb3lnb0JjaUJPLU40Q2txQ3U0YkFXX1RTUEU3c1o?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-09T09:22:12.000Z"
+   },
+   {
+    "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+    "link": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-09T07:36:09.000Z"
+    "published": "2026-12-09T09:15:54.000Z"
    },
    {
-    "title": "Deaf Pakistani squash player aiming to be world number one",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T07:30:38.000Z"
-   },
-   {
-    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemlBZEVyYmZYVDhBcGpqZV8xNW4wdFA2SHl4dG9iMWYzVjFpajZuNjNWYXNDeEgycGhNbTdNNUhuR0YzSEowRmtyTG9BOHZianFnaXJJMklCNmVfYUlGMkJDVlRvTkRTSGVfSDRGbkxYMFlMTGVlUEROMlJsUjRmdVNLenFNTzZ2aFI1aGRxY1owdVUyci1RSjZ3WF9ib1FSc25BT2pNQk1LdUNibTNJOUtnbmpoQWI5MFgxS1J0U0RwZERCakQtcGd4UGlDaldCRWlhdFVKNXBKcHYx?oc=5",
-    "source": "Click2Houston",
-    "published": "2026-12-09T07:26:19.000Z"
-   },
-   {
-    "title": "Eisenkot vows to establish October 7 inquiry commission",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T07:24:14.000Z"
-   },
-   {
-    "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
-    "link": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T07:21:34.000Z"
-   },
-   {
-    "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T07:15:33.000Z"
-   },
-   {
-    "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-09T06:49:20.000Z"
-   },
-   {
-    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-    "source": "NPR",
-    "published": "2026-12-09T06:49:16.000Z"
+    "title": "Today in History: December 9, smallpox is declared eradicated",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0g5d3psNjhTN3N1QW1TM1lveFV2WnBOTDBuUk1BUnJIVmdyV3F6TFlSVkhKYUt5NU5sSkJsVjk3eWNBaFpTb3JtdXp4NWt4Q0xaVjRKdkxleGp3MzVPZDNGUG1iLTZQdl8tQVhyN19SMFdtYm8xX0ZPVng1WG1jMUExbjF2WmNkY0J4ZHdKbjNLOFFfY0RqUGotbUZJdzc5ZjFBbVR3a0dTdC1NZ0FXM3ZyT0h6ZXo4N21peTFDXzdfRmRDTlRiQ3hWeFNmOEdxcnhFakdHcFR5dXpLWThZT3hR?oc=5",
+    "source": "KTVO",
+    "published": "2026-12-09T09:10:00.000Z"
    }
   ]
  },
