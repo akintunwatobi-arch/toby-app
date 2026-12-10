@@ -1,86 +1,98 @@
 {
- "updated": "2026-12-10T11:55:01.524Z",
+ "updated": "2026-12-10T13:59:45.605Z",
  "news": {
   "business": [
    {
-    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-    "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+    "title": "US inflation steady at 3.7% - here's what is happening with prices",
+    "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-10T13:49:52.000Z"
+   },
+   {
+    "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+    "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-10T11:50:00.000Z"
+    "published": "2026-12-10T13:46:00.000Z"
    },
    {
-    "title": "Southwest plans largest airport lounge in Denver",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFlfRzByQ0NYVExQcHRhNWVTMG9hTkwzQ19IbWppa25fd1ZaMFV6Vkg2bEx4Z1E2d0g2RVBpeGJNSkZrS0RFTzJfYkU0Y0hYdTNEYUZadG9lVHNfN0MzMXVUazJBTDhLQ3d5VzFJTURsbXdubVgySXRTMGlCQlR0NkowbDFzYjM0T1pCSUJINmFUVDRxZHBGZ2k5dm9VVVNvNEE?oc=5",
-    "source": "Business Travel News Europe",
-    "published": "2026-12-10T11:21:36.000Z"
-   },
-   {
-    "title": "Lufthansa CRJ900 deal strengthens BeauTech’s engine portfolio",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcHpGWVk5dnRfdGMwRUczal9XM2ZlSVdra2dnNm9pVWloWUl0U0pjOUFfVFNhTUNTTTFDVmNVVUFWNm5vdEgxc3N6OGNfODk3OHpudWlIR19jNlkyQzBnYVItR0NlY200cndLRlJVbjFySUtpb2tVNU5waU5CaXNIVEo4c3pLTGN6WnJVcTEzbDdRa2J3WmJlQmRXNUFhdGVGc09GV1NKckJPQ2FlZlFmd1NYekltUERZ?oc=5",
-    "source": "Aviation Business News",
-    "published": "2026-12-10T11:15:00.000Z"
-   },
-   {
-    "title": "Nonprofit Embrace Boston planning Frederick Douglass monument",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLW1pcXF4UWUzbUs1S3pKaW1XZ2hIXzhRblNrMlhWN2ozQzlEdUZsN3ZoQmN5T09ZYVk0Ri11bW5NclRRbFBva0JSRjM3ZUhHZVI3bC13WFhKSmE4c255Vjh6Y1RUMFMtdkN2anJfME9ncjlzNkhyS3VNWHRHSEFRTjk0OEdQcXlrZ3V1MFJQOElXN3pTZzV0eHB2V0o?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-10T11:12:00.000Z"
-   },
-   {
-    "title": "Triad chef opens $1.25M steakhouse at $42M Mount Airy hotel redevelopment (PHOTOS)",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNF9fMk11VjhISUFoRHh4cVNVX3FTX1d6X3N6ZFlpX0dadkRnZDJueGd1VVM1anhtVi1zMlp6dHpkMGIxSTdtVjlOanNreGw3U0FINVQ5SFMyUnpyV1JhcHFYQmtlUzJjeFRQT3hwUGpBaEUzalBSX0hQMkhzMm10SG00UXFDV0R5Rnc3SENhXzM1MTFqSkhoLWdwMHQtUW5xUDB1WHhodw?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-10T11:04:00.000Z"
-   },
-   {
-    "title": "Chronicle of a Cyberattack Foretold",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdjZKUXhCdkE3N3ZXNkRwRHh0ODVUN0lidkhRcXFCajc5dkNOdEFaVGEyMUdpWXV3N1dxR3A0X2JjY1lYcFBfTV8zVmZheEpzbW5vc3Z2aldzSTI5MXE0clZJaHRzd2RhaDgxSF82enBxMkd3Tk5TYTkya25vUnUtdEh5UQ?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-10T11:00:00.000Z"
-   },
-   {
-    "title": "A closer look at the historic $67M tourism investment planned for West Orange County",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUNSN0RGWXVlUmxzdkdqU0gtTm5HUlBoTW10MWFoWG8zZTFOa3FNRmNyLXFvTzdWUnNWRkZEMEY4Z2JoTWw0QXZwYW13Smh3QUJhMUdHT1VlcVY2NWNDZ1prZFFNU25vLXAwZDd0QTlOMFk4R0lOVWlwY3pyZ1RUOEtfd0RsMUtSQVU2d0JTMVI5M2JwNF84d3I3QWZkaGFYLUpGV1RSZE4?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-10T11:00:00.000Z"
-   },
-   {
-    "title": "Downtown's Market Arcade Theater hosting \"DunesDay\" costume contest",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaEFGcjRPMXlmUDExLVJpRjJRNURjMDVmcUlRM19oUFBTTTlERzJkdnZjQjJJUjA4N0xBdFJxUzhDTEpqb2tmSDdNTEtiYzM3THdOTzBZNnEzc2N5Z3VSbkRzRGw4RGo0bHpycGdWZUFDSmptVTBXV0dnNVI0MEFtbThpSlFGYVJkeHpzdVIzdjNYd0V5Yk9ib0tlNUdMNHVHS2hLOC1LMkozRUU?oc=5",
-    "source": "Audacy",
-    "published": "2026-12-10T10:54:00.000Z"
-   },
-   {
-    "title": "Aviation Business News",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX011OFpHQ1VncXBfQXp4SzZqZmNsNkF6ajlwQkVPeHI0QWo2RFR1OWRHSWNoV3ZORktqVldBVmJ0bC1pbEUzT1daTXJLbUliS20tbGJsSzNNT3Z4WkswbmdKTWcwcXlQdThqWU1NcGJCZ0w2ZTVRVzM0TmtQS3FQc19JRVh6VUFkVGlZYnFEVEhwRWQwektNUHhEd3JLeDBKR2N2RjE4RUlSdUZYQUEwaEFnU01rQlJpV1B1ZU16dDlqMkZuWVJWemVFZ1M1YTBqTWhvbjMwbFExTlVFeTdWUnJ0eHZSQTg?oc=5",
-    "source": "Aviation Business News",
-    "published": "2026-12-10T10:53:00.000Z"
-   },
-   {
-    "title": "Personalize your news feed, get AI-powered answers and more with the new Crain’s app",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfamhQSzJWTlZ2cUxvVGlRejR2bGRWdTlMc083d2E1ZVZZNzh3Z1hMR2o5TlpDTl9IelItRGppVHFRa3FOcTJESmdWLU9Wa1ZtQUtLMldDY1JERUxjcmwzUGZnQkt6Q3RLTlQ5WF9LaXJsdDhrd1VncW9B?oc=5",
-    "source": "Crain's Detroit Business",
-    "published": "2026-12-10T10:45:00.000Z"
-   },
-   {
-    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+    "title": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
     "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-10T10:42:00.000Z"
+    "published": "2026-12-10T13:45:00.000Z"
    },
    {
-    "title": "American Bar Association Stripped of Law School Accreditation Authority: What It Means for Students and Bar Admission",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMG1weUpnQ0tiQ1VvMUZ6U0pyZ0xfT243cmVaSWdCMXlSekpmYXFKaGRpSy01Mk83VzlpOWZYdFdKblE3SGpCUlFrZ2RXdElYSVNiamN3ZjF3Wm1DS19WSHlPN0h4SXAxRHRpOWg2NVBFd2FSVEZtbHljR1JtOU9SUUpBa3d4M1BPVWJPZFV2VU4zbDROVW1HVTJ1YmZYeWROTng0R3NQSXhBY0dCZkllMGtJZS1OV3MxcVN4QVpRaGpyWmR4NWtTV054dk43UGQ5U3JTR0QzY253VV82cGJyTHhUNktUWVhIWWtDRGNnR0cxQQ?oc=5",
-    "source": "Eurasia Business News",
-    "published": "2026-12-10T10:37:57.000Z"
+    "title": "Harman Kardon Appoints Hey Honey as Global Agency — LBB",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0FoeE9NaGNfbFFrZUdLdUo1YXRsazFQc0dkMWNWRlNOSktfdTE3YkRuMDgxb19JUmdLSnItNzNVVFlSWFdQWHNnUFBpX0tLSmJ4anNIU0ZXc1dUVW92RllOYVpwYngySFJQbkFaZmJTNnV0Q1JuazZSbGJMQjNxbDZB?oc=5",
+    "source": "LBB - Little Black Book",
+    "published": "2026-12-10T13:41:15.000Z"
+   },
+   {
+    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+    "source": "NPR",
+    "published": "2026-12-10T13:40:28.000Z"
+   },
+   {
+    "title": "FDA extends comment period for GRAS comments",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUd1Y1p4SThqbW5pYUNDQmpzazdlLWwwWVNjcnJXbFZZZ0N6Tld2alN6dEdwTHlmbDlmZjFBRnNUWXNxRlVSR1podG10dnJhNTdZN0ZaaHdvcDRIMjBidjRyMzRQTXQ4S1p2RFY4SXhDT2lvdUJqUlhLNXd3Y0t4Y1JUcmU2RDVjSVBQRlFXQXdmbnB1Ym9N?oc=5",
+    "source": "Food Business News",
+    "published": "2026-12-10T13:39:06.000Z"
+   },
+   {
+    "title": "School Nutrition Association speaks out against proposed SNAP rule",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzNDQ1h5WDZHWGg5eHZ1ZFlkVWNNS2FhVlBQR0FpQnRkUGt6MjdIMzhZU1JzRUpsR2hMcXpaalIxR0VkNFp4dXhrbWtqVWk3dllua0NyM3BXeFlqdGtyUUtnLXhHMWZDeDJobVZ2TlhlUjlqQlFFWXVDOUdBOURVUkRTeFJRTkFlanVNUHhOME55WUh2NXU3bkZQNms1bFNyaTFhckFYdHljeEdCVEVfS0RiN3Q?oc=5",
+    "source": "Food Business News",
+    "published": "2026-12-10T13:38:26.000Z"
+   },
+   {
+    "title": "The Campbell’s Co. continues to have a snacks problem",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1g4RWkxQjQ0eW5DWkpOa1c3MEE5TlVsZkdvMFlTQ2ZqX25PVXdQNnlhajBSRXlGdjJnS3FnMXQ1aFN3V1FfNFNMQ1V4MkU2QW1mUVBpNUZwTVFLdXlJZ0kxSk92RVZtSjhPZS1TLWk5WEZCWmRBVWFFdHRrT0pMbWM1OGZfX1l0Mkk4bHE5YlBMUHVfanZxdWVJNzc5RHpo?oc=5",
+    "source": "Food Business News",
+    "published": "2026-12-10T13:31:14.000Z"
+   },
+   {
+    "title": "How to Keep Moving Forward in the Face of USMCA Uncertainty",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUdnSkE2Vy1KVHlzMzB0eEpldUFsa25mT2JGdFczRXBsSlNNQVA2NXczVXRqWnVwdEtfSUlUY2l4TmtJODJXT05NelBoaGhpMUhGanNFYWlXSEJWSXNBQjNSdkx0TFhvalZDYVlsRDAxbFd4cEVSaEswLU9lblZqdlVpZDFWODZGWUJvQ3ZMLW9rNmM?oc=5",
+    "source": "Mexico Business News",
+    "published": "2026-12-10T13:30:00.000Z"
+   },
+   {
+    "title": "Industrial project proposed in Orchard Park",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3cyWFdScXNBWS0tNDYycWZVZjJhYWdDSFRJbktkT0tmbjVQNFBYelZuZWxDaFZWTlE3UnkwQmhZaUpBVTl4a1UzUERwbXFfaE13MWx0ckQ4U3JWY3JwSHNLWXh5Q19hSVBsOEljdVJWcDJwSmJwMU1zZnY3NWRaNXlFOURpSnFsV2liQ1ZaRTFtRmctUzZObQ?oc=5",
+    "source": "Buffalo News",
+    "published": "2026-12-10T13:30:00.000Z"
+   },
+   {
+    "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-10T13:30:00.000Z"
+   },
+   {
+    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-10T13:26:22.000Z"
    }
   ],
   "sneaker": [
    {
+    "title": "VERDY Decks the Halls of Dover Street Market With Festive Capsule",
+    "link": "https://hypebeast.com/2026/12/verdy-holidays-dsm-collaboration-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-10T12:44:32.000Z"
+   },
+   {
+    "title": "Wrist Assured, He’s Going to Love These Watches",
+    "link": "https://www.highsnobiety.com/p/swatch-christmas-gift-guide/",
+    "source": "Highsnobiety",
+    "published": "2026-12-10T12:15:18.000Z"
+   },
+   {
     "title": "Stan Smith Himself Wore This Collab at PFW",
     "link": "https://www.highsnobiety.com/p/stan-smith-himself-wore-this-collab-at-pfw/",
     "source": "Highsnobiety",
-    "published": "2026-12-10T11:22:00.000Z"
+    "published": "2026-12-10T12:14:43.000Z"
    },
    {
     "title": "Fit Check: Zendaya, Anya Taylor-Joy, and Florence Pugh Channel the Cosmos at the 'Dune: Part Three' London Premiere",
@@ -99,12 +111,6 @@
     "link": "https://hypebeast.com/2026/12/virgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look",
     "source": "Hypebeast",
     "published": "2026-12-10T11:01:34.000Z"
-   },
-   {
-    "title": "Wrist Assured, He’s Going to Love These Watches",
-    "link": "https://www.highsnobiety.com/p/swatch-christmas-gift-guide/",
-    "source": "Highsnobiety",
-    "published": "2026-12-10T10:20:00.000Z"
    },
    {
     "title": "Apple Expands Self Service Repair to Magic Keyboard, Mouse and Trackpad Batteries",
@@ -141,15 +147,45 @@
     "link": "https://hypebeast.com/2026/12/the-weeknd-xo-bearbrick-audio-400-collaboration-release-info",
     "source": "Hypebeast",
     "published": "2026-12-10T08:12:16.000Z"
-   },
-   {
-    "title": "adidas Originals' Holiday 2026 Pet Collection Means Matching Fits for You and Your Dog",
-    "link": "https://hypebeast.com/2026/12/adidas-originals-japan-pet-holiday-2026-collection-release-info",
-    "source": "Hypebeast",
-    "published": "2026-12-10T08:12:11.000Z"
    }
   ],
   "tech": [
+   {
+    "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+    "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
+    "source": "The Verge",
+    "published": "2026-12-10T13:48:46.000Z"
+   },
+   {
+    "title": "Equinor, Polenergia Install Offshore Substation at Bałtyk 2 Wind Farm (Video)",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVVwV19XVmxFMzJpVTBjeVRBNWl0eGFDMzFlVW1RTDl0eHJWMFRheHZwUHFqZ0pkUVB0NnpIeHZ4SVh0c3hnTDhuel9EcFZBOUlHay05YUlxbm5FbFdvVFJ2VkZhaFZRaFZscUxETUk2MkQ5MkROT3JtQ2NVYzBXc3l6RnBiNnpoSmczeA?oc=5",
+    "source": "Marine Technology News",
+    "published": "2026-12-10T13:29:42.000Z"
+   },
+   {
+    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-10T13:26:22.000Z"
+   },
+   {
+    "title": "BTN meets Bethany Reitsma, Senior Manager, Industry Relations at the Travel Technology Association",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmxLOGdNcmc4OUtDaUhHWjhwd1QwR3pnNm4tSENzcGxWWHI4LXZVaFR5MmpZRFktTTZzY1lnVHRza2JCWjA2MmV4Y2hiRzNhNlREbDdZTkFiU3BaVERtcTNsMmdvdzc0N2p4WnROM0ZGVDlCSmVwMlE0QXd2MGZFSndPMnQtNFhJbmJfWjNMLWctbzJYeUJEZ2FuWUNNdzlaLUlYTnBEVjdCR0VHTDZFNHVkRFJxeEtOaktiOXNxenFsZw?oc=5",
+    "source": "Breaking Travel News",
+    "published": "2026-12-10T13:24:39.000Z"
+   },
+   {
+    "title": "A chip design under study could make wireless antenna systems smaller and use less power",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUhtM25IaVVqQ1Bza2xUM0s3Q3ZybGNsQ2Q4bE5kdmhEbTZ2LXN3ZVRSa3dzckZNOVlxYXp4MTlQOXA5VERxZmRhOExyWHZUdXFMVkxScmJDZFpPWUVSdFBRTGxsek9pY2d0SVBncVFYQ2hxemxBNENsU3phZGw2bzI4elhpZFhDSWdWUllXS0JHOGppS1ZmV2ZKMExYUXpKOVdtUlduVHhya2NRQXRndlJIS1l2S1lDTk93?oc=5",
+    "source": "StockTitan",
+    "published": "2026-12-10T12:00:00.000Z"
+   },
+   {
+    "title": "How do you capture a data center?",
+    "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+    "source": "The Verge",
+    "published": "2026-12-10T12:00:00.000Z"
+   },
    {
     "title": "Viridien, Ghana Strike Deal to Advance Offshore Oil and Gas Exploration",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWNjZC1tQWRhYzFEUTF1cy13ZHByOEVpT29YcDRkRjJmekxqMEp3Y21nejNIekhEYTJ1d2MzazBlMGU1amRMTnktclgwVHRvUDctQzN4OVpORDBqaFpWNzdKLV9BOWJXbDJHM1ZkQllHQXVsOEVEZEdrRWdOS2p6QmJWb2s?oc=5",
@@ -175,126 +211,90 @@
     "published": "2026-12-10T11:32:47.000Z"
    },
    {
+    "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Tako5Xzh1Z1NHZjNBZWVOenlXbXVBRl9ScDdtVlBqQXBBaGRNLXFyaUlJeHRYd0N6ZUdHbXp2M2hjeDBvV0pTNlhmOVF3eU9zaEpEZ1UwemZua2c?oc=5",
+    "source": "BBC",
+    "published": "2026-12-10T11:26:41.000Z"
+   },
+   {
     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
     "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "published": "2026-12-10T11:25:53.000Z"
-   },
-   {
-    "title": "CSM Technologies gets CERT-In empanelment for information security audits",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZTBsdzVCMjI5N2VxVVlOLUtsYjh5MWg1UDlSa2tpOWEwN2EzNlRLWkJnbWhfNGpmRTZna1BxanRmOHVxRVlFWlpuOHpYdzFvcmQySHpMOWlIMk9vTks3TDBRZ2hwMU9Pa1NGSU1lWVRQSTg2ZFlGaUVEYm9kYkllODQxd1V0ZnJtZ2Y0RmMwM01ha2JVOWY5SG1zczBaenN3X1hVSmZVZnJIRlVHX1ZnWkVjeXVHMVBhcmNSSnprRXhWT21rZDkyeFpZSEpEaGNUZHhYTW1iMkRiQXJrMU1hQTlLeVpEWEJHRDZkatIB8gFBVV95cUxObTBFVE5yem80N0tfSzE3MndpM3lqYnE4YmNzeEVCOVNXMjB2cHcwWlZfQXBSaS1qN2lzY2ZneGdaUzAtMGNHN2ptb2NTc19jX0xlSWZwMUZsM0RXTlhSaWJhMFE0WFU5Z2ZubW1xMnlsNWpHVWJ3c3RWVVl3VGFienJkMzhHX3JIVVR6UkJ6M2J1SzdmT3RpTTBJaVZHSDRYeDhtVXFzX1d3OVBMT2pfSzBQakJkSWRuN0dEX2lzajRoc0NWZ1MwTnNDMnJ6SVUxQndLTnNfUHQ3bTI4eVB2S3JoZVBlS1A4RV94cEtPbXlQZw?oc=5",
-    "source": "The Times of India",
-    "published": "2026-12-10T11:08:00.000Z"
-   },
-   {
-    "title": "Sangoma Technologies Corporation (SANG) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42WnJLNkxpVGIzdTdvbmo5MTZ6bzc5aG80b3dINmN5TGZaLVlublVpWS1mTzFqQTVjTlkxVU44dGY5VXdmUE9LUWk4Tm1mYWx5dUE?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-10T10:47:00.000Z"
-   },
-   {
-    "title": "WELL Health Technologies Corp. (WELL.TO) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSXowaWdQQUptVk9zMTJyR0J3M053UGp6Y0I5cDk4clRJb3BtcnNtV0lxQm12bUs1U0VwamFlcHkyelpQWUJaWE9jSEVmSkhGUUIyVHhn?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-10T10:41:58.000Z"
-   },
-   {
-    "title": "TGS Launches Seismic Survey Offshore Namibia",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjVPcEZJTVM0N2Nzd2lOUHR5Q0NGV2szWXBmV3BqOE5jX2dUUFRCbTZxX0Z4TGtQdFo5enNQMVRNc2pEazVtYVA4NXB0S3lzRnBYbHkydDRSTlR3MmZHbmVpeHdYVnNtQVNsaEJkU2U2eU5OWDdVejdtZUdCaDBCUjhvRjh1TE9r?oc=5",
-    "source": "Marine Technology News",
-    "published": "2026-12-10T10:28:36.000Z"
-   },
-   {
-    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
-    "source": "BBC",
-    "published": "2026-12-10T10:10:25.000Z"
-   },
-   {
-    "title": "What is NemesIIS, the AI-discovered Windows security flaw putting web servers at risk?",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONHU2Vl9Qd0FJU0hhNWhKSWhGV2ozVmR4ai1UbHVMR3ZoY1NWdUdzbmhWdUtGSHhESG5fcWVSWVJOMTJmLTFyaUlWXzZYNm9RR0dHUXgtNEhNLTVTTTg2My1wczBMTHk5RnExTzhzVmVCQkk5X3A2SDhSYkFBQ05qTm8xb0hQYVlESzdJaVVwVlFMU01uQXRVT0RsRDI3aGZfSEJlYzJDYl9Eb1JzMVpoNGx0cEE3SnVYNTUybDYxZXFFekU0ekFDdHotMUxGTFU?oc=5",
-    "source": "The Indian Express",
-    "published": "2026-12-10T10:07:32.000Z"
-   },
-   {
-    "title": "Firan Technology Group Corporation (FTGFF) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5naVZHekR5ZEJHSkloMk81OHJuWGF4bGR5OE94TmUxZGhLRGNaWG5hX0pzRV9MWGI3aVJtSUx4TjRKMFRvd0ZSVnpoTHNBSHhjb0pr?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-10T10:00:51.000Z"
    }
   ],
   "world": [
    {
-    "title": "MrBeast defies 1,500 years of history: he turns Rome's Colosseum into the setting for his most ambitious competition",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTXEtYnJxV3VDc005cUJ6QVg5aHhjRTl3a2hHTGpQcGtKYzlueFJkU2gwdUlkOEFqQ2pfTmZjd3JaQXhUZ1YwYjlaelROQUtLVlh0S0RLYVgwakE1dXhEOW1RYW1JcE9WYlRTaE9NcHVLb2FRNWdsMGJZWmxGVWFpUXNTUVFNdllKb1VHRTNDVHlKalp5TUk1eFVHN3RtNmtGWGx3SkFTNWJLZVVMNU9XazJGc0tCWTh1UWhRVDd5a3FIQ0h2MVM0SUxrT2hjZmVaS2FDN0hFU3pfOHR6dmVJNjZnZEJtWkFJcHFRNWMycWVMeVVXWTZxWGdkdi1UeGRhRHhNLWgwQVQ?oc=5",
-    "source": "MARCA",
-    "published": "2026-12-10T11:39:15.000Z"
-   },
-   {
-    "title": "Greenland Prefers Denmark Ties Over US, but PM Says He Cannot Rule Out US Influence Efforts",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGo0SUcxQmwtZHJsQjdOaVpjWU4wOUNrQXl3cGJnbVVCWkxsUmZ6TTNhZ1pDWVQyQ0F0ejQ0bEFhZEs1MVBJTENWX05yWm9NSUpVUnh0MVJmcG5vOWFLd0JnRE44MHRldUFKa0xEX1FUdXF3b1N4MlpFNjlBcVI2TG8teC1XMXBOMnlyUHlfUGNvSHU2OUNwLVVta1ozbE5Mc21Ic2RiLTVLMDhXTHZsWXMzbnljb0Y1X1pRQk1lQ0pBRkk1eFFCT29XbERwdVlnRHpOVGhnbDM2d2tl?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T11:38:11.000Z"
-   },
-   {
-    "title": "ChatGPT spots man is having stroke in chat about tech support",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-10T11:32:50.000Z"
-   },
-   {
-    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-    "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-10T11:25:53.000Z"
-   },
-   {
-    "title": "Analysis-Supreme Court Again May Greenlight a Trump Immigration Policy, With Conditions Attached",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQUNycDVzMEZpNTNwV2FCc3M0X0xLOXprQWtwem1vRGswU3VVaW1YTUVJdVd5SzZ2anQwWW1yX3d6U0lVd1J0aGx0RXA3UE1XalNUZUVhdllWTXZnMkxRRmdEZkhpbHZ3TVM3S0xHVjBtVFkyd1RmWTlpSWRzWm9vSURHeGlPSXU4Q2t3dUk0MUo0R0pHOVdhbXlFeWZFS0ZQbWZfNFlLVTVEQkYtMzEwRUlpMjFQQ0V0d2VkcmhvRVd3aG4yamJkMlBWVF9lRkdxVTVLVGdQbkwzVmU2dlFrb0J4Zw?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T11:24:25.000Z"
-   },
-   {
-    "title": "Formula 1 News: World Motorsports Council confirms 2030 V8s",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXRFVVB5NVBNZTN3UDI0WWZyejBrNEJsRzVGYzlzNFhOR2VieW5BOU1Ia3NNNUtHbGwzaW5qMno2TWhPNEdLRUhNMFVMV0wtcVVmb1h5UkNwYXRwb1RGMWk3WklIMHVXbXhVV2R2a0JvWVZrd0twU3R6S2tzaFhBVkZWNENWV2JfQjBudHU5aENwY3FDRDE2WlVWdG5pdw?oc=5",
-    "source": "AutoRacing1.com",
-    "published": "2026-12-10T11:22:08.000Z"
-   },
-   {
-    "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-10T11:20:41.000Z"
-   },
-   {
-    "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-    "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-10T11:18:16.000Z"
-   },
-   {
-    "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-    "link": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+    "title": "FIA confirms Formula One return of V8 engines for 2030",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-10T11:15:49.000Z"
+    "published": "2026-12-10T13:41:51.000Z"
    },
    {
-    "title": "Salman Rushdie Stabber to Get Federal Sentence in US Court",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGZhdVJialhNNl9KWHJfU1ctaWZRU2dyelAzREF0Nlk3MldNbDB0aWdmRm9XblZ4dDdBcTVGSjlnNW5uTWktZzFyS2VmM3NyQVdWdG5UZWVfYWJsRTJOQjZ6VEZFaU45RWJwZXc0YmdmYTN6Y2pvZUtmNFdRbF9haHZGYlptNVRQbE90dk9VTmh0czlFRWxsODU4RHNNRThYa2l1aG03cU5wNmVoSEFEa3N3?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T11:07:00.000Z"
-   },
-   {
-    "title": "Welcome to the World",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRG9OQU9YUnBPdm9mNVBNcjVkbGtFS3FUczVLcUJfVUJYLUdzYm5aUnFHdFltS3NRY0JUb1M3WDZXY0RrQUFkc3N1dEhmY01yaXNJRVdXajQ0emE5SDdkUllGeVhURTNaWEVUQVlNUEhleFQ5QWVxMkNZbVk3M2tPZW9zbUJuZWhwVGJGZ25tNFpqbkV5eG83ak1WSEVHbV8xcEE?oc=5",
-    "source": "Lebanon Reporter",
-    "published": "2026-12-10T11:00:00.000Z"
-   },
-   {
-    "title": "Hezbollah calls for day of protest against the government in Lebanon",
-    "link": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+    "title": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
+    "link": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-10T10:56:29.000Z"
+    "published": "2026-12-10T13:34:53.000Z"
+   },
+   {
+    "title": "Vladimir Putin tells Sky News Ukraine is responsible for escalating war",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelhlRmh0RVhyai1DOGJhVHZxbDZNOWFsM0twbEQzd2t2ajJWZlpUQ2lMZG1tbW40UDRmdDBObER3T0Rta01OUnRSb3pWSENyZkR4OGE0YUd3WXlkYzktSS1WRmNkRGcyNU5sVXlpakd1OEZWbzd5NXRlLVN6YmN0WElQWFU2bWVERmZkWlFHVkZvVVdEUHpjZE9yYmJ4eVczSUVxTHFoWlVpQkU?oc=5",
+    "source": "Sky News",
+    "published": "2026-12-10T13:24:57.000Z"
+   },
+   {
+    "title": "Ukraine Parliament Passes 2027 Budget With Record Defence Spending",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHRyY2E0bnJFR1FySlNxZGs1UnZncWFSUmNEb3dYNWl0UUtybFNULU5xNUlNOEtXMk9OYWplb2lRTEZnZU1wRnh1QTVlQWhfcEwxbzJwWlZ2UjdSMjNEOFg0NGZZaWxZNC1oeGNhblpDZTRoc3U4MHFsbEJ6MmRGUTR5ajJvNnJsbzEyM3R1TnZReGlPV1ZlVVFsbDM0YTUzQVdjTXZrOENEbWhLOXFINmxreUw0SXZjV3hVYw?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-10T13:20:00.000Z"
+   },
+   {
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "source": "NPR",
+    "published": "2026-12-10T13:18:59.000Z"
+   },
+   {
+    "title": "At least four killed in building collapses after rain in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-10T13:17:00.000Z"
+   },
+   {
+    "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+    "source": "NBC News",
+    "published": "2026-12-10T13:11:00.000Z"
+   },
+   {
+    "title": "EU delays budget talks until January after Spain says it can’t approve a deal",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYll4MkhCelotNmc4dkhHNFl2TU9hUVJDd3hGM1BRQUFjR095ekFnVGgxTkNVNzFWQmVJYWFiamtNcFpkbUlyRU9LVk9fSEt6QVE3TUN1N3h1WUQzdFdxbDNkOEgteHJpaWFDQ1VWMVF6c3BKNUZpR3JOalcyeFo4VWt2MEJCa1NlWG5VQ0xKNi15c1hMbk15MzF2S08wb09WMVdXUEJFMDE1ZVc5MHhaa2gyNnYwS0lSYzJ4X0RrS1hMQUlQWTBSY0dLaTl3RGJKWUstNXN3dmpTUU1fZ3JyNEhoVnNvZ0pDWDgxMmhmeE5UMVQ1SUdsaQ?oc=5",
+    "source": "Idaho Press",
+    "published": "2026-12-10T13:05:54.000Z"
+   },
+   {
+    "title": "Shafaq News..Thursday football: Europa League, U17 World Cup",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02TjBENnFqeVFScmI1MGxQZFI4WEp5RG1rRVJVWDVsdldnQ2kxU0dNSEVvbHZDTDVEalhjOGJ2Ql9KelpIZV9BbWd3aFctTENQenc4XzA1aDJERG9USFJkNHNPanJUdHBzWUI3SktVTWtsVm4wWXhTVEh1WkJZUQ?oc=5",
+    "source": "شفق نيوز",
+    "published": "2026-12-10T13:04:16.000Z"
+   },
+   {
+    "title": "When the world misread the Houthi and Iranian threat in Yemen",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeF9OYTJRS1FFYkdMa09tVHN2dGFydWJuajJUaDRtRmY0NkM0TnJ6aHoxZk8yVUtNNDIwVGJ4ZmZISUhOMmtJczdGcC1EdDd0U1g4WEphR3lqVl9hNU0wM0o3NUZfTnlleTZjenNKcG1FanE2WFlMSV84WWVXdmd1cGc4WEYtSlRaVHpmd0dLQkN2bW1yX0VjRzRFLVc1TmFia0lmZA?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-10T13:01:33.000Z"
+   },
+   {
+    "title": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+    "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-10T13:01:21.000Z"
+   },
+   {
+    "title": "FIFA Peace Prize won’t be awarded this year amid uncertain future: Reports",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-10T12:59:15.000Z"
    }
   ]
  },
