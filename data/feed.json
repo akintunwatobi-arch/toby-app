@@ -1,86 +1,104 @@
 {
- "updated": "2026-12-10T23:35:41.201Z",
+ "updated": "2026-12-11T01:52:13.815Z",
  "news": {
   "business": [
    {
-    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T01:17:07.000Z"
+   },
+   {
+    "title": "Business owners voice concern ahead of Pearl Street reconstruction",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM1REZlhCbWlyS3BTNWJWdmNuVzM4d2ZhblB1czJwZjhQTm9FNW1mOThCek9pYmFxZE5TLVQwbDZ5clRoM0twREF3UFBWc3Q3T0FPQmZOdl9JSTA3OEtyVi15Rk5hYUk5by1RRDdTSEtmTmx1VTRjbmRaR3BUMFFuWnBBTGYxQWRPNXMxNF9QU2xSNTRsUklidC1xc0pvblc2V3hFYWZ2cGl3NmotR2hobEUzMjRGd1pXUmo2NThxSUtvMy05QV9Wa3dndFkwUWVfQnRwQUlFLXBOMUxM?oc=5",
+    "source": "news8000.com",
+    "published": "2026-12-11T00:41:00.000Z"
+   },
+   {
+    "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVXFxZi1NSGdSZzJZXzEwMXNvdEp5dURXSllwemx6YklxaWNFSWc0RjE0ckp3dzhTZWxPNXoxZktMNlJUOW9KbVNZbWM5UGZJNXVsVlFBN0haNnd2TmpqRGRINXVKN0tPaG1uWk8zTDhKODNjRnQ2c3lMTmprUkozYjNBSmtuZFF1ZjJ2ZEFialppNXNwUEpabFVzWkMxUk45a2pmeUpaR1lUQk5fVjVEX2NTdzJXUTRNQ01HaGprMEpuRGkwVXhoTVRBWnV5cXdGcXh2VnB2V05pcHJxcVdV?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-11T00:29:00.000Z"
+   },
+   {
+    "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+    "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-10T23:32:00.000Z"
+    "published": "2026-12-11T00:16:00.000Z"
    },
    {
-    "title": "MEOR Plans US$700 Million Industrial Portfolio for 2027",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHhvdGdxUGVvS01pRTZsUXllOEZqUzJIaXV0bk1XcGUxSDJwdExGVWtHaFdIRlJEN1BKb2pYZGwyWUlnb1R1dTl6NWdRNlRpTDd1ZXhRamV6ZkdPWjdMMnFibnp4R2pJdmJvZlhlMzhmZnlVVnB6ZVhtbVprUHVISVI2WjVwc0U4cDYzRzNySmdhRjdGQlRneg?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-10T23:18:48.000Z"
+    "title": "Some Rock County economic cracks show in third quarter data",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR2ZnTjU2VUp6S195RGt5UlJ3WG5VNTA2aUh6R2g4ZGN3QnlURjBQV2VuWVF4S2VYRS1xQzNtRkZxd0VqRW1FVlVHRG01U1RJUzJ0ZEpXd1Z3bWx0em5kc3VqRHBmMXpOSEttaUhxZkV2TGpxLUFmVWpZd0RxdHZTRERsVUVuT082SDFETUkyMTdEdkFYcEM3amJhZzNaRElkUWthdFZQTG51cENWWU04Y0tqZDJPamRPQjhFXzMxUUdwWWd0QmtFbC1faDF6QzVNYlUxQzNteUE1aGw2YXhGd29IbDRUZFVhbW5SOC13MXpHZw?oc=5",
+    "source": "Beloit Daily News",
+    "published": "2026-12-11T00:15:00.000Z"
    },
    {
-    "title": "Memphis-based Hunter Fan Co. names new president",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDRocy1WdXBfOFhRd1B3V0U1Mm52QWtpbVpMRVRaeWZoMDJQTndVZmVmTjZNZWhYVWxBWFZxdUF1SGV3QnRYVGwxcFJmaXB2TU5Td0wyaml4Nkc1UzVtYTVGY05ncDYxSGlCM0FvZzA0OWJqVVNudi1MeWRGR3NCeElzcGM1UjAzSFVEWWtiX3A?oc=5",
+    "title": "Why packaging is becoming collectable",
+    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T00:02:31.000Z"
+   },
+   {
+    "title": "Should you always go to work socials?",
+    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T00:01:36.000Z"
+   },
+   {
+    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T00:00:21.000Z"
+   },
+   {
+    "title": "Audit Your Data Practices Before Your Customers Start Asking Questions. Here’s How",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUXYwZzFERk8tYkFySnpoU0RpV2JQSzhUbXZmcVRkWjVhc3oyV1J4aTVJLUxWbkQyQkVMS1d1MjhScHFmNGZBUWZnN1JCWXVoaTNFTmhuNW56U1Zjc29fOEUzeU9ZV1RoYTZjNjJDY2VHWWFMM2txVmlJWm45Vnc5QjNudXZYWDRqZ19FdFNQNWZ3dzZ5enpCek93cjlsMjFYQUdXVW1LMmJSUG5JR0pjeGpNRGYwU2hTYkVvRUZiVko?oc=5",
+    "source": "Entrepreneur",
+    "published": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "title": "City kicks off abandonment effort against AM&A’s building",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUQ0andVUW5SOGZGMnRLSmJEOE44S0hVZ2k5eTNxVDZjbFV5WjJpdUpXQnpxak16LWdqaXlOVi13aWNkWHRFbDItbE9aN09zUEhmeHhJUXhadzcwdUpMVmpPWTB6c2pIZzZQWkRfZlY2a2lrM0pfYWVMUXVxNmt4bDlVY0R6dmU1aUVuV0c3bEJEVmpKNGZwWA?oc=5",
+    "source": "Buffalo News",
+    "published": "2026-12-10T23:50:00.000Z"
+   },
+   {
+    "title": "TelevisaUnivision Shake Up: Juan Pablo Newman Named New CEO as Daniel Alegre Exits",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjMyTmNlVG10b2ltNktiMFRSeFZyT1NSWTQ3WnpvSy1vX0dTcE1KTUwwQjJtUEMtXzRld2NlakNxQjNhdXNrYjdIQktRMXZwbDVqSmVpTXAtV2R3U0pHRzBtMG1keUktZDJYOWxCWTRobFpEdGo5YlM2U3lNelhwNlEwaGZqMWhQOXFLU2lvaDloZW52XzR6SzBDMy1lRmYxTC10MUxDYnY3cmhzU3puMzJB?oc=5",
+    "source": "The Hollywood Reporter",
+    "published": "2026-12-10T23:44:33.000Z"
+   },
+   {
+    "title": "Memphis Botanic Garden's Gina Harris on keeping its audience engaged",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZlAta0plOHV3Nm15VmNMeUZzTzdhQnpMbWNtNTI2cWh4eGhSN0lfa0xVamFJMFJRTG9SaFpUZzVnejc1Uk9INVZzU3ZEeEJmVFdvTWNWaGtVNWUwb216VmtvYnN5c1hLdUFfdGItTUpnZWVuTlQyaGVpbl91YkUzZTd6LUN2NWszSXIyU2dTWFhhWFRqdUVMTlI1eEc1V3FrejJlaVpn?oc=5",
     "source": "The Business Journals",
-    "published": "2026-12-10T23:16:00.000Z"
-   },
-   {
-    "title": "Automakers Scale Digital Twins in Mexico to Boost Global Edge",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWFNSUzRtSHBsRng2X09RTlBFN1hXcC1KMFhiQ1huQnpoMEpudFk4TDBCOE1jX1Zic1hGbmpLQkhBTF8xallvNzBCMjgwNFVoclhnUGlxcFdKT1F3N2tUWllFamsxWGZTVVNOTVBWZE54NVUwaGJMTXRJWkJHMlZpQmJ3Vm5BOUczMUdJOWRDaENMYzBIR3d6aFFjdEJ4eTBr?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-10T23:10:25.000Z"
-   },
-   {
-    "title": "Jacksonville police execute a search warrant at a business suspect of running an illegal strip club.",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQekpObTZiYldpNjFDbnJRdWxqeE9GTzZLSzM5eklrdTdDdnktbk9OdDFudlQzQV9haEFvR3lwTThJeU5XSEx4eTBZOHVFWnE5Qk85b1pqdXBnVVJzckRsOW13WElESDZyeGhmUklmU3Mxc1pka2pwVjVTTGZMbkg3M0lmV0VyUktiTFNKQmY3VldoLUItN1ZxbTFIRlJrYUtFT3ZqY0tyRi1XM0ViTjROcmVrMGZBanhITWY2SDNUb2R0Y3hObXBqMVBsQWNpbWU0Mm5lZzBZYWlZYUJvMkVvajdvTTRka2NzVHBLX2tDTTQzNE55QXJaMWpPMFU?oc=5",
-    "source": "Action News Jax",
-    "published": "2026-12-10T23:06:23.000Z"
-   },
-   {
-    "title": "Effort to permanently shrink Wyoming Business Council fails, but organization still faces ‘reforms’ and lacks a full budget",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSldXLXc5MW9iV0s0Y1hhV2luRGFHYmdUTjlfdVdrVDJ3X2lHNWw0emtzX092TjNJeEllTmRZQ1ZyTFpOVExhQlJoX1BDbF8ycmRxMllQRWV2UEVaU3Q3YXNzbTBYYk1EOVVZaGREbzF4aWgweGtydzdDMXlZUDB4WTluQ3o5WG9GODZvVzAxVWRDMGFZR1d3N0NFNHpsa0hlYlV0Y3NsQm9FU3U1NzQwUDdja0ZOOXRnSkVfLVFOaF9Uc2lqdDRuUkZzSEk0YnpJb2NTdlF1RUdKZUt1V243Z2s4ZUtDU0tOZkw0ekJvejI4X0hIaVlsZFhmZG55bXc?oc=5",
-    "source": "Oil City News",
-    "published": "2026-12-10T22:45:00.000Z"
-   },
-   {
-    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-    "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-10T22:45:00.000Z"
-   },
-   {
-    "title": "Hunt Cos. Hawaii president retires after 23 years, hands reins to longtime development chief",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUG9LekJ5RWs4TjNtTUQ5YTQ1MHY4WHd0dzhJekZueWlzVGQ3VzY4ckJ6RVprbDdNU3ZyS2p6LWJpQWgzNDB3YkpXVlY4M2M5Z1gyR3EtS3VHeVZHTFJCdE9ndWt4LTZNRWE5amxWSFpQMVVuR1RaWk90bUZWd2l2bmNuQVJlVFU0RHNNQXdSNko2RkdodWpPeGo1S2FFSFJNaFdpeVAySjdGZw?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-10T22:41:00.000Z"
-   },
-   {
-    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-    "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-10T22:41:00.000Z"
-   },
-   {
-    "title": "Mexico Auto Price Competition Pressures Dealer Margins",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkVhbFBBLTBKNW1qanhfbEh1Z1hlc3I0WUYtc21FdXUwODY5R2VlUkRrWHRZNl95akFhQk9BVVZSU2ZQbjdCSmZ4U1hzYWpKRmI1bFNLOTdyNEcwMThqTkxZR2NTUUF0dEZ3Z3B6bHU5bF9QbnJSUTJSQTZtaFJtbk8yN0tZTFNWWDY3ZFRTcUgyQ0N6R1p5Z19PdEJWSE0?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-10T22:26:00.000Z"
-   },
-   {
-    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-10T22:26:00.000Z"
-   },
-   {
-    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-    "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-10T22:25:00.000Z"
+    "published": "2026-12-10T23:39:00.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "'Spaceballs: The New One' Teaser Trailer Sees Parodies of 'Star Wars', 'Dune', and 'Avatar'",
+    "link": "https://hypebeast.com/2026/12/spaceballs-the-new-one-teaser-trailer-parodies-star-wars-dune-avatar-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-11T01:29:44.000Z"
+   },
+   {
+    "title": "Caitlin Clark’s Nike Shoes Get A Stunning Gradient In 2027",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCcXlTQzhNeEVac1dwd3FjRVBzZno3NWhDdnVfQmk0M0ZTakMxd3phb1pSUWRVcGJud2xac0xTT0ZVR2Y5Qmx2aUhrTk1Rb1d0N3lVdG5ITmNmeUEwZUllbk9jeXVzZXlhQ0lxUll3ZzJoSnhCX0pYRNIBeEFVX3lxTFBCcXlTQzhNeEVac1dwd3FjRVBzZno3NWhDdnVfQmk0M0ZTakMxd3phb1pSUWRVcGJud2xac0xTT0ZVR2Y5Qmx2aUhrTk1Rb1d0N3lVdG5ITmNmeUEwZUllbk9jeXVzZXlhQ0lxUll3ZzJoSnhCX0pYRA?oc=5",
+    "source": "Sneaker News",
+    "published": "2026-12-11T00:00:18.000Z"
+   },
    {
     "title": "The Nike Air Max 95 Puts A Blackout Spin On “Volt”",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GeDctUW5uX0I1aF81c01TNk1xMjNHWjJKTmlzYjc4SnpjN1EtOFhSTEhpZFNndmd3YTJrUXcwLVhBd1NsWDVhRW9sMHRqME84eUFkdlJnaVFzQ0I2T0htaDJpVzVkR2xmUUxMdEgzRWo5VnA2MGtnVk96RlIwd9IBfkFVX3lxTE5GeDctUW5uX0I1aF81c01TNk1xMjNHWjJKTmlzYjc4SnpjN1EtOFhSTEhpZFNndmd3YTJrUXcwLVhBd1NsWDVhRW9sMHRqME84eUFkdlJnaVFzQ0I2T0htaDJpVzVkR2xmUUxMdEgzRWo5VnA2MGtnVk96RlIwdw?oc=5",
     "source": "Sneaker News",
     "published": "2026-12-10T23:00:27.000Z"
+   },
+   {
+    "title": "This adidas Adistar Jellyfish Sample is a Color Study Reference for Skateboard P",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS09FZFI2a1VhazdnMV8zWE5fcU8zU0hHN2NZcThFU1RERW5kUy03SUlFQTAxd2MydFFsczdHUnB6ci1ROEFrVlZVUFFaSDdNYmxQdW1YYTlBWDk3ajMxeVRYY0lEUE92bUFUdzYtXzhXR0FqV3E2U2V5ZnNVWTZnUUNoYU9PbXFMUWdvVjFJMEY?oc=5",
+    "source": "Sole Retriever",
+    "published": "2026-12-10T22:00:43.000Z"
    },
    {
     "title": "Nike Air Max 95 OG Big Bubble ‘Black/Neon’ JA7439-001 [PHOTOS]",
@@ -129,38 +147,68 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlMwZXVoV3BCMWVPdmpuSnVJc3R2c29vLVFadnJ0NzMyUkFlUlUzTTcwSVI3VlRHRnV3YXA2cWNnbDJaWGRybjBsOW1ZeldhUVR3V2lmbzZnemY1Q2I3ejhqY1NCTUNteGFCdWpSVS1ySFhmN2lQMlctNnpkb3lDMnhKSTQ5VlI2cEFzSXFTMDbSAZABQVVfeXFMT2ZTMGV1aFdwQjFlT3Zqbkp1SXN0dnNvby1RWnZydDczMlJBZVJVM003MElSN1ZUR0Z1d2FwNnFjZ2wyWlhkcm4wbDltWXpXYVFUd1dpZm82Z3pmNUNiN3o4amNTQk1DbXhhQnVqUlUtckhYZjdpUDJXLTZ6ZG95QzJ4Skk0OVZSNnBBc0lxUzA2?oc=5",
     "source": "Sneaker News",
     "published": "2026-12-10T19:00:41.000Z"
-   },
-   {
-    "title": "Why Are We Wearing Pajamas to Work & Dress Shirts to Bed?",
-    "link": "https://www.highsnobiety.com/p/shopper-inside-wear-pajamas/",
-    "source": "Highsnobiety",
-    "published": "2026-12-10T18:59:27.000Z"
-   },
-   {
-    "title": "First Look: Michael Jordan’s Most Popular Sneaker Is Getting a New Colorway Inspired by an Old Rival",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlRHWTAtekJEMHJfRGtfeFREcW4tdmRRQ3U3eU02VmF4Z2NOZmk1eVVzTVRSM1VjV2JtTGxWLUdHOTRHT25VWFluMURRNjYyRWVaX0lzdGU0bGNfYkNfZUtPSWRqaHpTYzhrS25ieDJrYUFDZ3dkSTF0OTlsQ2VoUVVRaGZYd25NWEV0cWhOU21LSWhsSXFFd0h6eHNrVjA?oc=5",
-    "source": "WWD",
-    "published": "2026-12-10T18:47:04.000Z"
-   },
-   {
-    "title": "1-of-1 adidas Jellyfish “Rainbow” Reveals Just How Complicated The Shoe Is",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0J6dF85bkt0MTRDVV9XbEViNTUxMGcxb2d4eVNURWhvUEp4WE9iZFZPZzdZUjlQVzRfSkplWHBkZWd5d0Uwb3lxUU9Mc1JxX0cyZ0tTTElTeFppdHAzWE95NnVWanEtOVNCOHF2ckd1VGItSHgtRzdDVEd3ZTFQcTZYMklxdFHSAYcBQVVfeXFMTkNCenRfOW5LdDE0Q1VfV2xFYjU1MTBnMW9neHlTVEVob1BKeFhPYmRWT2c3WVI5UFc0X0pKZVhwZGVneXdFMG95cVFPTHNScV9HMmdLU0xJU3haaXRwM1hPeTZ1VmpxLTlTQjhxdnJHdVRiLUh4LUc3Q1RHd2UxUHE2WDJJcXRR?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-10T17:54:30.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Hungary's Orbán-Era Intelligence Illegally Monitored PM Magyar During Campaign, Report Says",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUxVM1UybU9GNU5JNGY2T09RdGJWOGVlc0FuN3RVYi03TEd1bXNjbEJOc3NBajRmamctdmViUF81ZFJ3Rmw3MzlLNE5pR3FacTIza3BuQlJCbHV5V0RoXy1vZC14ckhfLUFZeEFYUTRXOVJaQTRNMWFLNUxmTzdsakFHTmpHYkhYRXpibE1fZXI3RlBRQUVWeEx0amZYT1BqbUEycXpwRmZpOTFwOFdaWWVNWGQtWWlOU0I3QU42VXhpZ3NlWEVkVy1JQV8xZ3VQVjd4LVdYVFdjc1dzR25fUnpR?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T23:02:00.000Z"
+    "title": "The next BioShock is a new shooter called Memento Mori",
+    "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+    "source": "The Verge",
+    "published": "2026-12-11T01:29:29.000Z"
+   },
+   {
+    "title": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY21IREx0NGhhekQya0xJeTkwY2o4SE5yTUpUcDl5ekpDaXZkaENpN2hsWlFzczBUY1lRWGdycGs3XzFpUmNwa3dlUGh6VGtyVElMdHJ0WjVKQ1NwdGVrYjBqZ1ZTS2ZITjVjQTJLUlhtcTY3d2JOLU5VRTNjVy04RXlzQjV3YXRJZkhyS1E2NV9VNk5tMk9hOTJBMjNaS1RjNEE?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-11T01:13:48.000Z"
+   },
+   {
+    "title": "Dario Amodei: AI is \"more complex and unpredictable\" than other tech",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HS1E0QmlIbDktSC1CV3pOU3UweThEdEU0MHVBeTRvVHNQVFdLSFdwTjNsMXVNaHo2dXR4NHMyMnFacHB2T2NKTDIySnZralNGQmo2ZUZ0VmR3TVJfSUtWYTJzNmp1OUZRTHE3LQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-11T01:10:53.000Z"
+   },
+   {
+    "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3lkckhBclBqSmotZ0p3QTdwOXVNQUR1Z1dBZERWdnJrVFgyb25qakNySnBmTUhQTU9zaHFfRTdwZlV2d1dMSVhBc0liOFljekpsUHE3UVJwLXJWSjF4X05jWjNVRGpJdTBpYWp2dHdpb2t5NVZ4aC0yYjMycGNocDg2c2xRbkVJMl9qZVRmNXdGVjRlYUZYdTZBUURPUWVZNXlheg?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-11T00:58:00.000Z"
+   },
+   {
+    "title": "The Game Awards 2026: All the biggest news and trailers",
+    "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+    "source": "The Verge",
+    "published": "2026-12-11T00:30:00.000Z"
+   },
+   {
+    "title": "Why packaging is becoming collectable",
+    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T00:02:31.000Z"
+   },
+   {
+    "title": "Hungary’s Orbán-era intelligence illegally monitored PM Magyar during campaign, report says",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUDd5R2k3MkJRa0ZGZm0zeHo5T2ZqU004VGpiV1h4NGNEWUhHTzR3VDFBSFR4TTRpY25DN1VkUXh5QkFqaHZwV0F6TWVFbFlrVi10cmlvTjUxOVlvVjhISjM4bzBCUGN4aDdIdnZnNkxTbmhNNXFaRjJ6Nm9NQTBmYVYwVURGYXhXNWl6c3I2R0kzaGR3SWVoQUNuTEFsdmFGS0E2RlFTeG1Sb3lNak85Q0EwcFNoc08zRkRZWi1fRUxLYnd0SkJxMXdiMm5tZWxs0gHWAUFVX3lxTE0wdl94bzN5ZFdOaUd6cXZ5eUNMNUJCMmUxS2p5TkdZWldiNEpLRTVXa2JIS1VwWG43c216ZE55cWdjTTdKU3dSWmk1NmJLc05Pa3NQM1VJVVpVa0F0RFd5bWhxUHZxOE00NUstQUZyazNuUTN0LVZyT0dZOEIyMkJKMUpwQm05QUlaX1pEVndCekNsSnRoNUpLSlhZb0JHX3NHa2tsRWgzSGdsWkZMYTNqb1FJU0FIb0ZUY0tUTTJNV0ZnRUplenFHWUQ2RmhiQk83TVhZWEE?oc=5",
+    "source": "WGN Radio 720",
+    "published": "2026-12-10T23:02:41.000Z"
+   },
+   {
+    "title": "Susan Gilleran: An Expert in Education and Information Technology",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DU0p4YU5ab1d2SVlCQ2hhV2d1dTg1M2Q1OG12Vzd2TERyRFY0OEdiNHdURXNfejJubE9Ob3FTRlpMOGJxZkRVQ2R2bmpzQ3JYQ2V0ZE5kVzFpb3Z1QXlfOHNROFR2U3RtZy00?oc=5",
+    "source": "Grit Daily News",
+    "published": "2026-12-10T23:01:24.000Z"
    },
    {
     "title": "MINML's AI solution to mineral exploration",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazQyNWZMd0x2VkJlWEhzVks4dTkxd2I2MS1zaXRqREVad3FMNmc5Ym9KNnlqVVdVM3RqdHNNbVNMYXBxOC1yLUo3VmtRWkcxa0djclh2MkRfRjJ0akRrSHNBaVRhTXR2RHJyMWwtbm14YU5MZEFMaG9NQW84TDU0ZkdpMXNFSDRQRG9qVTNiaGFMaS1LUHBYSXotZldVcXlKNnBFaUpSR1U0SHdvZ2Uw?oc=5",
     "source": "Metal Tech News",
     "published": "2026-12-10T22:54:40.000Z"
+   },
+   {
+    "title": "Microchip Technology Incorporated (MCHP) Details Post-Quantum Security Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX3B0V2t1Zk5ZZmdvV281Q2wzYTVBZkdHNU1IWHRWUTFRZ3FaNjFIRUJQMFdnV1N1RkF5Uk95X0VKczFMOVl3V0k5S0ZKZjdaY2VJUDlwWTVJMXJPMGw0YmlSX2ttT0t6bXhvS1I0UkJSNjdJSHpWMXdCVXhUNnV2X2FEVXAtT3VCTEt3ODdmRTdzcmhGczh3N0ZCazA5RjVuU0hKN3huM0swbm9JWGgtY3ZQRjFsM01DaW04S1lhS3BOd2F4bWEtWERKWU9KenR1eVZiT2dtOA?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-10T22:42:00.000Z"
    },
    {
     "title": "Microchip Technology Incorporated (MCHP) Outlines Post-Quantum Security Portfolio",
@@ -173,128 +221,80 @@
     "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
     "source": "Ars Technica",
     "published": "2026-12-10T22:31:22.000Z"
-   },
-   {
-    "title": "Mark Zuckerberg and Priscilla Chan expecting their fourth child; Meta founder shares sweet pregnancy self",
-    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOMUxoWEtreGtoellPNDZGNjljb0xieVJLRWluR0Mtd1dhRlVKUUNwT1NGaWZzcDBFLUNXbU9TaXIwUUE1RnVZRVh3emZUQmtPTFNWMzV6cTRVeTQwVjJaRUsxcDh5cEItZDItc3Z0WWxoaHlnN1BJbW5pempiVkc5YWhUZHdNeTgtVktoVXlLdktocUVZb0hpczFLSVVoeUJXdXlHNEVHWkhWZjYxVjZ0MVdhcUJ4SV9vRWFpVmkyS0psMHNEYjk0UnhzNGlxdGlYZVpkQUVDWnhWTVFuYlhsaFVFb0wyaHFpVU84ZUtyZ3ZTYUV5M2JObS1mOW4tcVcwVU9VWjNCNGFPRzZtU19pUGd5RFVqNGdVSG1MazBITlM4SzJkSXBJSkN4Mlh1ZmQ4VVUzWnZHcTNKNjFfd25GYVEyQ3JGRTZ1d2dwMUpHQXBtNWxxNlRCR0RLSllfNlp0Z20zOFlSX09QOEEyYWRyU2phV1pSMVFtTVMtQWR0YmhUdjJzNFpVTlYwYVMtS2pwMW1BZkpTRE3SAZ4DQVVfeXFMUDZRY0VxZmpPb2ZoNl9wZnlUSXpydW9UMWhxeHFBS0QxaVBkQ2gyMXJXSzlacGRfWVE3aFdMdVhsd0J3S1Vtanh5QzNjX04xclY1bGVlZHJDbUlxd0tqTUNHVVpwbEp1TUtCTGZSOHBBNkdEZXZ3djdCc1NhRENFcFcyNm9PLVpTNy1zUnFrX0hISmdRZFJWQnNobXJ5N2xzSEU4NHF4Q05wU1lxOEFDNE5nbGFsUkhNcGh6U1R2NFJUTlo1RDBpU3RkWFM0TTI0dXBPLUlrQU5pc09MTUVtVjRJcGhZQnNGcmc2c0dsQ2Z4MXMtZEFlLVNmUFY4b2lEMzF4TWJxTlNNUm9pUkxpdURJUmpnVjNTdWRkZHZXUlZ6elRrNmZ6bHR1eXpXamxxTWdPTXdVaVo3VzF3aTlQSGRrNUhHcnJySS1mbTR0WTJ6STdmbEZPMUNYUFZ6MDMyR3RWU1h0b01zd3YzUVRqZi0xS1ZhWTJlSHZVSW5XWmV2ZzE4TXhrakdmWmtwZGtqS19QbHc3UnE2d0YxQ3JB?oc=5",
-    "source": "The Times of India",
-    "published": "2026-12-10T22:26:00.000Z"
-   },
-   {
-    "title": "Hertz keeping customers in the dark on its use of AI to scan vehicles for damage, lawmaker says",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjFiQndRMDZYTzVhb0EwSVFOVXFFUjE0aW10LVB4dm85NlVxaUVtcDFncHZIalg2OWtfSjBSa0lpXzJvRUl2bW1jN191WnZNbG1BY0c4TFM5SzBaUHlDQ1VFSmE1ZzBuSWlnOHBodXI1NVNZR1BIUnZlX3RKRmFZR2M3UQ?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-10T22:10:44.000Z"
-   },
-   {
-    "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-    "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-    "source": "The Verge",
-    "published": "2026-12-10T22:01:48.000Z"
-   },
-   {
-    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "source": "The Verge",
-    "published": "2026-12-10T21:59:56.000Z"
-   },
-   {
-    "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-    "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-    "source": "The Verge",
-    "published": "2026-12-10T21:57:50.000Z"
-   },
-   {
-    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "source": "The Verge",
-    "published": "2026-12-10T21:28:16.000Z"
-   },
-   {
-    "title": "Drone training exercise provides insight into evolving technology",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYlVYc3dhU3ZZbnVPdGJQdEhtUVR6ZmY1alRxU3Qxa0ZCNWZJaGlxeURJd0lTM1lBWi0xTTdjX3hydGNtTG4zc3Jyd1V1TGU1Vkc1Y05vLWpPR19ZMXk1T0dGcV8wc0VsOHhsTHVldGZQZTFwSlgxTlloSU5tSzBuSF9fWWRtb2pSR3lZZ3l6NHRiTFoycnJpNUowb1FrQzJOVGNSZ1BYNXBnX3RQVTVUZ2pLRQ?oc=5",
-    "source": "Barrie News",
-    "published": "2026-12-10T21:20:55.000Z"
-   },
-   {
-    "title": "Vance says US can safeguard chip technology without ‘destroying’ Nvidia",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5maVZBb3c2SGVqblFqR25MTlkxcDEwM0laVFM2MXc5YlpuMWtpVGF3eGFXcGxBME9weVFCMTZ1RUl0NGQ4NWIxTVBKQWVjWnZ0WWpFQzVwZklKV3RiTDFOOXhqSERoSHNTdHVvQTBpSk00WVhKVmJZRWJjTdIBgAFBVV95cUxOZlJKVC1mNzVSSHAyNzBnaldILS1MSnNBT05NNXhNdzFObHY3d1drTVZhTktOOTJfR25qVVVSX0ZtNVRmaUNpRjJCXzYtdTgwN0FWZ1pkQXQ0S1ljN3l4Z18yRnpTbXBrLWE1SDBrbWZCUmZHd0hyeGdJMnRKSlpJRg?oc=5",
-    "source": "The Hill",
-    "published": "2026-12-10T21:15:00.000Z"
    }
   ],
   "world": [
    {
-    "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-10T23:23:00.000Z"
-   },
-   {
-    "title": "Eisenkot takes power in Israel, so what are his priorities?",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2d1SlY0Q2dzNzUzT24yM3BzLWdtbEc1OUg5SngxYUl5cllsZ0tZOUUyWnJ6cjFYSHVGc3ZTbExrMElhRE1neDFYWG9hUFJLbXVPeFNOU0dEY1JTc3lnc011b0lkMG5xZGRCbkJnMUtuUFgwSlZBb1NLekh0M01RWFBoZTY0bkp4bFlhV2RfbWY2LTBlWE1VTg?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-10T23:20:38.000Z"
-   },
-   {
-    "title": "Nvida Congress",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1VkRXlCbjZ1WmdBTEJqbnZQeW42ZGhjblRvdWtJc3N3cUJLLXhEdHdTdkRpbUZYNURybFoxeTNfN0MteTdhWXJxX3d1bzl2cVR2OUppLWRQd3ZhRDlUak9jeFpNM0NXWkJwemU2ZjBfTk9tam1nVmpXeFoyckppeHRRcXlyR3kyNS1vN2Y4VVdNZWRqOGZLSWxObGdfT09wQ1huaEdobWduU01HT0QtTktaMEtCdw?oc=5",
-    "source": "Columbia Missourian",
-    "published": "2026-12-10T23:16:20.000Z"
-   },
-   {
-    "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnc4VGl4WGlXWEZGZmtDemQ4M19ETGFNRlpRRmpnclJ5QmJSVHoxeExGQkVZMldqOUl5VFFoQi1haXlxWU5vQmJqcUFhNm8wYUVSNjBpT05ZXzA4NmpOMTdHYkowY3ZaTkUzcXotMzlfUzliT2NuQ0ktSWl5RVduM3ZwTkNZWG8zUVNLYkdzaldGTm9fLXQ1YUhqU0w4ZXRjWHZQVm0xV2cxUzJ0UnAtRXRKWEQ?oc=5",
-    "source": "Audacy",
-    "published": "2026-12-10T23:12:00.000Z"
-   },
-   {
-    "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-    "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-10T23:07:06.000Z"
-   },
-   {
-    "title": "Analysis-Israel's New Leader Offers Trump Openings on Gaza, Iran Diplomacy",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLUNjZWVRb1dNb0FWdkUtN2VRZUpQajU4ZzRpRzNUVGdLdFBhOHJ6UHJua0lMVE5Sb1p4dGxtMDFlWXg3aWZvTEsxYlFmMVdoMGptc2YtbnhWV05ybUpGN1JuTm9mOXRTR3hIcGxkVUdnYThhYnZRcmxid1h5dEJRc3hvNEt6UnV0WHh5TGVodkVkWlJROWZGRU92ZTJEc3FGUVVmVU1vQ2t2SGdPLV9QRlFOMjIweDdiZzcyYWtSd0xhU3Ff?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T23:00:13.000Z"
-   },
-   {
-    "title": "Israel Politics",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHAwalBhV3ctOWJUcERJVWVGUENNUElZOW4yUlhWQ1Y5a0ctdno1MS11LUJibkg3dU1taGpCdU5jR3dHeDk0eDFmdDlHeU1CaldxQWZ6Zmw1MUlWbEFrWlBUaDFtQUpXa1QyZmlYNTNzdTlaNzQ5cFlPU1J4TFo1bTkwUzVHLVNBRnltc1JpSzFwQ1RrSlB6N1dFZUtEbHU4cGo1VEc0eUxneDRvaVRXYS1sNThUTWs?oc=5",
-    "source": "Columbia Missourian",
-    "published": "2026-12-10T22:46:24.000Z"
-   },
-   {
-    "title": "The top photos of the week by AP photojournalists",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzJjeUl0dy1pOVNRUHhodEJkV1NJMHhBdENoX3hnd3pJbVUzRHRRLUJHbUJFbWZvSnZYVmVJaDM5RjhGcFZQbkQ3T01Yd01sbXB5U1p1NXVULWdtanhQdlhibENmbUxJS0FFRnl1Wk9nTlpnc1JoV0Q0YlFobVhuT0hHUm1ocW0xaXZlOEpCX0hnNWQxQ1pvTHBsdXBELVU0N1k2TnVEek1WbTktb1YwZkZkdExWekN0a1lMTEl0bDZfSm05N3lZclJ2VXdSRnJGcUYwM3ZfaUtWZlV4d0JGVldqMlE?oc=5",
-    "source": "Columbia Missourian",
-    "published": "2026-12-10T22:46:22.000Z"
-   },
-   {
-    "title": "US House Backs Resolution Seeking to End Iran War",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0VpbktJdXJwczd1Q19wa3N4Ni1mZDdVUkpjdVRvUjFLc21ydGpoQ0d0X0dUdlNCT1FRekwzVV83N1JCMWhpTU5WZEVnZGlKWUhONFdVQnNhWDVOZzB5UjFTYjRKejNwQ1BRMDhpTVNXRjdlLVlzWlRVdXFld3NDZDV6MG83NTNrOE9NaFJsWHIycU5JT1FNb2hZckNYZVUwbG5yajZn?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-10T22:45:00.000Z"
-   },
-   {
-    "title": "Netanyahu ousted as Israel’s prime minister after Gadi Eisenkot assembles oddball coalition",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTd3RWVkZXZwMnVzRnBaZm1xTDk5UGpHTlBVTTRiSnFBbHltUnlHTjVNeUhkWnhpOGpyR3BSWUNaY1k1UUEtS3ZHOUpxVzZuWGl5a21PQnJpYzVSWldyTlZfQjVteHF6akFrNElMcmhGX2RJR2VzWWFtZVlwUllrTndUMXA4Vm00NEJCZUtUUkhiOEVFQ2NnWXpKNVJfRjBrQk83SF9JMXF4NEExY3l3OTRIYmNZdw?oc=5",
-    "source": "New York Post",
-    "published": "2026-12-10T22:30:01.000Z"
-   },
-   {
-    "title": "Israel's new prime minister promises change after toppling Netanyahu",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVDRTb01XZzFPbU5FRUlVMUFYSVlXSWUtaVlWd3Z0M0lRdUdzRTUtLWkyZzdJTnlJMF9NVEhDUEpsbkpDaE9uYmZHOEpCZnEtcUpUcldPc1NoZDh1MzZjekwxWFltSm1kVXM0aW14VTZYQ29KWW9TeUljSEFNNDJwVmRic2tiWlI3bFpydmY1RmxyVmE4ZGZfcVQ2UFN6bHM4Q2VUT0xJSU9YV2pBVkRwWmJiRDIwaDNHdXl3eEU4SmdoOXhXUGpOdWN4T0MxdTBmYUEzbEJNYThTN19oOWRPYmljSzNGLWRaeVFoMUpFaUo?oc=5",
+    "title": "Beast Games comes to Rome's Colosseum, and the city of Rome and Culture Ministry clash over filming",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSDhKQU1RRzBSMWJhclQxRHFCZlRoRG5xVzdJSXMzQnBpWGx5bXBkemlsY254cl9VcngwaC1BT0hnR1lYejRhRHNPeS1CX0NocXhIRU1wbmJYOEpEN01SeG5JeXNNRW5VeUM5QnNGLUFiRXc2OEdzN3BBanJkcEFscTAxV3ViSDFQSFFReE9DVzJERnBjNjBaQ1B0a1pSeGpzUTY3YkdlWVRyZjBXTzJmeTgxam1iRGw0ZWRuRFBlZV9yMDRvZXlFMW41dGZ0WDBJc25sRkV1VHBYSFpkQW5ZREZucmNSempOc2toU3BXYVJCeWlIbkJEMzU2TV9NWkU2SS1fVDNhcw?oc=5",
     "source": "The Journal Gazette",
-    "published": "2026-12-10T22:30:00.000Z"
+    "published": "2026-12-11T01:45:00.000Z"
    },
    {
-    "title": "Catholic bishops express concern over abortion pill approval",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY280QWtHSFVsblVyVUhlemg0MWExYTJZTjduS2UwOU8tUkl1TVVvcTV0cVVRcHdnV19nR3F1eEdCd0NXZWRqT2FjTVREdWZSejFIbTlHQnB5RDlKMFRsa2F0bkhFNlVuanZ6bllNYVlZSkd3RXY3RVJBLUpoV2FnRndoYmloR2hTVjYtTFc3SlhXZkdHak0zb2xsTkxGb0lhQl9zTtIBqgFBVV95cUxPT3p0THBSWlFLdlhWb1UzS21oMDJ0MXFldy1vajNnVVpub1UzckFQb1NWdGphcFZsejBNdHFOTFVpa2xpYXJId0xUSDB6dHMza0xWLVhkTWN4ODRSazJNUFZaczl0X1pMTTBoeHg0VWVtd3BaNVFWYTJpbjdfcnVOcUNhaVpVTGxJeEpJVm04YXhZRTZZRVF3Sk1kQzgyQk5yTGdCY05oRDBYQQ?oc=5",
-    "source": "upi",
-    "published": "2026-12-10T22:24:28.000Z"
+    "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHB5d1RReEx4ZWx2OVlUYkF6eEt6aVI0eXpybXAtYkpGNWtJS1FienR3SU9yR3VJLUViaEZQUU5KMEp0X0VXblc2bEQ2OWZRT2o1OVpRMHdfMWpFSS1lZ1JmNlJBNHg4Sl9hMUZmY0xQSlUzdXh3SDFDTGEyNnIzdDhoVk1XaHhsaGNqU0JPeGUybWxOcllkZUJqSVhlU2N4bEpTOUlTM2pvV3PSAbABQVVfeXFMTlBqcGF0bndMTXVUa0R0X3ZIQ216RUtiUjktLTBabEJPWXVyQllhZlhnU0Eta2lHNVItRmdEZDk3MkRTVUpJZ1NUanhkaGtrMzQ3SUtrei1YUTBOZFR0YzJqdFgzZkFpR0VHUk1vYmFNUkdSQzA4M21SNFNFaDJDY2hmSnpnbHB6ZEdXNjI3NEZZTVNhV1VhTVlaeVloU25LdllHUWxRanVVaUQ0WEs3Y0I?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-11T01:44:09.000Z"
+   },
+   {
+    "title": "C2135 | World Premiere Trailer | THE GAME AWARDS",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM0ZTR0NLbV8wRktMZG1aOG9wNXdhMWh0Smp4U3FlSzluYmVUMUJxU3UyMnJmaDlxd2Nvd3dDQ1JqcXdYcW1MODV0bXg2NmJuYXVERnJ0Y2RZSnJWaEhTeEdQVDl2UktDN2lJT2NpTEU3YWQ4U1FJSmFxTEs3WUJtTFdOV0VObEZFOEZBNkhUbw?oc=5",
+    "source": "Cinelinx",
+    "published": "2026-12-11T01:38:24.000Z"
+   },
+   {
+    "title": "Indonesia's Parliament to Appoint New Vice President on Friday, Official Says",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMW84Z0RQMy03LVNsQVhVMFA2NTNYbkZBWjZJUl9yUl8yRjZQcmxPRUVpakNjdDM3aEkxVlpIV0IxeEtQdmJ6M0FycEhtNWlFdkNvYTFMQUxEc21EU0F2YXBqMDBGd01jRl9RNER6b2VsVW1HWTh6bnZ2TjZvdnNqNFRhLXlWeldtZkhoRVV6blRIS1h0aXJxT2QxSmNwVlNacV9vblRaelFhZnhJRWsyVHZEelhWNl9UNkZrYXhBWGtydnVxRTU5cw?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-11T01:32:00.000Z"
+   },
+   {
+    "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-11T01:19:48.000Z"
+   },
+   {
+    "title": "Gadi Eisenkot becomes Israel’s prime minister, in photos",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNakRZeUZsdmVTbHF5ekxNS0R4WkNXcHZHMFZkdGo3bTY1cFo2UHVqUnRkclZQZFRaYzcxUU9ERXg0SS11T2ZnUzc2UF83d2tzNm9GSEt3Q3h4UFNIOUNTSFc4VmlVSWVaeEdmbk14S2hZZjRROEdZOEZDWi12YnRvM0h1ZW5pSlhOSTRTUVhDNFZYa2F4bTNIQTRsTU5mOGdPVzVNOUxpU1F1cUdOeFdXZWxBNFhtcVVwREJvTzJRUFZna25jYTd5X2t5Rkc4UDBNZFBsRGhzODhNeW9VLTNCWFJYMU9OMjN0?oc=5",
+    "source": "NewsChannel20",
+    "published": "2026-12-11T00:56:23.000Z"
+   },
+   {
+    "title": "Rio De Janeiro Lawmakers Approve Tourist Fee",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZkFiX3QtX0hIVmpqTU1wSU5Va2lZbllETi13UmRIb1VDWXNjQ21RNUlRTE9TM0JiRENscHpnQWdULWlyWC1xRlRCZVFPNmtpMTRIdXowS1dDU3RCY1pDell6QnctZ0xhaWpSVDZJT21zTkw0VjZqcVVPVTYyYnZzVG44aEgtZk9UTzhlSDI1Q0N2eFJTZEVRNHliNDJXZzQ?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-11T00:44:00.000Z"
+   },
+   {
+    "title": "Indonesia's Parliament chooses new VP as president seeks to fend off challenges to his power",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGR6RWU3VXEtQjBhdVpOTGNZR1FjcVBmakNHN3pOX1pwT1BHcllhQTJXZUhzblJ4N09oc1IxOUFBLWpyc01mWGhLVi1xMmY5aWtRcWN1enNFdW1MQzd1ZDViN2R2aGJMRDdodFRBeFdZeVRfd2VzWDU2ak0zMEpFWkNuZEx6RDhsNlJDMGhWTEpxckRLY3pYWUYzbjNnM3paU2ltWXVuTFhNbjJidE1rNXdZcW1tSExnczl4cDlTR1Y4R1JGS1ZaalpZcHZJR2lI?oc=5",
+    "source": "WSLS",
+    "published": "2026-12-11T00:40:21.000Z"
+   },
+   {
+    "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+    "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-11T00:38:41.000Z"
+   },
+   {
+    "title": "Benjamin Netanyahu has been ousted as Israeli Prime Minister",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMWkxLTV0ZThBTWF0dlJxT0VtLVdhc05jMEJiT0RyQ3FsdjU4T05xMjFLUm90d0pSaXh4TVdPb1l3OE9qOXJJUGc3dnhkOVQtakt4a2h1QzJtelZ0UmRpb2JsX1ZxeXh3SnRkSGRxeVFNaDVta2V2Z1BtN0QtbmxNbHZJaVQ0dEFJc2NfLVlDTlMyamhSQ19jWmVUZ2NNMG5BS1pfc0R1WHdZLXdsNkdkQUIteDI4MWc2Xzlwb3R5NzVRY1Q1MUJJcXhsUWJWY25ESTl6Q1ZzMGI?oc=5",
+    "source": "KTVN",
+    "published": "2026-12-11T00:34:00.000Z"
+   },
+   {
+    "title": "What happens to Netanyahu’s corruption charges after being ousted as Israel’s prime minister?",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWFKODlJOHJwMHBGUzNTLXFEbEcwRkhOc3NIQzBLUi1yd0MyU0xzNkNxWVNZY1Q4VnJoU1Z2VnBMbFVoMkh6VGdoTzIwb0hhQVlZN0Q5Sk5PZ3B2dkF5NDRmZUNqU3hEdGl2VkN0YTl0U3UyZHRNYTFHZE9KMjhmWFpwUHhvMWRpWmtKcnc2cl8?oc=5",
+    "source": "New York Post",
+    "published": "2026-12-11T00:18:00.000Z"
+   },
+   {
+    "title": "World reacts to Eisenkot becoming Israeli PM",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0s3SzBocWwyX2RacFEyYUlERHI2b2xuck5xMThqRWtIajNmcFpDRDk3SWxnVEJBRGowV0I2NFEtOXpwMGJBOGZJcFI1ZF9GWUYwM3pseml0dDdrSWNqZVUzalYtaGEwd2F6Y29SQ20zOFNwVGpSOUk2bHVyQmFvUTJMWV9ELXlJNGJuclBURkhIVkU?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-11T00:16:23.000Z"
    }
   ]
  },
