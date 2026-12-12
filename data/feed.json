@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-12T09:34:58.249Z",
+ "updated": "2026-12-12T11:17:55.692Z",
  "news": {
   "business": [
+   {
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-12T11:14:55.000Z"
+   },
    {
     "title": "Free kids' Christmas events at 'challenging time'",
     "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
@@ -13,18 +19,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "published": "2026-12-12T09:07:35.000Z"
-   },
-   {
-    "title": "7 Havre De Grace Shops, Restaurant Team Up To Offer Holiday Discounts",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORC04NzFoNllGVzRmYS1mN3NCQXJXMFNkTzJRYm5TQmt5M01iQXNtcFNfQ0F5MEo5TU5kODhYaVd5dV9wMDVaX1Fod2I3TTNWX3lBazBza3IyZUZoY3R4czRQb0laNFJTekZvMUNfODJSam9IeTBPZWdIN3lmLXM0MUxCRXJkMFJGc0xlS25DLWRnc05PYkRFWXZobFhSLWlicTFoTtIBvgFBVV95cUxQMTlqZXBEdWpQUGxuRm5oYXV4clFxSGxBNzhJMml2MGRodFBsU0xFckVOaHZhSktnZEQxaW1PUkRIRVljTmNEWkxWaUdnN2I5MVNhRDhidUhQX3I2RDNlOUhUV2Jla2ltYTBvNHZRYkI2OV93bE9jekxPcENLSk82MDhnaW9SR284alpZbXdNQ0VQNmNVeG9IbTNzRUllb0Y1UWZvbkUtR1d0dTVVVGMwOHV5Y0t1bzBPRFlYWFRR?oc=5",
-    "source": "Patch",
-    "published": "2026-12-12T07:45:55.000Z"
-   },
-   {
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-12T07:37:42.000Z"
    },
    {
     "title": "Recycling centre looking to make Christmas more affordable",
@@ -39,43 +33,55 @@
     "published": "2026-12-12T07:05:38.000Z"
    },
    {
-    "title": "NDTV Profit Live TV: Watch Live Business News, Stock Market Live TV, Free Live News Streaming",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-    "source": "NDTV Profit",
-    "published": "2026-12-12T05:59:11.000Z"
+    "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-12T02:30:00.000Z"
    },
    {
-    "title": "Business Briefs for Saturday, Dec. 12, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3R1UnFtcnVscFJZX0FCQkFaYjkxaXlqUWhkS1dMMV9laGdIb3A1cUJZaGFlVUVQQ09WT0ZzbWJTekZyZXhHT1VzeEliUTU5R251cW1zQVd4TE5VdmlOV2o5REtFSlRXQmpfMmQzcWNqWUZuWnVzbHhBSTRpaWptajNPU2NpTVlJMGVUdXRya0RWd1phSjhtaXBTbUFJeVhiY3c2SUtCSEdCdVYxblAzak1UdjFtS1NCNnpKcVJ5cVl4Q1VZd2tMdHQybw?oc=5",
-    "source": "Rutland Herald",
-    "published": "2026-12-12T05:00:00.000Z"
+    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-12T02:01:00.000Z"
    },
    {
-    "title": "Massachusetts businesses turn to AI to catch shoplifters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGV2TlNYZ2o2dWtvZ1o1V3FMUmtFQkhmbnc3bHRScVlTT0RYV284UW9yd2RjLTYybWQtYTFUNzY4akFyby1NMHNTaFR3YjhTR0ZVN0J3WXJ5ZUFkZl9lZWhURGxHbG1IUEVXVkZpN00wWFgzRTlEMFg5TE9sdTJqRjU2c3NrOVBhQWoycTg0Y3pzYzlqNnRxN0hTbHFzRGxScXFTcnVta0JOa3dWWXJ4R3pqUkN2V3ktYkHSAc4BQVVfeXFMUGZZWHVjTHdjMlBXaXNla0tjZ2FscERrUjMwSlJvTHc1TG9Kd2hnSnJyS0hGSl9GU1ZUTnRrX1NoNzFjWk0xV0tnWnlpdEw1MG1TUHNwbFV6c2J1MjFrRFBPNlhKTFpUS3RYdHlfdmpDRllydzhJQlNDNFppYURzWmE1U3hBSTl0bmE1cGRNUGVyVDFISG1VN1FreTlmY0FqLW11ZmtBTGR1allGalp0NldYSEY4Zjc0S1dLUUQxODIzM1VLVHI2TlBjbGp5WkE?oc=5",
-    "source": "Boston 25 News",
-    "published": "2026-12-12T04:29:00.000Z"
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-12T01:31:00.000Z"
    },
    {
-    "title": "Federal hemp ban leaves Pittsburgh businesses questioning their futures",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkVnJmMnM3bXZFWTlYa09WWEw3cDJ6NzRJSjFiaGUtSlE2ZktYOWJUWFVrMUdpVUItWUxaSnJYbkM4dXV1N0doUWxZclFqUUxDempIaFd2Q0xNVmp0X0JZcURmSW00VGlPejZBOUQ3ODc3YUtyOVVV?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-12T04:27:05.000Z"
+    "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+    "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-12T01:02:00.000Z"
    },
    {
-    "title": "Made in America on 'World News Tonight with David Muir' is back for 15th year",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVk4TDlMOVYtdlpOcE44LTFoY1FSV1pUVFpFMm9QRUZ5d0RVaV9zVXJ5SXZZTFJpbUNhMzE1d1ZBbGpjcG1tWE1RTzBRS0F1XzB0ak85d3pwN1JBTU9EWU04bW9QZjBPbkNNQTU4WWdvM2ZVWnVEMDY5ZkstLWZORXNDQVNmdFQwaDVrMy1BblRIZTjSAZgBQVVfeXFMTUFhbnI5Mk9RM0tPM242NzFOTlhtMXJDRHhKTnIybFNWYjVZWWxuODRDUmxKVDhMNzFRU0xIVFdpV2hkY3BNMlpaYmRMOU9FVEhNXzV2U19zWVFEYmUzdjZaUEVsWHg2OFJLVkRlMm9tRFo3a3ZXYTYyLXZhNlQzdndhM1hXckJFdHZFR3VvSnk1Y0ZCenVOY3Y?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "published": "2026-12-12T04:04:54.000Z"
+    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+    "source": "NPR",
+    "published": "2026-12-11T22:58:14.000Z"
    },
    {
-    "title": "AI images are taking over holiday shopping. Here's how to spot it",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORW1KV1dlcDlkYXBvejl5bFFpNE9pVzZQakJadk5OMG84Q2w3SmtwYm4ya2pWWURvZWg0VzVJMWQ5c3M1cUpsQjZJenc0aFZNY3R6eG1HSXp2ZDZyNnk1WnB6cWlaX2tncXNFSElCVWxtYXNKbGVlQUQ0Y2w2Rmp5dHIybVVMLV9HVXVfV3Y5Z2w1aEd3QzhIUjdwd2RRbjItZ2pwZkxZb3pRNnY1dnhVMWE2NmxmWDk0NndN?oc=5",
-    "source": "New Hampshire Union Leader",
-    "published": "2026-12-12T03:53:33.000Z"
+    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+    "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-11T22:33:00.000Z"
+   },
+   {
+    "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+    "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-11T22:27:00.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+    "link": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-12T10:00:13.000Z"
+   },
    {
     "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
     "link": "https://www.highsnobiety.com/p/adidas-f50-sala/",
@@ -141,160 +147,154 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGlBZGhPenVRWnlYTU8xNFhtNFlpQWkwd3g2VXhYb094VEYzNkZHY2N4ZGsyb1dmNUJEMGFxeVhLRGZ3Y1BLNUl5SUJwUFN3TzhQN2YxX3JaVEtzR3ZZaEdLamNwOEgxbWdqNU9pUldnOGU0X1BtbzBpbmZwci1mUndHRllsLWx2bUNlbk5B0gGOAUFVX3lxTFBQaUFkaE96dVFaeVhNTzE0WG00WWlBaTB3eDZVeFhvT3hURjM2RkdjY3hkazJvV2Y1QkQwYXF5WEtEZndjUEs1SXlJQnBQU3dPOFA3ZjFfclpUS3NHdlloR0tqY3A4SDFtZ2o1T2lSV2c4ZTRfUG1vMGluZnByLWZSd0dGWWwtbHZtQ2VuTkE?oc=5",
     "source": "Sneaker News",
     "published": "2026-12-11T22:00:25.000Z"
-   },
-   {
-    "title": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-    "link": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-    "source": "Hypebeast",
-    "published": "2026-12-11T21:51:52.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Cognizant Technology Solutions Corporation (CTSH) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11S2xfNzhLZGg1ZGljN3BIdVJaY1NuSmN6TENpWVRyUWQ5UGxzVUdIaHBZOFVLRVpoZG9hXy1TUlFQdlB4aU5GS2pFc3piTC1EdXc?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-12T08:40:30.000Z"
-   },
-   {
-    "title": "AirJoule Technologies Corporation (AIRJ) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rT3A0TDBhMll6WHE0MThMTVRHU2VQdE5SNEdEN3hiZHVWczc4MFdVZTVydFV5QzduaDVhdjVNbWN0N2tQUWNhVnhiaG5pQXRRaHc?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-12T08:22:01.000Z"
-   },
-   {
     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-12T07:37:42.000Z"
+    "published": "2026-12-12T11:14:55.000Z"
    },
    {
-    "title": "Dubuque considers greatly expanding contract for police technology",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWx0SzRxOVdTNk92X1FNMVB4WDUzM0xPSFEtbHNFV3k0Zk5tUzRuSTNBWlpOejZJcUtnOHItM1JDS2lFdGVxMmlxT0xWTVBRaEpqSGZVNGIya0xsaWhrcXNBU3BYRjBJeGY1V2dpQnNNOUp2N2JXY2h0Wlg2VTg0VG5ZVzVKN2pqUk1TM0tvcTFSV3lZMFBaSEZ6Rkk?oc=5",
-    "source": "TelegraphHerald.com",
-    "published": "2026-12-12T07:00:00.000Z"
+    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+    "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "source": "Ars Technica",
+    "published": "2026-12-12T11:00:57.000Z"
    },
    {
-    "title": "Tech Mahindra, HPE Partner to scale agentic AI across industries",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0JpUVNYdVlVQWZkVjFXYnowaGExd082R3RNS2ZHSnlfS0I0QW5VOC1NTE5Nd1NWNG5Zc01McGh0WGI3MUQ1RC1Uckd4bm52VHpWbG1HZEZHWWpuVm1tZkkyVXhWY2JxV0RtNlppZ0w3ZXN3WElqN1ZEbm1CcjFuMmN6ajJCempHdVVVOF9nd3VJdDZKYUN5TE5TNDRtdi1zdGpUVkQ3dGkzZFU?oc=5",
-    "source": "Inshorts",
-    "published": "2026-12-12T06:44:22.000Z"
+    "title": "Tech Now",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-12T01:00:00.000Z"
    },
    {
-    "title": "Kodak Revives 100-Year-Old Technology to Fight AI-Era Cyberattacks",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3BMUFJoeWhzc0RyRDVNcEk5SVA3dEx4QUhJVmxOZlJTNU4wbmloUzFOSGlVSWtOZkh2MFdwZDBSUC1UQkRxa1lxQXVKZTg2WVVWOWdTYkFmTjZTVFFsZVJpZFJXanhZQ2FEeVRoUWdkWkVPVzVmazFBWFVDVzEtTUcyZjRQQ2stN3lBXzMwZXJ5dWVZd1psSkw1WUI?oc=5",
-    "source": "varindia",
-    "published": "2026-12-12T06:11:29.000Z"
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": "The Verge",
+    "published": "2026-12-11T23:13:05.000Z"
    },
    {
-    "title": "DCSA turns to AI to screen contractors for foreign ties",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0g4dzlEcTlsUUQ0bWc5YVBsYUxwLXZ4cXVWR0dpVVFCZ2IwR081YmJMWXVBY0FJVkxSYkhQaF9tdUJvYlUyRTZ3eFlMcGhudkFqSGF1OWpya0hRbV9aSHU2MWtkdFZZaS1FN0EwdU5VcDZPTjhvSXpQVVl5NjVYb3hXOXdDcnhVcGxONFhQUVFYRlc2bTdkRUhRWDE5RVRkSWd1dUhaVGlaNTFpWUpXMw?oc=5",
-    "source": "Federal News Network",
-    "published": "2026-12-12T05:26:15.000Z"
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "source": "Ars Technica",
+    "published": "2026-12-11T22:44:19.000Z"
    },
    {
-    "title": "Codey Bush leads Summit in dominate win against Cass Tech",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNby1kNnZ4S3lsTnB2MklDS2MxZW40LW8xZkwwOHpPanNkYWlvZnJJaUZDM05vUkFQZWZWbmx4REhxMVo0WW41MDlzZFZRQUNxRzIxdHVkWThCUE5uNDl3WGxlRjNSNVZtaGNjMTlVNU1KZGVHM2NMcFE4MTZYMjh3VlpPZnhOMWJkamRqWllyZk9McFdvUVVqZ29WYndrT2RUZW1NZTVRQVZVUVFxTXBpZkhHR3RpNFBUNkV6bGpuaDZYdUllWnYxWWRnd09IRHlJSGRrTkxLcXNsSEIw?oc=5",
-    "source": "The Detroit News",
-    "published": "2026-12-12T05:05:00.000Z"
+    "title": "Discord is ditching Electron for a new Rust-based client",
+    "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+    "source": "Ars Technica",
+    "published": "2026-12-11T22:24:07.000Z"
    },
    {
-    "title": "OpenAI says news publishers’ math doesn’t add up in ChatGPT copyright fight",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWVTc0xPekR0ZExPN0tYS3RpUFg2WExqVTFQNTRQS29Nc1JNOG16dWdsNjlOSF9zdVlDcW4tdUZVVkMyTW5HVy1qc05iQVpoSUctWXhsUHpZYXBhWDdnZEkxZ0xfR0xPeXNQdk9odEJlOHd4TEZ6dGVoZHhMNTZRdU50QUE0QjlVZGpPbTFDaERpOWp1NjNpLUlmeTJMZw?oc=5",
-    "source": "The Mercury News",
-    "published": "2026-12-12T03:24:55.000Z"
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T21:49:15.000Z"
    },
    {
-    "title": "New technology targets heat-related limits on Saudi power lines https://arab.news/wfzva",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa2RqaVBYLTgwSEp3QlpDSUc4bHRyeGdlZ21WRE9hanFDMkJGU3BIUjVFa2dHcXZ3Y19YcDFTWmViVG5CLU84aWRjWjNicVR0eENDNGFwQXlrdXpWeTJaZ1lTVzBESnVkaVc5cUo5UklxWnh4LTFYVGdkY3ZxV1ZoVmxOc0ZkRWNFU05yR25id0ZKcDJvbEItMU50STNNZlY1V1A4LWt4VG1ZZUdDOWlJODdoOWpzcnF4X0VCQ0lhZGZOU2ttdDln?oc=5",
-    "source": "Arab News",
-    "published": "2026-12-12T02:25:09.000Z"
+    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+    "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+    "source": "Ars Technica",
+    "published": "2026-12-11T21:44:27.000Z"
    },
    {
-    "title": "Medcaptain Medical Technology Co., Ltd. (T34.F) Stock Price, News, Quote & History",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CaWxud0tkU0dBWFZvQjRzdlhxM3FaWmdvWlQ3MTNjR1JIaEU0eEVsbkJmV3dDTElvcUxQX25WWXF4cm5WZ0J3a0FJcjZfTXkzOGxv?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2026-12-12T02:02:22.000Z"
+    "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+    "source": "The Verge",
+    "published": "2026-12-11T21:30:00.000Z"
    },
    {
-    "title": "Investors seek balm in tech earnings after bruising week",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXpRM1M1V0VudlFFZGJRdV9SLS1BU2hyNUVkVUdfOW9JNE1sdGFDaENibnJybnRqS3gyVGJmcVUzdmZJYzBfUGVuT29vMWVnb1BzeHJSU21rOF83OWQxRllsSUJZQW1iUVFycmtUbEJzc1hFRm9rSUp6YVA0clZQeE1zQQ?oc=5",
-    "source": "SRN News",
-    "published": "2026-12-12T01:44:57.000Z"
+    "title": "VMware now requires “entitlement-verified logins” to access support articles",
+    "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+    "source": "Ars Technica",
+    "published": "2026-12-11T21:21:37.000Z"
+   },
+   {
+    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-11T20:56:01.000Z"
+   },
+   {
+    "title": "Matic is making a robot with arms",
+    "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "source": "The Verge",
+    "published": "2026-12-11T20:46:00.000Z"
    }
   ],
   "world": [
    {
-    "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-12T11:14:55.000Z"
+   },
+   {
+    "title": "In 2005, a Kansas rancher allowed 50 wind turbines to be installed: 20 years later, his cows still graze beneath them and the payment he receives represents half of his income",
+    "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPaG5YbmVVT2xNbl9CY09OajVvRnFwdG5kTGpTUnJ6MDJVUF9UMWRPOW5Jeko2WnU3WThBWFlvMG1yZUc5YW1YVFNteWZYejcydFd0ZllFck5TdDVQSGJiZzlRWFhMckVFbHFEUXdWdEtWRE00TFFYTnp4ak9aUjVlTjFqMWtKZ0NtemFOcXNEWUlEUG5rVVo5dWsyWE1fczhGb0pkcUE3UnRPaXpsdjJ6dER5NWFlZkpQUkNGd2RUemFQS1g3bE1RRFlXRmRGOEtod0hUcWZpNWZhNHAtem1tT1ZPRlA0U0p6dGk2c1F6ZmZMVC1USFFpZEQ1NHctdEJ1WlF5MWtZSXhjS21LdVBwYkRiN0Zmc2lyOE5GTnlpUFhlMm42WVBydkdXT1JIOGd0SktxUWRSQ0k4eHFfd0JoS3BzbXdOQUs3d2ZaNWRVRDJtN0910gHUAkFVX3lxTE8yM29LNkFXMENWdzFqRFRyekxpdW9qZXJfbDdqR2hZQ0hCeEpjeVB1dnE2eUdjOTJSSmk1cjlOa0hZdTRwdGNuRFM5U2ExclJWZFY0VkZuejhBRmU1NG0zQjdyT3ZzSkR6RmRld0t3Ull1c0hpYm9Nd0NTNzlob09vNTlldFVYWHNTTFNDWXZfRDZBd3U2NHRRNmt0TFdnWDJDdVFhYjBXbnN3djZSZWJBV1kweVNNbTNnU1ZacDNRMm9iNmN6bGVjbXQ0WGJSVGt6LTJUUUhPZE1IaVdZdk4xUm5JRWxleFNTelpXVWh4QlV4bFp5TzlzYWZaNVZTeVRtNFJwZEJsalIycG9yVk1ad1BaS2JHc0hRYjlCaURBdy0xamNhbTh4WjUxZXdOZ2ExZ294Q2Z3Y1EwWTZhQ0pUakF0VmJpXzBzMTlEaVR6d3BVaGs?oc=5",
+    "source": "MARCA",
+    "published": "2026-12-12T11:10:20.000Z"
+   },
+   {
+    "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+    "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-12T09:24:17.000Z"
+    "published": "2026-12-12T11:03:56.000Z"
    },
    {
-    "title": "More Than Just a Game? Ukrainian Brings Defence of Kyiv's Skies to Computer Screens",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejR3R3A2MEQzeU85ckU5N0E3MUtfTC15MzVWcEZFLVRrczlYZ0gzTi1GNGtqdklQYlJnckJsNzNzb0NIUW16S3NLd0M0dzgySDN5MG9aTG83LWFmMUJTbVlHb0xfQ1dpWFBTV3Z0RUVCRGJWUTlkZ0Y1SlJYRXp5OXFnclV4RFN4UXJMcWd1OWtVTlFQeXNDdzVQMm5aTm80ZmNVY3YzZWVXUGdVaHhxOUhLekt5TTBycnFRSDRkVzR3OWl6aFdtVVluNFlNczVX?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-12T09:20:19.000Z"
+    "title": "In 2007, the Rover robot dragged a wheel on Mars due to a technical failure: while scraping the ground, it unearthed Martian silica, an indication of a wet past on the planet",
+    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOdDVpWnRod242M1FjR3pQNHJXMklpdlBjUW1xQndsNkpWMHBJRlgtRTk5bXhJR3BQU1c0NWpIWVpJdFN2bm1TbUxEY2tONldzdTBObTZ5RGhyWU1YTTAwLXFYSFdCS2FkdnJ0clhHYjNaenVlOWNvaURCUzB3Z0tZOERkekx2S2RkZ2hGQU9sOGJDVTNvMjhwcng3U09za3hrcENKMWJ1ZElwZ0syYU9QQjlIcVV4dG1MVWhEQVhPODV4andRUzBmb0NON1RQR0N0WDZuWFk4ZV8wMmVrMzlyQ2ZpTGNlLUFyVngtRXAxUnVPQlZEM0ptaEtTSExnSHQxc0Y0WklmNU8yOGlNQnN5TlI3anA1VVJtQkpEYzg1akJqbUw3eG45dEpsRVhBb0x3a0l1a0pZN3pDY0ZjOHhEanYzZ0EyNVJ4VkFORU0xbk1OQdIB0gJBVV95cUxONmstbG53Ny1MYkt3STB3S3p2SjFKVGFOYkhfLW1wcUprMXIyLW5SVDBuVHF3Y0xXbUZRSFRuSzJWeUJ4a3pyakxYMVg0LUYtaFVZdDZzeS1ja3JaMEJiNTREcXRjXy1HR0s1SHA5NmowSG1vcFBzU1dUb0Q5dmtibFQtUjJqWVRKNDR4NFJnYl8wQml5SXo5bnlFWWxsUTJhU2EzbVRqaGV3UUtueXU2U2ZJWXJuem9GaS1XQkV3Q2FzQldQMzZuUU1kaXVuMm9xX2FNN2N5bC1IUWdOeDQ0TkZMWHpRV0lvVWprVlpDODZvQWlDOVBWVUpoVFV2cUtMbUpqSnpVM1VwYlQ2MkpiRE5fMElLTHJLRXd4WDVrVEpKOEZZbGtOYzA2V01tOUtvUEpRTlhFMVc1dEY3ekNjUHZvcmxDQzA2UDdjbzMyNHN5dw?oc=5",
+    "source": "MARCA",
+    "published": "2026-12-12T11:00:15.000Z"
    },
    {
-    "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-    "link": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+    "title": "The world's oldest person dies at 117: Who was Ethel Caterham?",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVBobldMQ3ZQcklsQWwtVEV6eDRRTUhGakNBcm83X0JyMTlSS1ppREdqNHN3M0pNWDJOcWczREQwOU01QlFoSUdmazVadUx3RVpKZjJFNldMSkRZT0pRRERqQWpHcWwwb1lza25fUm9PY0F5dVRXcnhnX2hUelQwRjlzM3NvRlZ1RnZ6Y2dHQ2RkX0cwRGw4eHVyU1p0MkQyQmdmV3FGZzlHZkZSRUhtbzNuVnMyM2dHTGtydVB3d9IBvwFBVV95cUxNMHZ3cE5vc0tyemk4d0xiYUxJXy1sS3VCSFdKWkFpVTRHUDdmbWExeGN1OWtoamhUNHZsbkhyZHdoTDMwZ2J3RVRfRmg5cUNxdFZiNnpKQlRxdUNPU2xfaExJdXZxa3ZmM2ZQNWkzWVl1bmowTWRpUUpLV0FIWjh2QW8zSW5MYkJuSU5ubTRpeDdpOVZUblphQXVPVTBFb1ZMTThKSW9DaDFEYllLWkFSVmVPVXZINUhvcGxqZUtFOA?oc=5",
+    "source": "MARCA",
+    "published": "2026-12-12T10:44:01.000Z"
+   },
+   {
+    "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+    "link": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-12T09:18:58.000Z"
+    "published": "2026-12-12T10:42:58.000Z"
    },
    {
-    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-    "source": "NPR",
-    "published": "2026-12-12T09:18:01.000Z"
+    "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+    "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-12T10:40:43.000Z"
    },
    {
-    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTdGcHppcXdjRDZOYWhDYktDM09jWFo1ZG9pVFROaERXbHVDVFBYQ3RoM2M4YnE5eW4tY244cl9SeTBMSkt4TThPLV9tWUdyUFoyU3ZvQ1J5QWRWZndPZko1ZUx6TjJfWTNPbjhPbTZfNndBWEhUSUR6WEdhTU8tV3ljdEg1c0UyTWhJdVh3U0wweW9yYng3SFZTWS1xRkNRT3o2bDQ4WlFETlBOMFoyUG5YOUhjTGliOVR6MnUzX1dSdVBOdG9reVdsdw?oc=5",
+    "title": "Astronomers are tracking a \"disappearing ghost planet\": its vanishing could change everything we know about the universe",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMm1jcUIxa2Z0Y3NpQ3gyVVY4MzNKRVJyX21VemtwdkdTQUtrTzF1V2wwbFd3cjJGekg0bkZpcENQdlZheTZFdktXanl1VXNKNl9fT2diN1dEbmFrXy02a3NENkg4Zk9nSEZfa2Z5OXpjbHNnSzh4MjRQZTEwUmNnMGtZZkg5MzJTRVFlMWV5ZE9pTk9yOGJRQS14SktSc0ZXLWNzekRfWGZoa3owOTVRUWtFUVNPRHVHUmZVZTBEcWNuX3hYdHZmeUJVRGdib3Rzd3JTZTJyVEpCanhKSWR6b3ZkQm1Bdmw0Mm9ZaWp1VjZkdk5YNmg3b2tGdldEVjdCcWdmTjFNbm9HNEnSAYsCQVVfeXFMTWxHRXlIZ0R6V3d1ZzRLcTdoS3d3WXlndEJXeFhIUmFGTktaRGg1akdfbk4yckJ1ajBPODdYVk1LT1N6YXd5T2tVTFRRZXY3THR1WVJUUzNQQk1oamxOTkUwYmNCeG1FMktaakJudTlGS2RldFdQX2x6X082SVpLZWNnUUFNQzZiSHRoR3RpbS1pR0lUaFVOUzIwZDdCa1VDSDJmODN0WHZYZ0psLURvNGZmZF9Qa2lVd1ZoMzlQc1B5dXk3TW9iV052ZEN4WnRQeFNaeW9VbmYtbF9vZ0daeklpNUszN0Z5RWJxUWJMSnJTWlZuY1dUczFrV2MzLXJVc0NLNWpybFJYY0Nv?oc=5",
+    "source": "MARCA",
+    "published": "2026-12-12T10:38:36.000Z"
+   },
+   {
+    "title": "Ethel Caterham, the world's oldest person, dies at 117; the title passes to an American",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzFFTUlYcHQwMTlKYXNVMWwwNTZIbWFWeGcyMnRDMFVUbm9kNzdsbWFkdmpqT3E0S2JadUNBX0J2bkRWQXR0SFB0U181V25vdkZKVnlyaG1Yem5WSzVWZkYweGs4N3o3RzR3OWtnQzVOTEZ2X0dUb3lURUlmMGVjTXhLV0tDVHVHUE9oQkxGS3NxM1d3MDJWZEhSMkJzNEpnVHEyZUVpR0lhSlphUE9V?oc=5",
     "source": "Audacy",
-    "published": "2026-12-12T09:16:00.000Z"
+    "published": "2026-12-12T10:23:00.000Z"
    },
    {
-    "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-    "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+    "title": "Kyiv car bomb kills general, 25 people dead in ‘insane’ bus strikes",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjFWVkN3N0R1d0VicVV0T3k3dGZPU1FzcHpQMVQzb2NOVDlPTHl4ZVlQX0pxUUJGNjdFTmVCYm11M0NRMHA3bkYxa0htMHAzYU01VGdwdFBheHF0VlhXX2QwMVpCVTc5MzRvNk1aV2lBUVJ5VEhLZVRsTE5ic21IdkhxM3hGZE9pLUZiRE1RMk5leGFQUFVERHJreTVTWE1rRmVsQ0pJTlQ5OHdfSWU1Qm00RHlXZGNFYUh2YVZCazl1cG1T?oc=5",
+    "source": "West Hawaii Today",
+    "published": "2026-12-12T10:05:00.000Z"
+   },
+   {
+    "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-12T09:13:31.000Z"
+    "published": "2026-12-12T10:02:37.000Z"
    },
    {
-    "title": "India: When comedy is no laughing matter",
-    "link": "https://www.aljazeera.com/video/101-east/2026/12/12/india-when-comedy-is-no-laughing-matter?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-12T08:51:23.000Z"
-   },
-   {
-    "title": "Explosion at Serbia Defence Facility Injures 700, Official Says",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkxuQ1ZEekhpbVBWZEgtdk00Q2E0bnN0bW1SR0FvQzczcUVZc0lNUkowUzNnM3VCTjhIXzUydFgzODZvTXdkZmg2OXB0eWhLektvTUV3LUp0YmRNVjlBblRabnFlZFBXZDFWSlhURlJkR2Z3U2ZpUzFqd05RS0hROTlDY1dvVWtsMy1RNmtOTkRLWkRQOXFXa2M2eW92ejhYdU5zMTN5eFl5aHZXVS1QZURSSjVVMHM?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-12T08:46:00.000Z"
-   },
-   {
-    "title": "Large blasts in explosives factory near Belgrade",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-12T08:38:21.000Z"
-   },
-   {
-    "title": "Serbia live: One killed, hundreds injured as blasts rock explosives factory",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-12T08:35:15.000Z"
-   },
-   {
-    "title": "Blast at explosives factory causes multiple injuries",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVJiTWc1LVhqdlpzYkFjZFYxeVBLUHJVOUc1WEpIaWMzMEV4SzF0dWlTM0UzYnlobTJzNGZVQWN3REhEUjhSeVQwQTdGNVNpNWM5MDU1c1lYU2tzd0FkOGk1eE1KWDZVMktlTFFRWDJtNjZ1Sy1DZWF1ZWJkc2RNdjVhZXV2UnNnR0Z3VklPeTRsZw?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-12T08:34:35.000Z"
-   },
-   {
-    "title": "Japan Fans Mourn Death of Punch, the Lonely Monkey, With Flowers",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUFmLVB4ektrbW5BODRNX1kzOUhmZUVhQVN3YVBOUkwwS3BRbFVmWFpDT1dRU2hBTFkySzNncUdCa3d0bmxLbkhoaTlMczBpVXJOdDNDVVF5X1JmSFRkb0t1bG1fWUo1MDFGNlpvdE91cFhieVlNSVl1d3BqLTJuNGRWdTY0MWhvRmFCbW94VFBJb09NNHd4bDJFSUE5blExY2ZIMHB5YVJJYjZESUJ4NGs2dUFKRE0?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-12T08:25:37.000Z"
+    "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZHZnZkdRb3NWdEsyd0ZNYmlWVHNQQW1XcVhFM1ZDeThhQWNSRjFYbkZ3ME5nX0s1RzFfSW82S0x5ZThwSGJFdC1RSlh2c0xDekJ3di1aU0o0cjdyTU1GN2FybWhULWh4bUhtZjN2MElQOVBkR19sLTM4dThMNjQwdnhGNUF2WmtwWjhRM2RDZ2xEQkxyR0g5QlZheGc?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-12T10:02:00.000Z"
    }
   ]
  },
