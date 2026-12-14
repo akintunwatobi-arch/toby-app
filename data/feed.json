@@ -1,81 +1,117 @@
 {
- "updated": "2026-12-14T03:49:46.089Z",
+ "updated": "2026-12-14T06:00:14.890Z",
  "news": {
   "business": [
    {
-    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "title": "Microsoft cloud services disrupted across regions; company confirms outage; and says no evidence of cyber",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORGVzMkx2bWN0cHZDQmdqXzdOOTJGNFZIZDRpMnE2WVl3Mmh0bV9MQjlZaVdETmdQdFRBOGdsbjc1SVlXZ0Y0bGtvOUNyX1JobUpBX0Y2Smd6NDFubThjYWZCVkJ2a0x4SHB2cTVrYk5ySTYybTJXY1lyaXAzeWRWZHJUUlZ2QVRWaEd0NnpubGpjZmh1RlpLeC1VN3U2Q0UtTkJWTFlVdmEyeVhuRW9pdjZCUklnd2JuZlRYQmZKZEJDSlgzS0J6VGRTTjFnOWhObUpEdEdDWVhNWUgxenVldGJmcXJKN29OUVJhc1FoV2RfVnJWTmt6eGF2Zzl0SkpQd3RIV3NlNUtLS2FhMHBrUlpaYjlWS3ByQ0t4d0l6TEZTek5TVUpiYkMwZHlfMWlKZmJNMVoxRzhUOUV6clNCNGRFd9IByAJBVV95cUxQX1BOdjNJczlSOVpnZmJQUi1Vc3hZZ252cGdTRURqd2QxYmZWdHhPTVp0SFM1QmlFWlo2ejYtYWljNFh1MFJjX2F1VENHSmtDN0N4ajRvTmlEMnlfU1h3SG0xM2FYMi00dlNUcXdTVVY2QmxhcE4yR0FKdHlfeG9FSy1BR2ZhTS1jZldEdFpWWmVTR3BubU85WUlwNV9YbElmOGI0aktITnVqU1R1SFNqWHN4RFBmcFY5X09aN2VVS3piSVJaMG90bDdEQXMwVFFQWjhSYWhrUjFYb0NnN2w5UnZoT0Vtd1F1Q3NfRHlIdkhYMTdwczdReUdobk1Gb045dWdaaGRPLXIySEZpemFDeTlPVDR6N1pibDc0SnJ4b0N2dUVDTk9ScFNhb1h5SHF6b1p2QkdraUM1V1M4dThoWkVZdmNGYUZx?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-14T05:23:00.000Z"
+   },
+   {
+    "title": "SpiceJet Names New Auditor: Can It Unlock Rs 5,500 Crore Lifeline?",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNak8xbWR0X3ZYOTBUekdNMUVCNkZubEFCaVNrcEZ3RzF5Tl9RaTJNQndMRWE1WXpzVUc0MHNlaUlubEJVRExqejdoRE5SRVpiQnFTNU1RMEFqRFQ1Y0hCSEFEcGJoLTBpWGxhSW55YlNqSEhxMk9nbzMwLVJTcngyTXA3ZjdWdTd4Qll3YlV3cEUybUp6enhudXYweXFwN1hKZktpWWJRenFLemJqOG9FLUc3NEV3VndNdUg0TlhfZXliOXpmclhCcmNfUkdZOVHSAdcBQVVfeXFMTWh6RUFocnpnYjdwMHNxd01NdjV3eENtNWdHUHBvX3dhOURQejE2UEIwV1JJZE5aTkhjVDNRYWROcDgxaGRqQ2FyOVVlcjh2NjBHRDA3TDBLcUNuLWFtSDdYakc2M2h5QXhZaGlUNm1scmkyRDl1d3NZZUNtYXBhbEtPNVJ3Q3NZc21mejhxaEY2eFFGTGQwRlRBUHlqbkRWUnVOOUM3WXVYcmU5SjJhRGNFamUtT0FMSkVaQjZXVEVyeHljRmZ5UnFIT2Q1U1lVSWg1c3Z6c2c?oc=5",
+    "source": "NDTV",
+    "published": "2026-12-14T05:07:22.000Z"
+   },
+   {
+    "title": "West Hartford Business Buzz: December 14, 2026",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uWlBzbUxqU3lVRnlwRE5qdGtoMFA1NFppMEZzWXRYaS1HblhaT3pwYng5Zm5rRWYxZkFGU011V2tTdTdpS0ZBUjNvRldxMVgzdndVRnBkeVppOFhnX2VubmU0bDdhZXIzUzdDWkppNXc?oc=5",
+    "source": "West Hartford News",
+    "published": "2026-12-14T05:03:28.000Z"
+   },
+   {
+    "title": "BUSINESS BRIEFS December 14, 2026: Business news in the Berkshires and beyond",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1BTbkdEVjZHbXBZUlRFNUUzWldSOEdLYjNIeUV1RFFEN1RfZHNUdDBGVy10ZDAzMzVfWlo2c0lmY3RKV2s2c0Y1Q1U5SGdEWXMweVN6VVZkWVBPTGpyWGJWeVFPbzJaQXNDTGlTNTJjRGhKdzVvVVU5Qjd4SnFQTTlQYzBXNnFoWmNuNVRvM2V5ZmVKVEpUZ2NVRGxhaEstZzZienFDUXY?oc=5",
+    "source": "The Berkshire Edge",
+    "published": "2026-12-14T05:01:56.000Z"
+   },
+   {
+    "title": "Weekly Recap: Record profit and U.S. business crosses $250 billion",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1J5NS0zOXNBa0JjZ3dIX1NiUDF3d2VIVndYMXBOd2oyckotV1FLTFIxenQtcE42dGd1c2twOThlVGhSLWhhdFh1ZktCR0NhdU1iT1NlQ3J0bXVtaWRENllYSDA2UU13d1VBWnhhTGl1TnVzVkdyaGZzV2kyNWlucDFtYmJsYWxWYW91VDgyTFcwQTdkQVBwdUJiNzJ0b2NVcFdLbHhUckhWSDZNS0ZVV1FTa1RKc3c4cVB1bGxYN1pBQ0E?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-14T05:00:00.000Z"
+   },
+   {
+    "title": "IIHS Foundation in Biological Sciences - Lanka Business News",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyejJUTFdxT0pYNlNGcnQ4M09WLXdVLXpoVFVOX1kwUFhrN1E2MmN0Ti0zVUZ6QzJKUXp3?oc=5",
+    "source": "Howl.Link",
+    "published": "2026-12-14T04:53:23.000Z"
+   },
+   {
+    "title": "Severe Dengue in Children: Warning Signs to Observe and Actions to be Taken",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfWEZSQkhZekl3Z1lIalBKT3ZiY2F3NDJkc3M5U3B0dG1QVkhNbGYySU1zZ2FKVmtsZTBv?oc=5",
+    "source": "Howl.Link",
+    "published": "2026-12-14T04:48:48.000Z"
+   },
+   {
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-14T03:42:45.000Z"
+    "published": "2026-12-14T04:45:19.000Z"
    },
    {
-    "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-14T00:01:45.000Z"
+    "title": "Ribbon cut at Complete Golf",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWXdIQU55eFptWF83NWFFNUc2U0s0cnB6MnZyeEEzdkNoY1U4WnQxLXp3YVJwTm5LRG9Vczd1R2hmOFNGT2ZQZC14UmNFN2tBaGZmdlBfbFpjVUFXU0NjbG53dGpncHJ4UlNDckFQNEFnT3ZDN0R3RGt0T0dYQ25LWVVvYlR4ZG9fS2FYNFBWdm5xU0J3aGh0QWI1ZU1GNWgzWkRsMUktWHUyN1ROYUM2ZlFCQlVtVDFHdGpYRkNTTU55ZEoyOUpkTTJMSjVmWjJ5Q1E?oc=5",
+    "source": "GreenevilleSun.com",
+    "published": "2026-12-14T04:30:00.000Z"
    },
    {
-    "title": "Should India's bank customers be worried about their money?",
-    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-13T23:34:11.000Z"
+    "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T04:19:50.000Z"
    },
    {
-    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T18:15:00.000Z"
+    "title": "Asian Shares Mostly Gain After Wall Street Halts a Global Sell-Off",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDlLTnVpZ3ZobVFNWWhQM0ZrdjNYV2VqQlN3X292WG1PLXdVQUpQNTJsaU04bkZhcEZuc0JrMGpIRjBhMm1LMTVpNlB2UnJxd2hrZ0R0Z1dSQzYyQnNWZDZ6ZW4zZmszN2UwSjhTS0hCcUUtSktFN2xkNzkyaHBpSnJSRFFseHB6bGtKcTFucmJCajdQT3hYMG9vU0VwbGlSelYxUmVxeWVVUmk4MFR5SDNBTGFZdzdGdC1rOGFxVnQ?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2026-12-14T04:19:00.000Z"
    },
    {
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T18:00:00.000Z"
-   },
-   {
-    "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-    "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T17:30:00.000Z"
-   },
-   {
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T17:00:00.000Z"
-   },
-   {
-    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T16:25:00.000Z"
-   },
-   {
-    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T15:56:00.000Z"
-   },
-   {
-    "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-    "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T15:00:00.000Z"
-   },
-   {
-    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-    "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-13T14:00:00.000Z"
-   },
-   {
-    "title": "AI is changing how shoppers find gifts this holiday season",
-    "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-    "source": "CNBC",
-    "published": "2026-12-13T13:00:01.000Z"
+    "title": "Why Smart Retailers Plan for Their Forecasts to Fail",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXdSVnpJVWRQT3ZxcF9BanV5MmhLWlhiWlptU1JFLUtjRGFHM1hjYTRSR1lUZTUwdVN4NmpPS1Y1TTNvaTNqZFExUXRpMkY3UXJYRzZNS0puNUhjejZPOG1oRDYzNWQwdW5iWU9tV2NBejczN082RE9EU3p0WnRLMmVDVFBVRDREVk5lYVJDZEtna1FPdU9zZnB2MXVtMm1GdG5Fcjk4aWdnNVpkQ0xsU3Axd0E?oc=5",
+    "source": "Nanyang Technological University - NTU Singapore",
+    "published": "2026-12-14T04:10:30.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "Capcom Announces ‘Resident Evil Requiem’ Prequel DLC “Echoes of Spencer”",
+    "link": "https://hypebeast.com/2026/12/capcom-resident-evil-requiem-echoes-of-spencer-game-dlc-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-14T05:29:12.000Z"
+   },
+   {
+    "title": "Watch the Explosive Announcement Trailer for FromSoftware’s ‘Armored Core Prisoner’s Vigil’",
+    "link": "https://hypebeast.com/2026/12/fromsoftware-armored-core-prisoners-vigil-game-trailer-2027-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-14T05:24:50.000Z"
+   },
+   {
+    "title": "New Balance Unveils the Snakeskin-Clad 1890A \"Pink Eraser\"",
+    "link": "https://hypebeast.com/2026/12/new-balance-1890a-snakeskin-pink-eraser-official-look-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-14T04:20:28.000Z"
+   },
+   {
+    "title": "'Forza Horizon 6' Heads to Okinawa in New 'Racers Paradise' Expansion",
+    "link": "https://hypebeast.com/2026/12/forza-horizon-6-racers-paradise-expansion-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-14T04:19:26.000Z"
+   },
+   {
+    "title": "Capcom’s ‘Resident Evil Veronica’ Remake Locks in a Fall 2027 Release",
+    "link": "https://hypebeast.com/2026/12/resident-evil-veronica-remake-game-second-official-trailer-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-14T03:47:03.000Z"
+   },
+   {
+    "title": "Marvel Studios Releases 'Avengers: Doomsday' Official Score Featuring 15-Minute \"Doctor Doom\" Track",
+    "link": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-soundtrack-streaming-release",
+    "source": "Hypebeast",
+    "published": "2026-12-14T03:44:07.000Z"
+   },
    {
     "title": "Gotye Sues Doechii for $10 Million USD Over 'Somebody That I Used to Know' Sample in 'Anxiety'",
     "link": "https://hypebeast.com/2026/12/gotye-sues-doechii-for-10-million-usd-over-somebody-that-i-used-to-know-sample-in-anxiety",
@@ -111,190 +147,154 @@
     "link": "https://www.highsnobiety.com/p/adidas-stan-smith-ballerina/",
     "source": "Highsnobiety",
     "published": "2026-12-13T21:08:34.000Z"
-   },
-   {
-    "title": "Nike Winterized Its Techy Runner. Now, It’s a Saucy Suede Sneaker",
-    "link": "https://www.highsnobiety.com/p/nike-zoom-skylon-11-kettle/",
-    "source": "Highsnobiety",
-    "published": "2026-12-13T21:05:47.000Z"
-   },
-   {
-    "title": "Ben-G’s Chocolate Nike AF1 Skate Shoes Are Just as Sweet Without the Logo",
-    "link": "https://www.highsnobiety.com/p/ben-g-nike-sb-air-force-1-light-chocolate/",
-    "source": "Highsnobiety",
-    "published": "2026-12-13T21:03:48.000Z"
-   },
-   {
-    "title": "Nike’s Iconic Air Jordans Are Swooshless “Bottega” Sneakers Now",
-    "link": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-black/",
-    "source": "Highsnobiety",
-    "published": "2026-12-13T21:01:24.000Z"
-   },
-   {
-    "title": "The Nike Vapormax Plus Beckons You To “Just Do It”",
-    "link": "https://sneakernews.com/2026/12/13/nike-vapormax-plus-just-do-it-ja5336-010/",
-    "source": "Sneaker News",
-    "published": "2026-12-13T21:00:17.000Z"
-   },
-   {
-    "title": "Nike Sends The Air Max Plus To Chapel Hill In “University Blue”",
-    "link": "https://sneakernews.com/2026/12/13/nike-air-max-plus-white-black-university-blue-ja4591-100/",
-    "source": "Sneaker News",
-    "published": "2026-12-13T19:00:38.000Z"
-   },
-   {
-    "title": "Jordan 4 “Pink Thunder,” Tekken Air Max 1, And This Week’s Best Releases",
-    "link": "https://sneakernews.com/2026/12/13/sneaker-releases-december-13-december-19-2026/",
-    "source": "Sneaker News",
-    "published": "2026-12-13T17:00:42.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Should India's bank customers be worried about their money?",
-    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "title": "Why did Microsoft Azure go down? 5 things to know about the major disruption",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-14T05:47:54.000Z"
+   },
+   {
+    "title": "Microsoft cloud services disrupted across regions; company confirms outage; and says no evidence of cyber",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORGVzMkx2bWN0cHZDQmdqXzdOOTJGNFZIZDRpMnE2WVl3Mmh0bV9MQjlZaVdETmdQdFRBOGdsbjc1SVlXZ0Y0bGtvOUNyX1JobUpBX0Y2Smd6NDFubThjYWZCVkJ2a0x4SHB2cTVrYk5ySTYybTJXY1lyaXAzeWRWZHJUUlZ2QVRWaEd0NnpubGpjZmh1RlpLeC1VN3U2Q0UtTkJWTFlVdmEyeVhuRW9pdjZCUklnd2JuZlRYQmZKZEJDSlgzS0J6VGRTTjFnOWhObUpEdEdDWVhNWUgxenVldGJmcXJKN29OUVJhc1FoV2RfVnJWTmt6eGF2Zzl0SkpQd3RIV3NlNUtLS2FhMHBrUlpaYjlWS3ByQ0t4d0l6TEZTek5TVUpiYkMwZHlfMWlKZmJNMVoxRzhUOUV6clNCNGRFd9IByAJBVV95cUxQX1BOdjNJczlSOVpnZmJQUi1Vc3hZZ252cGdTRURqd2QxYmZWdHhPTVp0SFM1QmlFWlo2ejYtYWljNFh1MFJjX2F1VENHSmtDN0N4ajRvTmlEMnlfU1h3SG0xM2FYMi00dlNUcXdTVVY2QmxhcE4yR0FKdHlfeG9FSy1BR2ZhTS1jZldEdFpWWmVTR3BubU85WUlwNV9YbElmOGI0aktITnVqU1R1SFNqWHN4RFBmcFY5X09aN2VVS3piSVJaMG90bDdEQXMwVFFQWjhSYWhrUjFYb0NnN2w5UnZoT0Vtd1F1Q3NfRHlIdkhYMTdwczdReUdobk1Gb045dWdaaGRPLXIySEZpemFDeTlPVDR6N1pibDc0SnJ4b0N2dUVDTk9ScFNhb1h5SHF6b1p2QkdraUM1V1M4dThoWkVZdmNGYUZx?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-14T05:23:00.000Z"
+   },
+   {
+    "title": "Microsoft suffers major outage: 30-plus regions impacted, ministry of civil aviation issues advisory as m",
+    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVWJVUXY0UE5ITE9qOUI4Rkx5eE9qZ0oyR3N0TGRjdGEtZFFZU2pKQUxpVFdmSkhTbHdJcXZMemVsWS1MbllTNERjNmFsTjRscHVnWm5FV043SGlra19yOEVsaXF2YTNoeTZSTU9ZSVdSYjFDV0FtZVFlNURKRUNNN2pKVXVCdlljWUlDNFowOG5LU3Roa0FEM0JjYndId0tJRDVfZTljSWJsUHlGUGdWLXhLY2FMT1c3cmpjUW55Z01SWTZacF92MDh0Vzc1cnFHcV84VmJrN0FmLW9YYW8wYWJlc0tqWWljeU9yUnFoVUlMa1NtWlJzYXBua2VkTlhabGtUamVPVVhSdUhEV3VnQVB1aEpxNk1BMm1LSDhkN2syaHVUS2hzZzZ1R1VsRC1rdW82bW42NjRPNm16c2V2dEJnUXBMd9IBywJBVV95cUxNWTVZZGhjLXZYTG9PX1BKb2JGSFdaTmRIelpBVVItcENQX2dkSEQzUUZjcjR1LU8yeUJBeWxsX3hBc2gxSVZWaWlPOW9tbVNKQ2xLdlctYUhJYXlIQU9qMWR4TjVKb0EtT3hqV2JnUklUTFRRZEdzRllaa1diM3psM1lhcm41NnFOM1RmbXJCNUg1WDBnSllkeFZRWHo1bEx6ZWc5TEZ2X1pkVmVfNmVlSW9kWC0zb0RyZ1FxbWFlRno2cnktSnRUekxBRVp1blNDcWR0TDQxSHc4TGI4Z3I1SFBRVzBXelJOSFdYMHN4VDJkVVBabzlUU0VFOURTaWJMLVkzZTVDcXozcE9RZnM4WXB6Xzl3OW9nTE5Kd180YlpYeVp3Zy1qRjBqRERyV3Jaak5PcnJHeG9jRXZvbHNpSEFHcmV2TWVJeEZ3?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-14T05:18:00.000Z"
+   },
+   {
+    "title": "Meta's WhatsApp, Instagram, Facebook down as users report worldwide outage",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFF2Q1dGb2Y4SkNZRFMxdUFGVUlQcEZFd0JvUXh2OEl0RV8xckFINmlKbHA4c3VIREtpdXdMMmdKY2tPZ3B6LU1ZUzdXa2pRMU9oOGZrYkxoWnhYVXdRMU9kWkpYU2VLNHZGa1BLdU5ubmZCX2VmcUZuek95a2tsTHpFSkxnZ2tQZ3YzMEFWaXhHX3JZeFRtRUE2aHlvZ0JtVFdUemtuMGZsQk43OVRfdDVwRnVTR1gtMlNFWGVpby1TdThtNGZGNE95ZVh5X2dxU3EyWlAydkI4WmQ1M1V3MNIB5gFBVV95cUxPQk1DaGcyWWVXcHpUMzFab000VzdWRU9pRzJoaDluU1lOSFVoVi1qdUQ4UV94RTFCNVZ5M0tYOU05enhGZzJyVzI0czZ0QUxJbjNLTWNMVVRKa3l3NWpGelFXN2NRTlJCSWtOeWJwa3FxSkkzd0luT1hWQWpiUzB4dTB6VDJuZmZ2c1pURTh2UlhqdnpmZ1RZSXU2MnVVcWhQbHpkdjdtYnBEaENKUDljMHNTS1Nza1ZnTjFaVXRKZUw5M2dpM0t6LWhKM3lVVWZpNTJadFRiRWVTTDlINVNqSjVGNVp0Zw?oc=5",
+    "source": "Business Standard",
+    "published": "2026-12-14T05:13:12.000Z"
+   },
+   {
+    "title": "Building the Next Generation of Health Leaders: How Research, Emerging Technology and Human-Centered Skills Can Prepare Students to Strengthen Care in Their Communities",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS3dMVXEwNF9zLWhsYS1jR2t2UFhNSzNRM003Um5ESnhadDlDTmZ0TEFBNWpmRV9PUjQyMWZlNFdVeUtldEpGcjc5MUp1aHg4bG5Rd0lUZGFhcE56bmtwY0lGd3hMWUM2WEpGdlVaUWZTbmxtcTQzNlMyWnlPWVpMUkt0M2NUR0s2dUdsaFFyOVBrVEZPS094ZnlIa09XazJlSW5JYkpySVVaREdSZzZKQ1haUHdrT2g5UGxZYjVNYVR2Wm1abHYyU0Jjd3c2WHROcm5VejVOQndFZG1jUnJuMjJYQ2NnNkJ4WEw4QklqYUhqVmNJVTM0?oc=5",
+    "source": "Halston Media Group",
+    "published": "2026-12-14T05:00:11.000Z"
+   },
+   {
+    "title": "Tera Probe Inc (6627) Share Price Today, Live Chart and News",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45cWlBNmNqVFhlRGlvODNmb2JNN19ia1RvS00yR1J5Y3lUNDA0YWl1WTJnblpwQzcwc0g0V3BoVzk2TjBPWkxOcWdzTzVQS2lIN1RxcDRwZDlqNWM?oc=5",
+    "source": "TechGraph",
+    "published": "2026-12-14T05:00:08.000Z"
+   },
+   {
+    "title": "Prague assesses nine sites for new science and technology parks",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEV6VUZKcjI1bF9IWDdnUnZGTVQwWGtfZG5vMDNnQ1c1ZmxHNW9PYWNDZ01PYWZWa2lHOERrLXY2em82d3pZTGNVRGRRRTRVTlRZZzRPWFhuWkVoQTBrUERNR2ZvQWhWdjJTd3dQcFROWXhOdXZMMDhuYVpYUUZoV3FIdEo4Z3hhaUJ4Qmhvc3NUYUdSWFF2Q2FIZTVpcGtTbWRGLTFJTQ?oc=5",
+    "source": "Prague Daily News",
+    "published": "2026-12-14T04:53:00.000Z"
+   },
+   {
+    "title": "Facebook, WhatsApp and Instagram down for several users, online complaints spike",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnQwMDllOTM2WGk0SDdxVEJ6alZjWXVYZU9QTWZjcnBwZVZ2V3NVMW1HUVZfS0xUZFlpSkoyd2tUemJ0ZmI1Rm9tbklHOGZCZjdQbVowVUJCVTlRRzlidG9VbGVybWxaU193Qy1OcE5fT3NNN19SSGV1M3ktVEp1ZEFyeG00WEl5Ty1zY2Jubk9SeTRtWEVmNnNFVTFVd28yd2lNWVVwczhPTDFKR1VSTEZ5ZEk2TjBocVgwSjNGWDFoWXE0eG80MGVzcHRPN1dMZ09Fa3czWHZ5YmtpSlZEU2trRWlJZ9IB7AFBVV95cUxNOHpoVUFmdDFUVWh5bUVOd2k3eVpwa3d2WEtyZVR5bGlLa0FUMkxMUVdvbDl6QXRNbWhXSzV0ek5SMzVFVEhhX2VhTTB5TjRtaGloWnBYT3dFRDdUMFpBMmt5bWNGWklzdWp5Qlp0NjRaYlg1c2NrQldiX25kUFp1M2JLYWYwUWt4cEVzeWZwX25aN1E0S3FHR0E0R0dVbTRmODNaRE1QUkNUNEpWSG5mZ1JxS2hhUkNCQi1GMGdPTnh4bEo1U2xfUzhBSUxYSjFsM1ZManpoV1pJWGNnRGZ3RGtoWFZFV252YXNGTw?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-14T04:48:20.000Z"
+   },
+   {
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-13T23:34:11.000Z"
+    "published": "2026-12-14T04:45:19.000Z"
    },
    {
-    "title": "Justice made more music for GTA VI than the rest of their albums combined",
-    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-    "source": "The Verge",
-    "published": "2026-12-13T19:43:13.000Z"
+    "title": "WhatsApp down: Thousands of users report issues with making calls and uploading documents",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSkczVzAzbkt3ZXVtYUktbm9YcEcwYS1YMEVjblBBQTlaeldUTXNlVW9xZW1XVVJUNTBWSjkwdGktaFVub1NNdEY0eWZCbEI3b21IQ2FuSDlmUE9KNFFIUzctVjJING5TbHdVWXBYZ25nNlpMNlJqWV85YXNhaHVGQWl1X1JOZXk5R1k4cjVWVVRURDl0eXE0MEJwV0w1VV9EWWtaVVk4R0U4SGFQeWRpT3VpbDNxLXJzRkJVQ05CWlUyYnlyaHhZUTBWWXVaT25jQ0ZGME9pbXpaQVNpSlhCaFAxc1lQQ0E2bXdZM2p4LVNSdGQycXJtbnVB0gH_AUFVX3lxTE5Xa1RyZWVLTlRQTWl0S2dUYnN2UExSRkpzTVhkeE4zWWdRaU13MjctV3VZcFozdDdHZkV4d29CMzR6UFlKcmx0d2lKN0VQblZSRlk0czl2cDdNeHFyVTNNME1UWUIyRDRoOXNCYVctT0NmZkhGem85d0MwamI2X2pSbXJxTm5LUFoxQWh1SVMtRU1QN0ZYLUdDbERwMG5NVHJTT01QVE9mUWRKZ203WjdNcm5tdExaRm1QN1lkVkRGd1BtRWZWc3BaLVpGRXZJckNPeF9FOGRpQ2ltMlU2UkdQRDV6Ui1kN3g1bmVab0x3VUNGVFNRLVUyVEhIQ2pKMA?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-14T04:43:00.000Z"
    },
    {
-    "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-    "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-    "source": "The Verge",
-    "published": "2026-12-13T15:34:23.000Z"
+    "title": "WhatsApp, Facebook and Instagram down? What we know about Meta service disruptions",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdV9zTnpqdTZXY0gtLUhxaHg4Y0s2VFNBZGhrZWRERm5oX19heHB4SEZMa09PaHN0SjFzNXMzamhYQ3I1U3FYOE13a1d1aGZqTHhHWkc5VlZENWVQbGJtQ1luRTBEOGFCQUZZdVN5a1V5RDdxT2ZwUmRlQ1MtOTNjWGxGTW1idUJBVXVpZWRkVGp1azNhNHVCdkgxWG5FRnJUQ0JycGdLNnozdFdsMXF2RWczcDJ2dHRFcDhEOVN1RdIBxAFBVV95cUxNM0ZUNTFub3dtVkdfVTRLMEtKeGFMVFVQZ3dRaTJjNDZJMlE3M21PMXk0UGJmQVgxbUZFNW1zZnVhNUc3MnZPQmR3TWctY0VrVmJsZE1jM2NreGdKZjFSTVVuc1BDNUxSRkxwZEx2NGVFbV9QaEN1d0lLWWdnMTRSRHZ4bUFSVzl2dDlQclBYZlNmb3ZUNGw0LTZzXzh5TnpMeE5OZzhlODNjZEN3Z1RtSGpTUXVxbUxPVDRIQlRIS1Z1Y2t0?oc=5",
+    "source": "News9live",
+    "published": "2026-12-14T04:41:53.000Z"
    },
    {
-    "title": "My favorite albums of 2026",
-    "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-    "source": "The Verge",
-    "published": "2026-12-13T15:30:00.000Z"
-   },
-   {
-    "title": "Sega wants players to vote on what franchise to bring back in 2027",
-    "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-    "source": "The Verge",
-    "published": "2026-12-13T15:28:44.000Z"
-   },
-   {
-    "title": "Boox’s Picco takes the tiny e-reader crown",
-    "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-    "source": "The Verge",
-    "published": "2026-12-13T15:00:00.000Z"
-   },
-   {
-    "title": "Why I’m returning the hottest cameras of the year",
-    "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-    "source": "The Verge",
-    "published": "2026-12-13T14:00:00.000Z"
-   },
-   {
-    "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-    "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-    "source": "The Verge",
-    "published": "2026-12-13T13:00:00.000Z"
-   },
-   {
-    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-    "source": "Ars Technica",
-    "published": "2026-12-13T12:05:14.000Z"
-   },
-   {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "source": "The Verge",
-    "published": "2026-12-12T19:13:02.000Z"
-   },
-   {
-    "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-    "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-    "source": "The Verge",
-    "published": "2026-12-12T18:00:00.000Z"
-   },
-   {
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "source": "The Verge",
-    "published": "2026-12-12T17:24:57.000Z"
+    "title": "UK use 'Israeli' technology to recover deleted messages from pro-Palestine activists’ phones",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DOWk3S01qNkRvcHY1ZVRuc2syYVhXTTc4S01wZk5OUHdaX3RoVGJWWmJHMldydXgxbm83SFZab0tka1hqMXh6Qg?oc=5",
+    "source": "Roya News",
+    "published": "2026-12-14T04:26:02.000Z"
    }
   ],
   "world": [
    {
-    "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-    "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+    "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTZxVERiQkt1OTlIemxSempwbVNfamZ3ckZ0aTBneWZfb3FwMEs3ZFNmbThpQ3U0cTViQzBJZjcwaGxObV9pN0djN2pMVUZDbk53UHZpclhmOS1hYjhFTGtQY1pGRmw1UlJfTzBURVZLd0FBU1ltQlRoUmpIaE5YRk5PbEVWbDNOM1F2OHBadmxBaWRxRWM0c19QTGQxTzVNUHgzNw?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-14T05:48:45.000Z"
+   },
+   {
+    "title": "Iran claims drone attack on Kuwaiti airbase",
+    "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-14T03:41:08.000Z"
+    "published": "2026-12-14T05:35:32.000Z"
    },
    {
-    "title": "Earthquake in northwest China kills at least 39",
-    "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+    "title": "How anti-Muslim hatred was made respectable in the US",
+    "link": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-14T03:02:15.000Z"
+    "published": "2026-12-14T05:32:24.000Z"
    },
    {
-    "title": "New dawn for Italian football after under-17 World Cup win",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
+    "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-14T02:52:21.000Z"
+    "published": "2026-12-14T05:31:51.000Z"
    },
    {
-    "title": "Forty Indian coal miners feared trapped after mine explosion",
-    "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+    "title": "Merriam-Webster declares 'agency' its word of the year",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNjhtSTFSdmFCaG5pQlp5QnJrRENmSVgzTzZ6QVoxLUdYaVk5azg4NzNqQnE0Ym0xaVI4TFFUaVhHQ2hBUzBoTWttNWNIWjhVaE5FZlVHSXdtYTNsemNvTldEWV8yeWRZazlWZkNaYWsxem13MzZqcWhVYVMtSjA2dlY2TlVVM1kyNElpZEk4TlFPcWExRWc5SjliM1FiMDBqb3ZHcmloUTlNaTk4LUNSSkQzc2tGaV82TUhTeWVBRDEtbTJBSjJ2R1M4OVMzM19XYmhuY3BJNThicWZMUkpYZExNTTBUZnc?oc=5",
+    "source": "Beloit Daily News",
+    "published": "2026-12-14T05:26:16.000Z"
+   },
+   {
+    "title": "The top photos of the day by AP's photojournalists",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbXVIcDRlbmNWM3JKdHZldnEzMGVVWVhZVG03MXBMSThBekxHQkNEYmIxTWRRU1NtbGdud3U3NXJJWXg4ZDVaMFpuLThSMm5NSldTTHBCZVlPNUhfOWhpWk9YUlRQeEVWUlRqNlZkU1p5MGY3Q0tJQy0tdGRaYnVRM2xydktOVFpwSElEdUtCbkdJTzFxM1U0eVh0WjkyZEVVZk5BNk1sc2luc1pRZmtMZVVqVHhsX3dncVh6NTdZZG94bWtOZTJhOTN5OUxUeGpRbzc2ZTJYZlVEZkNQeVNLYw?oc=5",
+    "source": "NewsChannel20",
+    "published": "2026-12-14T05:22:11.000Z"
+   },
+   {
+    "title": "Arsenal transfer news: Real Madrid star Vinicius Jr off the table as club draw up eight-man January shortlist of forward targets - Paper Talk | Football News",
+    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUm1Ibldra0lkZlo2MVJEU0wxNHAxZWFXaTVPZU5BRGNTRnJ3TFc2aGs0UFBUa3RKM3YydVRVLWRDMlZwUkNac0lxMUhHUnhSTG1kLVhZTnJvU3N2bzVmQTFXYng2UFF6SFdydVF2bjNHSGNOdFVFT2xjZ3dZekpSdDdJX0xWeTRVYVFUUG15SUlsMGdOLWhHc0JCQm9PTXRYVE9zZGRpWlp2czd1eXFGRFJlTDJiYTZHcHQ5MVdrdzRLSi1xUzZJMDlud2JSZ1ZZVXdOQ2tXNzRSTFEwR1BMUlZkNzIwQ1JCMlozNUtzN1BlNnhoWVgzN2p0NWdlNThoZXhyQjdIZ05QS1JwMFR2TWJJbTVwdFJOVUlkd3MtSTZxRFFEZG5GOEd3?oc=5",
+    "source": "Sky Sports",
+    "published": "2026-12-14T05:20:48.000Z"
+   },
+   {
+    "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T05:18:08.000Z"
+   },
+   {
+    "title": "Death tolls rises after earthquake hits northwest China",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-14T02:15:28.000Z"
+    "published": "2026-12-14T05:17:33.000Z"
    },
    {
-    "title": "Israeli teens confronted after spitting at Armenian monastery",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-14T02:12:27.000Z"
+    "title": "Death toll rises to 61 in earthquake that struck China’s Gansu province",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVUFxMmtZTjNsX2p1Zm1kZmVqc0xJVjBOTmx5R014TTgzdnZyV2QzQ0dVNXRlckV2RC1HZFFoZU12aW5rZFdxeEc3WmYyQloyZU1ZVVY3bENiS01IRVNBTjZ2U24tUFYtajNWaWlBX1p6d05pbmVGMl96TGVCVm1sYW0zQ1owaVB6WmFNSmtfYlA2YzE3dmZEZTR1MW1kOFpsbVpMc3FtOU90eHM1VHJzTUZ3OFY1c3hfRHhEcW9naERmUl9KZzFZSnVLS1I1M29lX3BSQklURzhNRG1HYkppWGNNcDlUZmFoWEE?oc=5",
+    "source": "KTVN",
+    "published": "2026-12-14T05:02:18.000Z"
    },
    {
-    "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-14T02:10:26.000Z"
+    "title": "YE Pop Culture",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkdUUHNmM3VBOGRPeTh3bmtYbFlfTXlZbEk5VWt4SGRZX3BoNlVsZFREbVFTTWRJTkpmY1F3OVd5WGY3dXZoTFF5Q2loV25NVzFFMkNjaTc1U1ExS1ZlN0x0MmNyX3Y0ZDZZbEtrNjhxVmdyVl9DeDFzbnk3Wk9OMXJGMWRzNS1pbDVVbHhlTFpkUXBYYThOQVJmdXlpdi1JWmc?oc=5",
+    "source": "WV News",
+    "published": "2026-12-14T05:01:32.000Z"
    },
    {
-    "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-    "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-14T01:45:17.000Z"
-   },
-   {
-    "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-    "link": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-14T01:38:28.000Z"
-   },
-   {
-    "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-    "link": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-14T01:27:34.000Z"
-   },
-   {
-    "title": "Burnham will call out Putin if he joins G20 via video",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-14T01:18:38.000Z"
-   },
-   {
-    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-14T01:08:02.000Z"
-   },
-   {
-    "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-    "link": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-14T00:50:50.000Z"
+    "title": "Saudi Arabia Houthi Headache",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUw4RmYyaTRWLWE2TGZXdUZacExjREdlMDhDNGgtRU5xN2tZR3RPbFIzQ0JiQjgyTFBVYTNoRndIeFZ2XzQ1ZW5PMWxFYTRMRHlFY296a0ZRTWVXdDNCWXRWbTdLSEVjbk9PVTE4R0g3eDEzX1hfb3ZkblZCbkNiMG5SLUY4bDdtSm9iYUVmS3hOZGJUMWl1Z05tQktlSzE3a2FsVXpBZHhJVFhHeXdULUs4RU8?oc=5",
+    "source": "WV News",
+    "published": "2026-12-14T05:01:30.000Z"
    }
   ]
  },
