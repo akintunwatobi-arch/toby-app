@@ -1,86 +1,104 @@
 {
- "updated": "2026-12-17T22:03:15.485Z",
+ "updated": "2026-12-18T01:29:31.495Z",
  "news": {
   "business": [
    {
-    "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUFCc3dXbHpKOEk2WmVPTlpzTVFxckVUbG5qbVRBVWV0Q0pJY2JNb0xXMl95VmhtWVNYNS0yOHhnaW1odUMwTEZfMk0tQlVLWFpwNk9aN0hzM1ZkNzlBdUNIUHV2aVZrX3hKRVQyY19GQTJUZHh3LUtNNm5PYzZYUnNmNnhobUZfcU1taVZOcVhUdXNTd0F1ZlJ1b1gtY0Zyc2dkM240VTVndlFra2Vhd1l3ZlVkTFNzbnFGdTJWbFJaRzUwcU9Z?oc=5",
-    "source": "NBC News",
-    "published": "2026-12-17T22:00:37.000Z"
-   },
-   {
-    "title": "Why Most AI Rollouts Stall — and How to Get Your Team to Actually Use the Tools",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUVuaDNjWjFkN0ZJXzU5MjdPR2dvZ1pfNTFVT3JYMV83QlF0Z0ZmTzk1bjJzVExRRHZRLXBBNVppamMwV2hUdjRMVXotaDBVUFVyeW9wNHRzQ0RWaldtSlVRTnowa1ZUZ3hFTUIzSGgzazgydFFxV3dyeHJRbXpERnBGdFl1UllUUlBfZHNCOFJrV0J4V2VMdEx2bElZbnc2d0RHeUR1ZjZra2g1N3ZUUzV5aXNta1NMYWM2ZQ?oc=5",
-    "source": "Entrepreneur",
-    "published": "2026-12-17T22:00:00.000Z"
-   },
-   {
-    "title": "Census data flashes a warning for Social Security and healthcare",
-    "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-17T21:47:00.000Z"
+    "published": "2026-12-18T01:08:00.000Z"
    },
    {
-    "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-17T21:44:00.000Z"
+    "published": "2026-12-18T01:07:00.000Z"
    },
    {
-    "title": "Americans are turning to GoFundMe to pay everyday bills",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkg5Yk5NdW95dVJ1VGhLSGp4N0lreVFzV1puOHNqY0l2S1FDdGxLWVg0RnZDTW8yQm9VVXdJRjhoOW1SN3ZzSk9QSVRTYVB4ejJ2c2xzcDZUb3hSNlVkdmlpNG1WaEY2T1Nua25ra3NlQVFNTEVydHloc0plTXpyNEpyM2xyMHBUTjdVRDNFSFhtYkhOYUVmZzJlY19XdWp0T3dTM1RxQ0NLSDZ5eS1MRA?oc=5",
-    "source": "New Hampshire Union Leader",
-    "published": "2026-12-17T21:38:58.000Z"
+    "title": "Hawaii Tourism Authority reopens CEO search after one of two finalists withdraws",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0RjSTlsZ1cxRnowQmJ6RjcwNzBnbnUyc0VvcW0yS25jQ0RSQUd0WEdoRTFVQ05TRThPWHdpUVNMc082cklRRWhqMTQzYk5XQ0RNbkN4aktUN0I4SFhOSEpXNWs3am9TSEphdHZIR2VNSmJwaWtWWFAxUU1SYWRybDRCOGNBeFQxNzRDd2tlNmxGZ0EwdVNxaEloM1NHazllZTZpdW5sNDk?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-18T00:53:00.000Z"
    },
    {
-    "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNDUzQm5TQ3ROMmpmVXlkNmlQdkFxNkUydGZzUE5nRlNlZlo4a2Mwc3Jpd0k3cmVKTGZxT0pfRDNqVm5JbjJZZEhsZVQtTFF0TVFnS254N1ZyQ3FuWlE5ek1ZRUo5ZXU4OVdiRjRMVnY3NlVyVXczNWZlQm5qalI4bmwwY3V0d3JIRjNDTkx2Vzdka1dVWERfVnVjak5ZYWdiWVFEck9ETmp4MVlwWEJtaGduNldYaS05MzFiZHV4Q0JNQVV4ejBkOFNtNDFxMDRaMFZFbQ?oc=5",
-    "source": "News4JAX",
-    "published": "2026-12-17T21:37:58.000Z"
+    "title": "Luxury lifestyle brand opens third store, returning owner to the island that raised him",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1FEOE5hOWpwcEYyeGNNY3JMZnlpS05ua1lja0lZOXduVXpBN1padDR5OEpHeFJaZzZhcmJ0YmpIRlBVWHI0U3BmRjlpMkpySUxtS0hWcmFRUHdibHBzSkd3SHNYak9DZ1EyNzU0aGRPSm51VE50Z1VZeDlzNnJzY3pZcTMybk9ZTkUtbUFSSmVfeVpRZFRPQ2NSZC1YNUJkOTJlNk5zbTM?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-18T00:47:00.000Z"
    },
    {
-    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-    "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-17T21:28:00.000Z"
+    "title": "Semafor hires Williams as Europe business editor",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmZSVFdEclJ5dHFrY1I5VWNxODRrOUN2VUxxRy1kN3VYYXBMY2NZRndPS2IzcHBPd2gxcWZyNVk2S1U1dzNZTHI4SGpyN1hGcV9EQkNCS1RPMTVfa3ROM0hfVHRKYXd3RWdKUTRYaG0wNW42cjlMYnBDdVJxOWtjUURNMXgzZWZFaFVhZ3NZYk8?oc=5",
+    "source": "Talking Biz News",
+    "published": "2026-12-18T00:45:48.000Z"
    },
    {
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "title": "Hawaii restaurants face power bills up 50% or more as costs pile up",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczZ1ckxZckU5S014UGh1c0hJNndCTF95Q2cxSlJSRHhjbnNOZGZLTDlWUUgzVUd6UGNDMGdyUlotWmZQV295enV6Q3ZvS3lLVm83Ym9qbG8xLUFTa2ltNXhnTTEzTk5Bd1NJMktLLXlLNEF5UTNVZVAyeEdfb2VLbTF0UU1EVlY0Yy1zMVhpTGstTVVzSDR6Q1ItR2FKbGJPZnRfTXpVNGJLU0U?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-18T00:43:00.000Z"
+   },
+   {
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-17T21:20:29.000Z"
+    "published": "2026-12-18T00:02:50.000Z"
+   },
+   {
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-18T00:01:55.000Z"
    },
    {
     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2026-12-17T21:15:00.000Z"
+    "published": "2026-12-18T00:00:00.000Z"
    },
    {
-    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-    "source": "CNBC",
-    "published": "2026-12-17T21:13:23.000Z"
+    "title": "More Than Hot Dogs North Arlington Business Serves Up Kindness One Customer At A Time",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObWFDcEc3ajBQM3M3ZnRKLVBMYktMTjI3cTI3eEdOQVlTRTdZTzRMaTdvWVY5OEhzRkpoN0VMNXlwQU1XbHNGRG9EVk5FZ0E0a0lKeU1ZSGlPelEtLXNiNFJhYlZIZE9mM090QjZ1S0pfa1lOZldiNWJPeTA1VzJCMDFvZ1RpTnlvR3Qycy1xVnBXVXNaTjVvbXdYaGFtTmkzSVNYT0xhZjdOcHhrcjNPYmJHcjRSMnhUd1VXU3p2TDJXS0d5U3pZX2gwUldfelRsM2QtUkVKeU9NMWxtSHpEYVRB?oc=5",
+    "source": "News12 | New Jersey",
+    "published": "2026-12-17T23:57:28.000Z"
    },
    {
-    "title": "S.F. mansion sells for $25M, California Forever advances - San Francisco Business Times",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXpVOFo1NmFQY0o2V2E1YUh3LUU0MFhZOW1NTWNTODRBU3h3UTE5SnhROGNQZ0pyY3FfM2hRNUozRXpoM1VvR1hnc3hneXp3THBiMExvTThwbGVCT0NnXzVtWnpOYWdZYkVaTTRoUnpXaXdlN3JaNFJ5LW9vWmxYallZZ3l2c3pERWNQZElGVEJjTWtDNjV5TFFvZThiek9YR3NKSEMzQW91X1QtaHgycjN3?oc=5",
-    "source": "The Business Journals",
-    "published": "2026-12-17T21:10:00.000Z"
+    "title": "Bitcoin Holds Above $44,500 as Crypto Rebound Faces Key Risks",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkRGc21XVmdmOGNXR3BCR0dCSHVpa0xVSmpIY1JYc0k2RktuUXpwRmZVOTE0UURIalV6N2xpcHk3UkhLRUU1TnBVbElFZ2RKOGFkbFdNUXVSWTdNSDVwR2JvVlA2Z1R3bWo4dkNzNC1BS3FwRFlrUGtGb3VZV1ZoTWpweG1BbVpyR2pESXZsQ0w5ZW00a21aOWNHdWRjX3VvVERMeTlLd0NwSVlEei1zaGd4Smx2bTc1SUtKNE43OTdzRURFMUpUcXQ0U01EaWFDLUE?oc=5",
+    "source": "Eurasia Business News",
+    "published": "2026-12-17T23:56:47.000Z"
    },
    {
-    "title": "Restore New York funds available",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUThaSTluSVdfT2JrNXozbVAycUNhZ0pGYnpwM2NZcEFycG1kQzlzbkx1Zm1vVmVaWkVXRjdHbS1BQVFaUXpEV1BXYTRBVWFNYTkzenJJb21fNEs0Tkk0cDByQUhDamROT0xoNWtKcTlPWEdEbVFsVEI3SmY2dll1aWVaUHVsdEdVU2RvSXdEQkVvRVZWbHBNNg?oc=5",
-    "source": "Buffalo News",
-    "published": "2026-12-17T21:00:00.000Z"
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2026-12-17T23:30:00.000Z"
    }
   ],
   "sneaker": [
    {
+    "title": "New Balance 992 \"Donatello\" Closes Out the FW26 Made in USA Lineup",
+    "link": "https://hypebeast.com/2026/12/new-balance-992-donatello-u992gp-release-info",
+    "source": "Hypebeast",
+    "published": "2026-12-18T01:11:42.000Z"
+   },
+   {
+    "title": "How Did LISA Score One of Streetwear’s Highest Honors?",
+    "link": "https://www.highsnobiety.com/p/lisa-bape-baby-milo/",
+    "source": "Highsnobiety",
+    "published": "2026-12-17T23:31:31.000Z"
+   },
+   {
+    "title": "Vanessa Bryant Unveils Nike Kobe 9 Elite Protro “Optimus Prime” PE",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbG9wOW44SkJpZ1BLUnptT2pxUnhIcjlmeFF3WlJMNFY4NTB3UlpRZUptbEFIR0xjYmFKaVY2d0lxUXdiY2lISGZQTGFMQ1htM2Q0OUl0TEtHa3N6RHFtanlVbG45VnBlSjRfV20tYTNJVGRubS1icEJLSjAxaGdpb1NOOVB0ZGt0ZmFoSVp0MEhud0HSAZMBQVVfeXFMT2xvcDluOEpCaWdQS1J6bU9qcVJ4SHI5ZnhRd1pSTDRWODUwd1JaUWVKbWxBSEdMY2JhSmlWNndJcVF3YmNpSEhmUExhTENYbTNkNDlJdExLR2tzekRxbWp5VWxuOVZwZUo0X1dtLWEzSVRkbm0tYnBCS0owMWhnaW9TTjlQdGRrdGZhaEladDBIbndB?oc=5",
+    "source": "Sneaker News",
+    "published": "2026-12-17T23:00:56.000Z"
+   },
+   {
     "title": "Nike Is Bringing Back Jason Kidd’s First Signature Sneaker From the ’90s",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZk12M2lqQ2U3VENhSzBPOHRhamZFSUFxVWp0Y3RGd2FxaDFVOHhhNEttLVhyQUxaczZjQXFUMjZTZDZaV3FkS1l1WEpqdkpBZVQ2bXR4MVdEYlN5RDZuSkNZR2VBdGF1RXpnNEVla2RlTHQ3RHRyWk5JaFFxaUZjdnl1UDVWN0JDemhKczNxeTJhVVJJX2tNUHdZUHNyb1IxZi1xWXdDVVRFZ3U4TFE?oc=5",
     "source": "WWD",
-    "published": "2026-12-17T21:36:43.000Z"
+    "published": "2026-12-17T21:51:53.000Z"
    },
    {
     "title": "Germany’s 6PM Brings Quilted Panels To The Air Max 90",
@@ -107,16 +125,10 @@
     "published": "2026-12-17T19:32:21.000Z"
    },
    {
-    "title": "50 Cent’s G-Unit Reebok Sneakers Are Coming Back in Red for Last-Minute Christmas Shopping",
+    "title": "50 Cent's G-Unit Reebok Sneakers Are Coming Back in Red Just in Time for a Last-minute Christmas Gift",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk1uTzgwQ1Ixc0VIRmFqOHZyQ3JOY0l5Ui1nalFHUnotTDZ1S0tJTzl3UjRrT0NWa0JMcEg1d2RDRFNhX1NIMFFFMWdaeU5KazJneXptVmdZb0wtZVlDRDBfcFlVdUNXalFxVTFBa3d6Y0sydTYtSjFRNVlQOFZFUm5na29lamEwRVpYWDA1UWczWVg1X1RCTXBuLWY?oc=5",
     "source": "WWD",
     "published": "2026-12-17T19:31:45.000Z"
-   },
-   {
-    "title": "First Look: Michael Jordan’s Air Jordans From the 2000s Are Coming Back for the First Time Ever",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGpmc2g5azFvTnpLOVE2b2ZQdVZvQjh4dmpBcUQwWU5yemN2dDN5SWV3N2pjVkF0VlVQZFRWMzZpa2IyRExUd09VbjdTZnp5amxaSkE1di1STi1ublJZMURfTFN6bnpNTTZhc3JYTnpCY09ZS2ZQLUNrNTVJSlRtZkhsd24tTDBjbEFMdmU1OXBPc3NiMlhnSllQZEswYlNJcUtXaDNwLWd4OUtn?oc=5",
-    "source": "WWD",
-    "published": "2026-12-17T19:22:36.000Z"
    },
    {
     "title": "The NOCTA Nike Air Max BW Appears In “Dusty Cactus” Teal",
@@ -135,166 +147,154 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aY21qRkJ2VUV0ZkU5VWhFMXN4YWxHQXE4Y1RWY2Q1VnpQWkh4OHBBdzJZUVRDT2lOcHowbDdnRkhPUGVaYlItN1RmbW9TamREY3RKZHkwc3ozLXl4UnJ3VVpWWHlHZDE4R3d30gFrQVVfeXFMT1pjbWpGQnZVRXRmRTlVaEUxc3hhbEdBcThjVFZjZDVWelBaSHg4cEF3MllRVENPaU5wejBsN2dGSE9QZVpiUi03VGZtb1NqZERjdEpkeTBzejMteXhScndVWlZYeUdkMThHd3c?oc=5",
     "source": "Sneaker News",
     "published": "2026-12-17T18:00:11.000Z"
-   },
-   {
-    "title": "Jalen Duren’s Nike KD 19 PE Inspired By His Hometown Street",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXpoMnIzNnhCRURmd250Wm1xcXc5eHlvMWRfbEYzSlg4emdWX0RkMnZ5b0RUR0tkam13Yi1SdUVqQTllYUlXNWVzZmtYSHZ5Mm1TRFQzM0pZN1FTSHAtbUNkTk4wS2dPQ1dKT3NwZDhLOWxkdGxneHVRaV83OWFLVlBEVdIBgwFBVV95cUxNLXpoMnIzNnhCRURmd250Wm1xcXc5eHlvMWRfbEYzSlg4emdWX0RkMnZ5b0RUR0tkam13Yi1SdUVqQTllYUlXNWVzZmtYSHZ5Mm1TRFQzM0pZN1FTSHAtbUNkTk4wS2dPQ1dKT3NwZDhLOWxkdGxneHVRaV83OWFLVlBEVQ?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-17T17:30:35.000Z"
-   },
-   {
-    "title": "Nike Air Griffey Max 1 “Seattle’s Finest” Celebrates The Return Of The SuperSonics",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDVXTXBGYW85US0ycklaR1FGNThmRk1DcEprcmM2LTlYZGhSVnBiZDM4Y3pWbDlzOWlpZm02YTNvY182TkFnM0Y0TmNUM0o4ZXVmQ1FEWXhIcEh0TFdOR2gwSFlqbDJzWlM1Q3NlaHI5X01lUzZSemZMYmMtTklNbENwQ1l4ZEk4MlRJNk9B0gGOAUFVX3lxTE5YNVdNcEZhbzlRLTJySVpHUUY1OGZGTUNwSmtyYzYtOVhkaFJWcGJkMzhjelZsOXM5aWlmbTZhM29jXzZOQWczRjROY1QzSjhldWZDUURZeEhwSHRMV05HaDBIWWpsMnNaUzVDc2VocjlfTWVTNlJ6ZkxiYy1OSU1sQ3BDWXhkSTgyVEk2T0E?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-17T17:02:34.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-18T00:32:48.000Z"
+   },
+   {
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-18T00:02:50.000Z"
+   },
+   {
+    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+    "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
     "source": "The Verge",
-    "published": "2026-12-17T22:00:03.000Z"
-   },
-   {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "source": "The Verge",
-    "published": "2026-12-17T21:56:23.000Z"
-   },
-   {
-    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "source": "Ars Technica",
-    "published": "2026-12-17T21:45:45.000Z"
-   },
-   {
-    "title": "ABC24 News Update | Piperton declines proposed technology campus",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbWFKczBPeGxSeHhXQXhET2JKVWlrd243dkJfLVVfU3oxOVNNMHNGWlE3TXpScTVJeDNCUlVIM3dIRXE1YkNycFRuZkZnbmcxMGlTa2V4T1VVTTRaX2F2bWs5VGZNNDc5YThJZy16YzFVTHdEZHNvOFNPdmFSaHhpZmJ5YmpIWGRzQ19pOHFEYlpFeWk0UDZaRVQ2Q2Iydml5c19QSHRzUTh4NU5wM25iakkzeHBYSDZDN1otNWQ0RGFXbVZ2ZU9GQ1lpTkc2YzV0RFdVMzhISm5Wa1NieEI2Y0xKZjZ1OTVKdm4za1Q1YVY?oc=5",
-    "source": "localmemphis.com",
-    "published": "2026-12-17T21:35:00.000Z"
-   },
-   {
-    "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
-    "source": "NBC News",
-    "published": "2026-12-17T21:31:22.000Z"
-   },
-   {
-    "title": "Columbia Seligman Adds Independent Director to Board",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFlOQi00Mm1EWDd6ZENGSkYzeEpPRGRFX0dtSzA4eUdjMVZyUjN3N1Vzbm9IVG0tbUl1Z3BJNlRad2hjU3J3cUx5S1hhVlZxZEF1ZkhzVVNHSkgzOWNJQUFGc1Itb3FVME1JXzBjLU0tb3ZZamVHM0FlTUU3TmdKNkFuVlNLNW1OMFhwOVR2U3lYRVdTTU4xZG9kZnhOR1VjUF80WWxHZmVGYTZWY1JMSGkwU1BCMlU?oc=5",
-    "source": "StockTitan",
-    "published": "2026-12-17T21:30:00.000Z"
+    "published": "2026-12-17T23:52:44.000Z"
    },
    {
     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-17T21:20:29.000Z"
+    "published": "2026-12-17T23:22:33.000Z"
    },
    {
-    "title": "Anthropic co-founder says AI will ramp up in 2027: 'So get some sleep'",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjVJSUYybWNzUGJidFFCbndZaFg1ZlBobUtlVGIydlZuX21XWXFwbE1feHo1TEJxZzJPRGtjNkNPSDBaem90Q0JBc0l0ZHVxTWFtcGJkYllfQ2ozeXNqR3lvUkpMZXd5TFNNQUlvZ2psZmVXRWRIdFUzdFRKcmNUaWFvbVpwZGNCMmttSUpKZkEwWHFzc0pkRmYxeTJNTDJXMERvOHZpblhubkFD?oc=5",
-    "source": "USA Today",
-    "published": "2026-12-17T21:12:00.000Z"
-   },
-   {
-    "title": "Micron Technology Posts Record $63.61 Billion Revenue, Guides Higher",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lsdHJZMmg2azBMbk53WEV0NEhLQjZqOTBtQXEybFlYZ2M3OXc4Um5fa3pHb2dsMlpFVEtPUU9hSlc5dlVyZUQzVXg3ME1ScDZzdWhMbDMwUDM0dVoyTEc4amliYkJDYjA3YVdwa3N5MlZ5dFY1YUpnYy02OWlKRDVrYmx0MENWNVNvWi1nN1M2VFphd3RlcHZMNkxRS250VEt6S2FfLWlCcUhvbHpkRmpiUVUwcWlTTjBZNWdqVmhRUk9pc1BZ?oc=5",
+    "title": "CanPR Technology Ltd. Announces Resignation of Auditor",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWhzZWE1TW5sWjVUX1RWTWNJR2VueHBFdVNUdVRmak94T0FMd25sMmE4bEg2ZWlKanlSOHBFa252M094dXJKbTkzRlUxaGRiQmtSVzdrRXZsU2hySVhpc1dTa0tVVjM5bGkyYnRtYXYtQ2tQZDFnQ1RtanJJSGozYTdKcy0ybk5wOVpzdEZUQzBjMGR3Rk9wUUhUNUxLWW1OQ1ExaUxIM1NOYkUxWXEwSEt1WEsyQW8?oc=5",
     "source": "TradingView",
-    "published": "2026-12-17T21:05:23.000Z"
+    "published": "2026-12-17T23:21:00.000Z"
    },
    {
-    "title": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX19pVXp4Xy1uUG5IVVNSTWF3M01VUUVhc0VCa3F0RTlUUTZ0Q2pDSVRoQWk3WXFLNEhmLWdnRnh2c25wbi0yZEI4anAyLTZMV3p1azlLZF9nY09qTWktVjQ5cW5uTWRoamFpaFFiODMxazN2NnpVQkU5dlpPc200Z1dJMHk3Y3RzYU1uZTR3dUpqdlMyXzd4RFp3YjJSQ3dzRVdTMW9TVmVORVJhNkYxZktITU5JLV9IRjZN?oc=5",
-    "source": "StockTitan",
-    "published": "2026-12-17T21:01:00.000Z"
+    "title": "CanPR Technology Ltd. (WPR) Auditor Resigns, Successor Not Yet Appointed",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0ZPeWs0amVLT0FTdW43eWZIRzNmb2JBd0RFR25LaERJMmxGVU01aGk5R052VDVVZmxfazB5SXFRRTZZWkg4aDR1Q1NGUHpXdWJWODgxYzItbkRxa1ZycDJ3b2ttQmpFM282TzREV1QyZENXa2JwZTJPcGR1Z3lxbDJRa2xHa1FLSmJGSDk4cm1US1kwOGY3Q0IxTFhHNi1zbmtjckNwQWpUTWZMdWdyTWxIbzhXOWdNOTU1dEt2bHM4cjdhUXJfbU1n?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-17T23:21:00.000Z"
    },
    {
-    "title": "I’ve tested many Switch 2 controllers, and these are the best",
-    "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
     "source": "The Verge",
-    "published": "2026-12-17T21:00:00.000Z"
+    "published": "2026-12-17T23:05:35.000Z"
    },
    {
-    "title": "LIS Technologies Announces Closing of its Initial Public Offering",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVptOVkyczFMdFI0UjhkME9wMUxpbmNYcTlseGN1c1VjdGx0QWVJVURnZTlqM1RHQ1FjYVNteHRSTF82STJKenExNE85anNwZjhpeTFWSjNZb1pIZHNEVnFPUmVwZEZiMnRjNkVEMzNlcmpMcTRQam9kRmtKRTRLNDg5dm5WWWVTNmp5cnN0MHhQM1hHOTUzVzE1bXhDTWprcU05NFdJaEdtNUhiWTZGS1R2Z1Y3dzVBTFhRMHVYMk5pZjhMUl9v?oc=5",
+    "title": "Netflix will stream the World Cup in 2030 and 2034",
+    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "source": "The Verge",
+    "published": "2026-12-17T23:04:20.000Z"
+   },
+   {
+    "title": "Democrat senator presses Lutnick on US technology export restrictions",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GSEttbEZ6YVg0aDVJcUZ0eXdaR2tlNGpVNnV4U0treU1VUzY0MVdYWnd1aTNsSUJXUzNyeFFyN0sxcXhoRXM1OURYbUptQ1MtMU1ydEVB?oc=5",
+    "source": "Fox News",
+    "published": "2026-12-17T23:01:30.000Z"
+   },
+   {
+    "title": "Micron Technology Q1 2027 Earnings Call Is Live",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlREbTJNN1g4YkhzckZ3LUN5TUpCdHdXUDhMdlQ3Qm9aQ1E1eW5iLUFqYkdKYkkxcWJsMTdKZDFwY3dzd1JkU25ITi00WE9KOXQyYzNXc01fXzd6RS1EdkthbDBJNFQzdjI3NHdWbjUxWEliMVlBdm80WTVnQjEtT1o3bE5KMmFvekhNdTBHeTVpNGl5UFlVeEw3T3AyeGkyRmVHam05VW9IODNfZ3ctMmRnNUJzLVk?oc=5",
     "source": "TradingView",
-    "published": "2026-12-17T20:59:00.000Z"
+    "published": "2026-12-17T22:57:02.000Z"
+   },
+   {
+    "title": "Columbus approves police technology upgrades focused on public safety",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXFLMW00djBpcXlPTnJSZHZucmJFSnB5cFV2VFgzV1E1ZF9tNmxpVVdjWU1wTWR1d1VMZmFmdXVRdTV1VFZudk9rUGJYOEQ4ZHdoZlU3UXRVbzdQeWQtZThJaWJ2ZUJmQzQ5RVR0TXE3SWhBMG1VMnBVVXZZdnRuOTczbnAxTUF0eXFSQ3p0T0pCQ0JLTjlfRG1BREY4dEhWc1pyUHFSdE85VFU?oc=5",
+    "source": "NBC4 WCMH-TV",
+    "published": "2026-12-17T22:24:00.000Z"
+   },
+   {
+    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "source": "The Verge",
+    "published": "2026-12-17T22:00:03.000Z"
    }
   ],
   "world": [
    {
-    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-17T21:51:52.000Z"
+    "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckh1d0h4R0tMNVhWQ1U5UWk1dkFRT281ZlViUVl0Z3RqVUYtMzN0MWtvM24zQkN2eFJWcUpfLXNILTYxZGhsVHg3ZWdXRVFGclpVdnVJT0NyUGp4eV9vZUV3R2JSV2ZsS0lsbC1uUE0xd0JPYWlZbS05T1UtOGlVN0c1TV9peTlvcTZoXzB1QkI1QkU2WC11MlhB?oc=5",
+    "source": "ESPN",
+    "published": "2026-12-18T01:12:00.000Z"
    },
    {
-    "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lOOXM1WGFSX2NNZDlHcEpVbVhVWGNuT3ZGU28tMlBDOC00QmJfZzVOMzJMaGVsLUtjNzI0VVVhazVETjRZemxLTWpydmVOLU1NTmJZd3JaUkNta21EanFESGotSld1dVBodkt4blNWWHlIN2ZNc04yNks4VEF1TnRKU0pRUUpQeTE0LVk0VlREZ3IyV1UtQWZuNA?oc=5",
-    "source": "Sky News",
-    "published": "2026-12-17T21:46:33.000Z"
+    "title": "Netflix confirms deal for World Cup US broadcasting rights",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UUUJaS2pqZlBwQWd6R01RSVZoN1hzb21vR2dubjM5Nks2ZDdDNnAxbVVHVVJDUVJvOEQ2T3FmLUtQSEhBWFl5MENSbGNwNm4zNmpoaVhObk5fYm5HdjMxUV85OFFJb3ZjUkcydXlHOGRkSjk3WWNUNk1fc0Y?oc=5",
+    "source": "Yahoo News Singapore",
+    "published": "2026-12-18T01:11:00.000Z"
    },
    {
-    "title": "Nigeria faces widespread electricity outage after national power grid failure",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdmpybHRFb2htWVFkZ1BYM0xrNzBJTEhyT25Ua2hDZVU5Ujlsano2bjZveHJsNlAtR1dTZWZ2dHI2RkhoMlpObG1rYWtiYnNRdUJ1V2EwNlZXSExEcE9Cek91cm1hNnlwX3B2elRSNV9iUWkwajA3Vkg0VG9wV1UwYTVwUnl4ajFDTjZ4ZUM0NW9lX2phVHBCVE9NeXd4TXJwNkZJUWNkUURNdEQzNnh3ckZveDFpdjRIVjQtUkp3NXY0aktOOVVTR3MwS2FIWDVWM2cxSWdkNm1VX1d5V2dsRlFXczdxdUlYLU1RVHNqa21ZbDBLdEI1ZkxnYnhNUQ?oc=5",
-    "source": "The Journal Gazette",
-    "published": "2026-12-17T21:45:00.000Z"
+    "title": "North Korea showcases arms production after nuclear warning",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaG5aeHFPeVpNRXFwMzFkZl9BTFBheE1uNHRobS1UaGk5TjVHaGlaOGRSRlhhbTRpdk9sWXRGZDU2bmpKNU5ocXM1anJpWjFPZTB4Z1pFRHNiSWRROWdCUjR3NE1XS2NrYXFxMFlTeVd6dkp5R0R1T291bmhVb1JuRVUtOU5abTJYNGhTNnRzVEJwektyRzJmdtIBngFBVV95cUxPTUlYR0dMZGVPU1plUGhkaXktVVVhU0V4bHdXbURXN25VVXdMZElXSTlhWGZ5TGNuOXlGUkpydWlCN3gyZThNUVlYd3AyUVlIdVJtbGtGYmc0SzMwaVRJdjFCTmo3RFVFOUhUdWRaMHdBWktlMnBHckM1REdPZTZOSHJqWTgtYkRxOUttdHM1Q0g1dHlDMzZfc1A1S3Rkdw?oc=5",
+    "source": "upi",
+    "published": "2026-12-18T01:02:46.000Z"
    },
    {
-    "title": "One of Germany's Christmas markets is playing AI music to skirt licensing fees this year",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQWnpUS1lEWXZ2RURQaTdnV3MwZ09WVUVUXzlmVDUtNDAySXIzekw2NU9nUmJNSnQweUJ0Tm9sNXI3aFh3QndCek8xNmlFQ1dpREpUZ0FOSHJQTFpwWTNBWk1meWhMaWdXUTZ3Z21oMi1rcnhpX0taNTQtR0laLW5wUDBhbXRqaTNuV1RLU1RrVkdMTGgxT0piUTlfU2NrbGNNVHpYOHphRlpvOC1INFZnMHFGYmRDS3BSeDhtbV95MHFELVpnZnRXUndLWnJEVll6SkxaeElkTVpzUDlXY3NMcGQxXzFHYkVoeEU0MlhTLXlRcW5RanFFN0NnYVFxcnNOYXR2NHNrS2tmRTQ?oc=5",
-    "source": "The Journal Gazette",
-    "published": "2026-12-17T21:45:00.000Z"
-   },
-   {
-    "title": "Ukraine's Zelenskiy Speaks to New Israeli PM Eisenkot",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWhpUFFRRVR3X054VGk5YWh1THZxbk53QWlyTTZnNzlwakNrWkt4VjV6aXFjN2ZtV1JWZHVfTkgxRW1Uei04WnZPcEZPa19Mb0hNRUh0VVhUTmk2RUdXTEFBMWpvQ0ljOUVER2tuU21iSUpyZkF1LVhQWmZoc2VGckVIWWh6emtqOVBrRVRUbnIxQWJLUklEdEJQaHBFSEViRy15V0NEZlRsUQ?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-17T21:42:00.000Z"
-   },
-   {
-    "title": "Exclusive-ICE Plans Christmas Crackdown in Texas Before Democrats Take Office",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdk1WcEVVM0cxWGI0NEhMbXZvT0t2WjBNZUN3TmxPS0FzQm03eVlfUTZvZW5BX29oNXBJdFA0TEcxd1g2MWd4R1E3UG45cUs1OVprZjVzQzBoN3VSVHlLR2Rqb19uMXVpSFFLZHlTcVN3dUJJUHhmNk9HMmxRUnZ3eHBlNzlzOWQ1TmV1NlM2eDBzZ1JMZGJhck55M3o3WXd1OUoyX1NyQk9HZjBNSWNJRHZYbkhxTXRERlNjQXAyU1ZSUHVMLTh0eUZzNA?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-17T21:23:00.000Z"
-   },
-   {
-    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2026-12-17T21:20:29.000Z"
-   },
-   {
-    "title": "2026 In Focus: The Top 5 News Stories from T&D World",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjQyMHl3MlcxXzJMbmhQMHc4eUl1TEIxRzRld2FkdHA0ZksyOEswWDVhUWNmbXlTWkZ6ZjUybEtjU2lHY1ZOUGFwdHV0bEU5UHlIMFFJX0VCWTVnbWdSRUxZZ0FYUUJCSGsxa0tpZ3E1enhHWTJKdTZBaFdBRndVT1dYZGRqUThIVmlvQzRtMTJKOFprRmtxOHpMa1hRTjBHcTdhcVVXRHZyWmRF?oc=5",
-    "source": "TD World",
-    "published": "2026-12-17T21:20:20.000Z"
-   },
-   {
-    "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+    "title": "Republicans defy Trump and override veto to release Epstein files",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-17T21:18:33.000Z"
+    "published": "2026-12-18T01:01:40.000Z"
    },
    {
-    "title": "JD Vance Or Marco Rubio? Trump On 2028 White House Race",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTdWa0RRanozU01wcG1RRnJKZjNlTktyZVh3alBqeTZMb3M2YTBySEc2ZjRkMnBoNlp0NXJmNGQ4enJBVmFCeWlTTGJvM21GWjBnZTJCUG5ZVGprTVpveUJMS0RsOWRXbnozOTBWMWwxRnlHVG9abTdTSk1OcG05Si1DdDVmaVdQaTcxQTV2aDMzSTdPY1RRVTh4eFhqX28ya2NKWtIBrAFBVV95cUxObjlGdld3Y0tyZW9mTkpnWTVpT1pUNFFrenJ3bzNqU0hxRks1SjJFSFFIcXdZR29qaktTWmNHdk9sT0JudWMyLW43VWNQMFdseHN2dEpacGpncWtCR1VWV29HUkRvc0l4QjllbklrNzRpU0NaVERGMW00T05acUM1MlpyOUdGZXFBVzBMeU1fY2xxUV9pZkZmRXV3NS1OR29SZ0x0SVJoU0x6QWhh?oc=5",
+    "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFhQMVJqSDdod3BONHEtSzhkZUhRbUQ3Qk00N0p1V0x4WjNrRDc5UVNINl9SejRsaktqaU9jUWNrYWdQenBTeExac0JjaXF3X1Z0bjdPR1AtODFPOV9sU3pZcGhXMWNkXzVLR3l1S21FazBJY09CQ3plVXFMNHc5S3g1TWs3YXF5VjA5dXRJdWs4NDU0OERHdzdsdS1pNnlEVTlMdW9jdDhnYUNqQmdvYjdJYVdKMDJIdkp1NEVfZXYzejZ2SGdR?oc=5",
+    "source": "News4JAX",
+    "published": "2026-12-18T00:58:53.000Z"
+   },
+   {
+    "title": "South Korea's ruling party faces youth criticism over impeachment",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGFjaXNtaUpIRkdmZ2JrekZjY1BBcFVuV3l5SjY3aF9nZzF5b2JTMURoM3FGZUt0MFl2TEhZNmNFSmpOM1NfamhvVjluajFhUXNkY2FHb0pOMmRDc0xLTDdFVlMwTGlibVF0THVYSUpnWEU0WGMwdEk0U3h0NkNZdHBIcXotOTl2dnVnd0cyaXVOVmd1eW5MQ0Q4S29YeFJrT2QzbWQ4SVJkb1pycjdtdXZtekxuUkljVURtcDFYaGIzZ9IBxwFBVV95cUxOWGZjekpQYjRQemtqbHYxVFI3QlQtMG1tNWs4cXpPTEhNNE1FSzAwb3I3OEtQQk9vSkJVbGJOVGs2cHNSSEJLdGRKWks4dGhQNmctZHNnWlBvVVEzY0VlLXA5UWZlM3hxeXpSWXlHN25NZmd1Nlk5TjIwRTFQaFlaV1JWdkM5LVIxdlFyMjlhUTRwRnNCSm1qeHY3bDk4dkpNRnd5LUl2MzJCdzFaUTZORDRBMk1hc2hMUTJJcFF2a0o4SUs4QlZn?oc=5",
+    "source": "upi",
+    "published": "2026-12-18T00:54:32.000Z"
+   },
+   {
+    "title": "\"Inaccurate\": US Rejects China's Quote Attributed To Trump On Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzR0OWVlaEh1ZVFXR0VjSE9wQVNCc0F2TUxDNmJTUFRIaWRzOXRrbncxa21OTUx6c3RoTHZjX1NrX3A2Y00tV3QxbVVrenVDeE1MUkRZVnVqd3BmWVR5bW1rOGRQNEsxLUJZdm9hVUc5cTFjbzF2a29vcmpVcUhCWGhuMUxQYmtMSXJrQm5mZFREaGR5b2x4S0VB0gGiAUFVX3lxTE5uNlZ1Y3N6cEdyMzBPNnJpRmszTVNzeTBkb3dscHB2RDBTU0dGOHFobmg4eUY2UFVWTE9ualF0ZFJjLUFVekRrM1JlaXMxWjJGZjVGSlUwS3RTZG5pWFRVaFhOSkJMVHNadzZRc0ZiOHctQ0ZKNW9aQmVTYjB2OUZkcjVnMUJOa0FYMnpxajVtOXBBWjdZN2pjMUlLalFiemdIQQ?oc=5",
     "source": "NDTV",
-    "published": "2026-12-17T21:07:01.000Z"
+    "published": "2026-12-18T00:50:09.000Z"
    },
    {
-    "title": "Chile Extreme Weather",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUZVMUNNNG5mOGJWZTR4dEQtWWRSWWdzUTdrT3dDVThBQ29EZVRYSnlfVWNNaDBFc1RpVGpFMUhwM2xhamNjZ3BEOTQzUG92TlVuTThzSU9jOVlNNGdQU1RTaHpyVVhpWjBKZlhzVVU0QlZTdjF0eVZONFNmZUh3eS1VNmc0eHliUEJSYjBmVzZvRGtCZHdoOGY4MTMxLW5JZjcwNGhER0lVT0U?oc=5",
-    "source": "WV News",
-    "published": "2026-12-17T20:58:50.000Z"
+    "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUROR2M4aEswZTZSWUpSaWVoa0NGVjJxX1N0RmF0Z1Q5NDdtalpOaGJWR1Y1OG8xZUJCMS14SzN2NDBjQTRlbXhFaHlEdDJubDNlLUh3Rjg0UUlIZzBzODI0WXNhM0JyTXpjX1RKZlRhXzZxRVlGX09Cai1PaHBFbTN2V3lFR1FUWE9OWHEtSEpDdw?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-18T00:43:00.000Z"
    },
    {
-    "title": "At least 13 killed by mudslide in Peruvian Andes",
-    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-17T20:51:07.000Z"
+    "published": "2026-12-18T00:42:48.000Z"
+   },
+   {
+    "title": "Bank of Korea union threatens strike over relocation plan",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTZyTmVBeVJaSVYtZmVrY0t1eWwyLUt3Z2pnNng0ck9hUmlVTjFUTk5oOUFVZHdQQ09kUDZVVk1TTWU3Q1NzRkkzT0JXN3FUZmE4Qmc1VXEybXJfOU1PeVp6QVlsRm9pZ0gtWEVtYnBWTExsbElJRXRrSWJ2YjRxRXVhX2VSYTNiVUZjQlV5TlZzWjVYeWhPNTdTYnZ0bGPSAaQBQVVfeXFMTzMtd0VQNHNqUU4yeGFaekZxM0phQS1PZVJlTXE4cWZ4UXlqSEk1WktzZ3kyNEdlZnE1R0hiWnVqRzJDc2M5ZEczenpKeGdSajZVUmFia21zeVYyZlpITEZUYXVQMHlRYTk5SDJDcjZncmJRLUxHTWdMeEhmYnVGMTE5b2hYbEJKRzFHMmd6cjdXaXEzRzE4Y2l5bEM2RWI4dDNOSVg?oc=5",
+    "source": "upi",
+    "published": "2026-12-18T00:36:18.000Z"
+   },
+   {
+    "title": "Discover the World of St. Francis of Assisi in a New Book",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jR1MtZXNBeGZ4R3p6LXBTenh3TWpTZ01pZG01U0txVXNta3kxYndxVFp5MzlyUzFESGdEYk1ac2dCMkRTVWdYaU5sZ1QwQV9nSmFn?oc=5",
+    "source": "EWTN News",
+    "published": "2026-12-18T00:34:57.000Z"
+   },
+   {
+    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-18T00:34:48.000Z"
    }
   ]
  },
