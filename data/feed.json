@@ -1,81 +1,117 @@
 {
- "updated": "2027-01-01T00:32:59.742Z",
+ "updated": "2027-01-01T08:16:34.074Z",
  "news": {
   "business": [
    {
-    "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2027-01-01T00:15:13.000Z"
+    "title": "Recent California Court Cases That Affect Pasadena Businesses",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXdVTTc5TDBrUmlReHhnQ01kMXlXS2lzNnJjZkhHR1pfam1lTU1xeG9FX2ZhY2pSYUQ5dGVPYmtFU1Y1N0U3Vm5FTy1wUmZmREZpclVpTXlyQmdfZ1JScVlPdUx6Uy1xbWVUQmN5ZnF1OGo0Q3NZcUVaMVFCSG9CWnduNnVUa3hwMExEcVRGYkdPNDlIM2ZmOU9QODZzZElRQ01z?oc=5",
+    "source": "Pasadena Now",
+    "published": "2027-01-01T08:00:00.000Z"
    },
    {
-    "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWdfa3ZUeWd0WGZxY00wR182S1A5SEFCSm5SdmtxZVVtNkplQ0cyQW91OXUtMktNWHRrU3BfejFjWV9RX1BNQWp4NXd5c3dFcVN3TXhQellZOTVhUXRKWXRSNWFDOFk0Skh5QUJaQm01aWhpMG12VW9ZR1hFZGN4aUM4X2hBclhtbTAzRXo3R2I1OE9pUzNrcXRmYTU3OWtqelZQZFZFUXp6QTBtWVU3SkVpRzU2M180VlJyOFQ4ZUg0Y2JicjJVbkVjYktuSzVXUXI00gHYAUFVX3lxTE9ueG11WU93Q0lnQktEMmRkRHpVUjRzTHlMZDZabDk1d3BTNU9uSkRiUXpYdUtGaTJMa3lUS3Z1bDVDai1hVFhLNFN5bUNYVm5JSDc2VzRVeC1WaE1OSzB0Q0Jpa1gxXzUyN2tqSkFkMk9iOEYyZm1ydW1fS2R3SUJEcXZPdUd0eXhlT0RySWppdDVLd0RMemF4VWFybTZ3bU1rVnhmY2c1U3Z4RXpSWW50bVYxcFdxMHk5cHE5ckc0Qk9mU0p4elNoSjA1d29XanpCamI0Mi0xdA?oc=5",
-    "source": "WGN Radio 720",
-    "published": "2027-01-01T00:10:29.000Z"
-   },
-   {
-    "title": "Energy bills rise for millions as new price cap kicks in",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2027-01-01T00:03:35.000Z"
-   },
-   {
-    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLXJ0eFRqTFZ5YVZ0WDh5UXlNNl9qMWVSbTBISUtITjJ5RWpDanJJcGs1WUVpZG5VTHZyd2NadnhYY0Y5dmw1WEc1TFducTFsR2NBeV96X0Nmdl9WN21fMlNEdkZBQ192Q3pVVmxxRkUtVHBURUszXzhQemZVOU5MN1M5NVF3bzExYjdVUlRjUlJZSl8yWkZMUnhZNFpBaTlnV2RLZnd4TmJEamhKWG9WWjM3ZkZmMEV4b1lwTEExVkdySEdTZ3hab1ZsSkt3OFhyWjE3RjlPT1E5b1BLTldVN0ZGR3h2bzltcHlSZmhxRDc4U3pq?oc=5",
-    "source": "thecanadianpressnews.ca",
-    "published": "2027-01-01T00:02:26.000Z"
-   },
-   {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-31T23:45:00.000Z"
-   },
-   {
-    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-31T23:31:00.000Z"
-   },
-   {
-    "title": "As floodwaters recede, business owners faced with cleanup",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXhoYUFTejN5MnZUeDg3bFZXY3Y2Qk1mUkdsTzVGbVh4cklXS2pCRHN2dkJSQ3JpTW83YlJ3SFoxMEMtWndwUWtRZ2RrZmE4alJWYUs4WExBOG5aYV9Oc3dscS1tS250Z1pqWVVONTZDaERZenR4OUl4RjhDWlVzNFBsdDZ4NUgtUXJjdlltYldSbW82QlpOQzlZRERVMkFGd2Rja0tqOTN5cVdQd055Y241SVFob3By?oc=5",
-    "source": "WJAR",
-    "published": "2026-12-31T23:17:27.000Z"
-   },
-   {
-    "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-31T23:15:00.000Z"
-   },
-   {
-    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2026-12-31T23:07:00.000Z"
-   },
-   {
-    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-    "source": "NPR",
-    "published": "2026-12-31T22:50:49.000Z"
-   },
-   {
-    "title": "Hawaii visitor spending drops 7.6% as travelers cut vacations short - Pacific Business News",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3d6QUhEUWMwRlg0TnJPTDJ3V0loSFNEOE5lZ1RHM0stNGZWQ2RGbDI3bF95TGg0UDBjcDVvcm1GdF8xMzVFWHZ0YnlaNEMxZVhyY0FJczVJQjNKcUFqVHBtZ1czdjBYcklNLXkzWXkyMXVLVUptMTlNUmR0cDE5TmI1a0RtRXcwbFZsdWVFMWp6QQ?oc=5",
+    "title": "Blackstone acquistion of A&B leads Hawaii's biggest 2026 commercial real estate deals",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3loTmFUTXlQRzlKcGVWazJZMFFiUmNPTjl1MjF2ZC1na2Zxa3hiTExhMXZJSk1wMlF5QzBqUkRPMGlMcVByb0dHSVdvSWZZVnRFZzA0RTByUzVpLUZ0NzBIR1hpcUpRSzNRUVZZcU1LM2VRQWo0bFpKNnN2b2tDUUxRVkF3cUVPUFdpR2dkVGV6R3ZKUXJSN0F5dFY?oc=5",
     "source": "The Business Journals",
-    "published": "2026-12-31T22:38:00.000Z"
+    "published": "2027-01-01T07:45:00.000Z"
    },
    {
-    "title": "Minding Your Business: A look back at Kingsport's 2026",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTRQZm51cm5EN0lKMEZzUkdINlUwRGcwSk1sYlFTS1JTTU5USy1qcUdSQ2JpdjBuaGVKbjMzWVNVVzlhQXlsbE5UUDc1cm5wTlVFSkoydUZOWmFpU0RORFdwSjhiTE1PRVpGSDUtVFFVZ090Qmx4X0dzRUdGYU5ncHlMZlJFcTJLX0pyUE1FMmc?oc=5",
-    "source": "Kingsport Times News",
-    "published": "2026-12-31T22:35:59.000Z"
+    "title": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQanJwS19HUlVIajAwaUw2ZXBLdDB3RkdKZnpOOVd3RXVuSUhGbXVOZTRZajRLVVF6bVdHdW1Zek93VzRIbjJkcTJ4TlY2a3E5NVpWNkxTUU91Nk9CaHdqWVpGTXp3bkdJcGtxVmN6UHNuVEd4eUdBVHdwNUxhTGVfZW00YkJNeHppU0RPNjdiTjFjUmE0dGtGZGY2SFNlYzN1MFA2elNBREZVYUhJNi1LRXFYaWVmakdLeW5JWkloa1dvZkZVeS1BMHpRWjdLZw?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2027-01-01T07:03:00.000Z"
+   },
+   {
+    "title": "Why it's getting easier to end your subscriptions",
+    "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2027-01-01T06:41:47.000Z"
+   },
+   {
+    "title": "China Concludes Trade Barrier Probes Into U.S. but Withholds Findings",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlRYaGRjTFdlaWhDREhmWmlCaU83R0R3Z1YyUG9mb3NLeDZSZ0t3RnpTcHZtYzI1QnJIUmdSMFd1YUhxUnZrUTM3T2NrREZvbXRyeFZvd0RZazVmZF9XUVpjaG8wX1ZlT25TTjFsYVdpSTNaLXJvUFp4N2E5U1FVaG9FU0NWNXNtX1ZhemNMQWhBRlB6eHlMNlB2VUxlMG9Fb0RIU3Y5V3NsN2c?oc=5",
+    "source": "immigration-analytics.com",
+    "published": "2027-01-01T06:26:00.000Z"
+   },
+   {
+    "title": "Could you be entitled to a £100 energy payment?",
+    "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2027-01-01T06:18:08.000Z"
+   },
+   {
+    "title": "Gucci Owner Discards 1.57 Lakh Luxury Goods Worth Millions. Here's Why",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWxHV1JRY1ExdW9sZURzeHYxWVJ5NG5wSGd3QnNkN1Z0VTNxN0VuY3A5ZEM2aElHOGM5Tm5RS05DQlJrcF9vZHBHWVh0aExJcW9iZFp4WnpsVG55cjE0eENTMFFFMUNSX2dqQlBHNHNJZS1KdTBDajhuY1lqLXNRaWR3bEROZzdjNTJPR0cwUnJCMXZvSG1pSTIzYTY0ai1OWUVMT0N1OGVTSURXVDZfSEpB0gG6AUFVX3lxTE0xTjQyc3JIbzBMVjRaeWVjdlRhTUhHN0gwZ0NCLTNBX1FCSEphU2ctazVtcHFBQlVKVFhXNE5RMmRPRjVLenJaTFhJUmZ6ZU9oYWdsbmxLOTMtMUFCX0trdkN2X2ZGM2VUMTlGbjVPNldXNFdxT1lWNDRrOXRPWGt1U2FGaC1qY0VZb1hEWmVGODg1LXBWU3huODRHSkxSUTdkSk1ianJ3RjJ3LVViTlhNZ3FWVlZ6MDAyZw?oc=5",
+    "source": "NDTV",
+    "published": "2027-01-01T05:32:18.000Z"
+   },
+   {
+    "title": "2027 Tax Planning: What’s Changed & What’s Ahead",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLOFhmR3pxeXA2TDlPWDEtaF92ak50NS1qU2R2Z2NpWFQxSWFhVkkwS0hPbmEzVjF6cnFXd3NOellva1ZRY3NYWnY2QktGaklzNGJDUHlhSktURXpZcF9hOG9OVENzYjU3VHRsUk5Hb3pLNFVvOWNXTWhrZHA?oc=5",
+    "source": "Long Island Business News",
+    "published": "2027-01-01T05:12:46.000Z"
+   },
+   {
+    "title": "Hawaii college enrollment tops 62K this fall, but demographic trends may make it a peak",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEFaWFVaV0ZCYUNEOEhNRGkwQTN0Mks3RFVPWGo4RUc4WW1iSnZkNmhlcFdoVGhveHM5VnRDeDQ0Y2I3T0p1T3R3N1d4RTdEb29EMHRWaV9XWmRNU2RMUGtrS2FvenJfaFdDZ2l2SDFQQ3gxWVh1TzJJbUFuTXRsVUEtSXNabDNmbTVqOElZbks2N3VLa3VFdQ?oc=5",
+    "source": "The Business Journals",
+    "published": "2027-01-01T05:00:00.000Z"
+   },
+   {
+    "title": "Beiter’s to End Variety Store Business FULL NEWS RELEASE |",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTB2M0lJNzdZb09MRUx0RUt4Ui1La1ZEcXNMTDNCemU2a3Z3VWE5a0twaEZ1RU93VmxzWEFUVDRjNm96ZlFlc3VYbXVwZlZaYXRQa1ZjMUdpY2NSSXBacEdya0NJS29kYVU1YnVyN0pVM0x1dDdUMHczbE9BZmRaeXc2VQ?oc=5",
+    "source": "WKOK.com",
+    "published": "2027-01-01T04:40:26.000Z"
+   },
+   {
+    "title": "The Daily Upside",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4Q2UzT0ltelVGbjJ3MGVFSHF6eEExb2hBbU5jYWRYVW50blI1RHd1MjhnUUk0a1hlTGlpZGlWUy1JZXdNVXBnR0JQeUo?oc=5",
+    "source": "yespress.io",
+    "published": "2027-01-01T04:27:33.000Z"
+   },
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2027-01-01T04:10:27.000Z"
    }
   ],
   "sneaker": [
+   {
+    "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
+    "link": "https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info",
+    "source": "Hypebeast",
+    "published": "2027-01-01T06:00:31.000Z"
+   },
+   {
+    "title": "Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer",
+    "link": "https://hypebeast.com/2026/12/star-wars-ahsoka-season-2-final-trailer-hayden-christensen-anakin-disney-plus",
+    "source": "Hypebeast",
+    "published": "2027-01-01T04:12:08.000Z"
+   },
+   {
+    "title": "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
+    "link": "https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info",
+    "source": "Hypebeast",
+    "published": "2027-01-01T04:00:24.000Z"
+   },
+   {
+    "title": "Gallery Dept. Debuts Its First In-House Thomas Sneaker",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2M3dIc1ZaS2xHUGFDTllIbHRsUUt0M1BGTnBLSXU2T192SEtnZDJnS1l2NjhISHFfZ3FEQTYyajlzUEpJRzNPMXU5dC01TXEtM1JFeGlPLVdvUlp6VnpaY2dGX3RTRi0xSXlTd0RhOWRsMjY0MkQ2bmlJTQ?oc=5",
+    "source": "Sneaker Bar Detroit",
+    "published": "2027-01-01T02:22:36.000Z"
+   },
+   {
+    "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
+    "link": "https://hypebeast.com/2026/12/nike-ja-4-triple-white-im4135-101-release-info",
+    "source": "Hypebeast",
+    "published": "2027-01-01T02:00:52.000Z"
+   },
+   {
+    "title": "Nike Air Force 1 Low “NBA Pack\" Features Knicks, Lakers, Heat and Pistons",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhRHFwMG5tQ18tWWQtd3N4aGR3VmZFSmZqYWpLb2Fja09kZ3kxVDFlTjdETVdZYVdINnpWNzZTY1RSVHRjQ1VTc3U4cm1VeGVaWUtzUi1fNmh4TXpXYzVkYVYxNTdyNmVncmhzNFBZcUVLaW4wQ0poTzFaQkU?oc=5",
+    "source": "Sneaker Bar Detroit",
+    "published": "2026-12-31T23:43:34.000Z"
+   },
    {
     "title": "The Nike Air Diamond Turf 2 Remembers Deion’s Pro Bowl Days",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEtTSUV6WlJrcE9BLWxmNTVaenNpSGphQ1hoSldRZlhhcWlJY2F0ZVJmMTNNU2F3TnlFVFhIcUt5Uk9kUFRmdTAzY2puaHVSM3V1djdZN2R3cjVrQy1SY2xzMWdjN0xPTzkwVnRQNFFqSFZxcy1yWVRKYVBWZmZlYVVNb9IBgwFBVV95cUxQeEtTSUV6WlJrcE9BLWxmNTVaenNpSGphQ1hoSldRZlhhcWlJY2F0ZVJmMTNNU2F3TnlFVFhIcUt5Uk9kUFRmdTAzY2puaHVSM3V1djdZN2R3cjVrQy1SY2xzMWdjN0xPTzkwVnRQNFFqSFZxcy1yWVRKYVBWZmZlYVVNbw?oc=5",
@@ -111,50 +147,56 @@
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mdVpaWXNKbUNBSUJ0Z0djQ2o1YnV2M2JaTjRqUE42cXhsRmtHOXE4OG9fYldNN2VzdkZQYy1pbzlHNmlRTUZtRmNSTzc4YXRjLVJHLXQ1XzZDaTN2WlFaU2tpM1l0RWNJempxZS1GRGhhOGprZUw4Ujl1Y9IBe0FVX3lxTE9mdVpaWXNKbUNBSUJ0Z0djQ2o1YnV2M2JaTjRqUE42cXhsRmtHOXE4OG9fYldNN2VzdkZQYy1pbzlHNmlRTUZtRmNSTzc4YXRjLVJHLXQ1XzZDaTN2WlFaU2tpM1l0RWNJempxZS1GRGhhOGprZUw4Ujl1Yw?oc=5",
     "source": "Sneaker News",
     "published": "2026-12-31T20:30:47.000Z"
-   },
-   {
-    "title": "A24 Buys the Historic Los Feliz Theatre in Los Angeles",
-    "link": "https://hypebeast.com/2026/12/a24-buys-los-feliz-theatre-los-angeles-american-cinematheque",
-    "source": "Hypebeast",
-    "published": "2026-12-31T20:03:58.000Z"
-   },
-   {
-    "title": "SZA Leads an Alien Aerobics Class in “Scorsese Baby Daddy”",
-    "link": "https://hypebeast.com/2026/12/sza-scorsese-baby-daddy-music-video-bradley-calder-lana",
-    "source": "Hypebeast",
-    "published": "2026-12-31T20:03:58.000Z"
-   },
-   {
-    "title": "Lana Del Rey Is Releasing Two Albums on the Same Day",
-    "link": "https://hypebeast.com/2026/12/lana-del-rey-stove-youve-got-a-friend-albums-release-date-tracklists",
-    "source": "Hypebeast",
-    "published": "2026-12-31T20:03:58.000Z"
-   },
-   {
-    "title": "The Nike Air Force 1 Leans Into “Triple White” For Valentine’s Day",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3RuREF2NEQ3MVUtZ2djbXRxSjJjbFRlc18xaXBxaVUzZkdtcERHQWNmWnZKdTlNcTgtVXJKbVNiV2E4SzcwVUZtVWt6WWYwR3hXZkswQmFhRzc1UkdFems0b3h4UzhidzNyOV9UX19PLVR4RWZaUXlFbVhHcnFlWWxzZFVUcnNsemZkNm9XWkpFQdIBkgFBVV95cUxPT3RuREF2NEQ3MVUtZ2djbXRxSjJjbFRlc18xaXBxaVUzZkdtcERHQWNmWnZKdTlNcTgtVXJKbVNiV2E4SzcwVUZtVWt6WWYwR3hXZkswQmFhRzc1UkdFems0b3h4UzhidzNyOV9UX19PLVR4RWZaUXlFbVhHcnFlWWxzZFVUcnNsemZkNm9XWkpFQQ?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-31T20:00:14.000Z"
-   },
-   {
-    "title": "IShowSpeed Joins LNGSHOT for “Moonwalkin’” at MBC Gayo Daejejeon",
-    "link": "https://hypebeast.com/2026/12/ishowspeed-lngshot-moonwalkin-mbc-gayo-daejejeon-2026-performance",
-    "source": "Hypebeast",
-    "published": "2026-12-31T19:33:29.000Z"
-   },
-   {
-    "title": "The Nike First Sight Shadow Gets A Brushed Metallic “Palomino”",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0FQZjdIWlFKTHZzTFN0Ukh0QXRGSXVoeTg4azJLMTJaR2pxdG9IR1RONUZhNC1saDV0QkMwTldjOXNtb1VSbzk2M2ZoX2doNjRsd0dqdG5sRnZpQjFnQUJ6U1lfTGdlcGlmZmNlN2hUWFJObmhQMG1zdmdESEJHMWdlRHdEZ9IBhgFBVV95cUxNN0FQZjdIWlFKTHZzTFN0Ukh0QXRGSXVoeTg4azJLMTJaR2pxdG9IR1RONUZhNC1saDV0QkMwTldjOXNtb1VSbzk2M2ZoX2doNjRsd0dqdG5sRnZpQjFnQUJ6U1lfTGdlcGlmZmNlN2hUWFJObmhQMG1zdmdESEJHMWdlRHdEZw?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-31T19:30:05.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnduVk9TWWo1eEYzZUZRdG5YWHBoNDlKX1JwSWVHdE42TUNOYV9ERzBtT1NiYmduVkVUV2pISU5tVkg1TkFWalZCc3p0clhHUzJoUGRqU0t6eWpRenZPazZwY0QycmlOeVlRbVJfWkZlcnBqRWRDQkJoM3JmaWhHX2ZyUzBrS3VSVTNyVg?oc=5",
-    "source": "Yahoo News Canada",
-    "published": "2026-12-31T23:41:11.000Z"
+    "title": "Czech technology to wake ZSSK night passengers",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVlFbEVoUEUxejNCamRKUkZKTnVuNGluV1dhd2dWMkgyWTc3ek5nekQyWkdYWGwyY2F6NGl0V1hreUtvMDJ4eHNudDgxMWp5U0FKV05jZm5EMEsxSHFVNDBkTEZCUnNQTExPZjZIQ05qcDBwU2NacnNRVElzY2xyWjRxSXR2NTZ0T0JGSHQ3YmEtSldLNXBiSTFlY21pZEZ6a294Uw?oc=5",
+    "source": "RAILMARKET.com",
+    "published": "2027-01-01T06:30:00.000Z"
+   },
+   {
+    "title": "Liz Sliger: Why technology use in classrooms matters",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWRucnBnZlpxclZXQ0wzRXFMallUaVB4MHY5amFLU2VGalFmMzZKTDJFWDZydkk4dklhZG80LTRRTTRZdnhfM1JqWDQzV2w3YmtFV2tCQUhHMTVoZ3doLUkyOVktd3lYWFN5UTVZVU1KYWhiQWpNdjlOZ3Q1SFFXSUxpaUcyRnNPMFRSbXpMNlFWdzFaWUE?oc=5",
+    "source": "The Republic News",
+    "published": "2027-01-01T05:08:00.000Z"
+   },
+   {
+    "title": "L&T Technology Services wins USD 68.62 million order",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU05RLUpJTW01NmFkdzZ4Z3R5SHREUU5NY3lnaEdmeG9Zby03X3FlT29jSzIxTndHeG5KUzdFYVFUUExVR3M3UEpRcFhmaGFtQXF4QmF2M01IRDJ6SEVIQnR5YUlySlU4S2E0MzBIQWhjMkloeXpzZGdRWFp1eVU1V1lJR1k?oc=5",
+    "source": "Multibagg AI",
+    "published": "2027-01-01T02:35:37.000Z"
+   },
+   {
+    "title": "Douglas County Sheriff's Office launches new drone first responder technology",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbW5VVldJWTFnUkc3cTA3encyWlkySVhYcW92cVQtbjBJbmhnMkNxSG1MbXFhN2hwajNPWmRYeU1MRDdMTS1iWGlOdENld0pDd05IN0RHNXB0dVk5eGpKTHRWNFFjcVlQRlZNTTV4VkVWME1nYVdxaVRBVjE2YU9vRno0dWlkYUs2RTlyR1dIUEdWT05kd2lsOVY3c3Z2eS1OSTJ0ZWRGM2huSVRvNjREWGZRSUkxUXJaaXdXV1Bub0x3YmxlYnBWNjd0ZUlVdUNUM2tzV2FmZUQ0ckdVdEM2MDhn?oc=5",
+    "source": "Denver7",
+    "published": "2027-01-01T02:16:30.000Z"
+   },
+   {
+    "title": "Preview 2027: At the dawn of an AI world | Technology News (HT Tech)",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXBNTDJYQTZIZEpYbVJuNE1MdHRGTHZYS1d6V2dBenBmWjkwY2pLSVlYVGpLcHJzd1FvQmMxNE8xcXYtUlVMMWgwc3JzUGpTRHVaNWJnZlRxdGFzOE1vdlQ1TUtSMDcwb3ZRZl9yWEFRWmk3cXMtZk15WG5OdFJwd2tBbXdRbUdzdG9PQjFZZWdxSkdXRkszbHBUVVR1QmpHX05RRNIBqgFBVV95cUxNcmllSXM5dkM0MUVoVklwOTRoMURfWGN0eDVaTXhQY2RNWlY2aXByVDdpV3VNYmppa25lbVdEUURaSEZMRTJQN24tNGp4ZkN2VW1UNU1YVmFrV0h6N25YbXoxNE9XdDNIN3NUVjU0T0Vhbll3YWxnUFZ3d1JFTzhsV2ZmWGVHT2hCbUdVM0M2QkRJNW9hRWpLTWpramtVazY1S25QdWZtc1RqZw?oc=5",
+    "source": "Hindustan Times",
+    "published": "2027-01-01T01:48:02.000Z"
+   },
+   {
+    "title": "US NSA flags cryptographic algorithms at risk of being cracked by future AI: What are they?",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWgtMVhIemR1SHNQeXg4dFBia3FLREhFOE1pbnJ0eEpRbWFBb0VhdmFKVW1qMnhtVmh0eU8yWlJlS2xjOC01SERBdWJUYkhFUF9SeEVPZ1ZHVGI2NlptbUVFXzNIcDItWkU0OThKay1scWlDUm5MYzJneDBSWmVvNm8wRFFNUUZDV2NnTnAzWkk1LXlnbDVwc0FyZnhTeGtBa3FjYTlMT0kzN0J0YlFjdE1kZWdPRlZqamhfbDVEWlduSUnSAcoBQVVfeXFMT0I5S3dxdnVaaTMwc0FfZEthSVBYZmJRSDNoWDdscXBQeG9WS2I0YTJlVUJSTWswZmhUS1BJdkNuWjc1cEFKYlMtaGlBOXA2bnc5ZkVVR1JuTExfanRYSG10RW9CVWFmaXBGV2NvN1BiTlR5V2QxVlNoMXNaNWw2NlBjaU11VllZNlBnQkdyY3Z1bFAtQWhFaktHeDRLUmtpTFY2S3ktRVlZd2FnMUcxTXJlaVdKbTZhR3lNNHFiQXQtY2xfQ0lsMWY0dw?oc=5",
+    "source": "The Indian Express",
+    "published": "2027-01-01T01:30:46.000Z"
+   },
+   {
+    "title": "Micron Technology Options Spot-On: On December 31st, 1.08 Million Contracts Were Traded, With 3.56 Million Open Interest",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnk5S21CV2VyYkZORnhZd3FHMWxHZ0w3OHd6UW1NaXhpallhb0hYQXFfdlNVNm16NXRsNmdkY0VKQ2psdzNWVlVvRlRsZWM4bGRyRGdxOVhEa19sSjFBVWM2cTNiMlI0clhHV1RheF9FcHktOEtQckZ4S1FMWjhyeGs1SFpSOFBiX1FKbWVNdkNudmFib2tvOUtEdlFwUWRX?oc=5",
+    "source": "Moomoo",
+    "published": "2027-01-01T01:11:18.000Z"
+   },
+   {
+    "title": "Jennifer (Alessandra) Lucas Appointed CHRO at Procore Technologies",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlY2b0VnSEJDbXQ4bmZ0WW5nRjhlRDVRYkFUZ1BsWXhOUFRtQXpEWGxYTGtFRWtRRDFKV1ByLWJoNEJEb2tPbFF2Ylgya3BoWjhFSDlKUlA1OGhLc2JBMUJDSXZmeUpHSUhwejdrZ1dlTTA0RWtZWDRzNmYxWHY4UFgxNW5HYTFNdlVTTQ?oc=5",
+    "source": "https://hrtoday.in/",
+    "published": "2027-01-01T00:05:10.000Z"
    },
    {
     "title": "Impauer Technologies Announces Closing of Shares-for-Services Settlement",
@@ -169,132 +211,90 @@
     "published": "2026-12-31T23:00:00.000Z"
    },
    {
-    "title": "India joins 24 countries in global initiative on 6G technology",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
-    "source": "News On AIR",
-    "published": "2026-12-31T22:57:52.000Z"
-   },
-   {
-    "title": "Anlon Technology Solutions Wins ₹38.51 Crore Fire Tender Order",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEJCdGswVFVvS3ZaeDF1SzdHUER1aUNxbXlZZGx2M3FDa3A4R3YwbjY3eExLQUpnWkxnYWFSakNJakV6Z3BqM2tNRjlLc3lDWG9FQzRJR1YtZTVBZVgzMXNubXQxTEhPMFZlVGF3RW56Wm5ncDBDSk41TW1ncVc0VQ?oc=5",
-    "source": "Multibagg AI",
-    "published": "2026-12-31T22:41:22.000Z"
-   },
-   {
-    "title": "Anlon Technology Solutions Limited gets Rs 38.51 crore order",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcC1TY1FMS282VkRITkh3U1J6UHNOZDdYQnhVU3RQRVFMcDVQWlFHU2xtcWZtRmQ0WGVNenJSVHFlSzExbGZSVVBnSU1XeWxCVkZab0ZIcUV4dkVYTWVlaXB0ay15M3VEMDIxTzZWQ1BHdllIb0NUdkp0OU03SVBidXVZYWY0SWR2SnJQS2JpZjc4SHhqM2t3Uw?oc=5",
-    "source": "Multibagg AI",
-    "published": "2026-12-31T22:41:18.000Z"
+    "title": "RichWave Technology Corporation (4968.TW) stock price, news, quote and history",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14ZzlKQ3N2S0oxNFIyZHRGOTNOZnNHVXFfNUtHenpIejFmdzVFdXE1UWtmZkxWbGgzNTFqeXhlejZaaW9XMDNHRjFaOC1zYzJVNGFOSHZMbG5rbW5zNENtVWNoc2s?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-31T22:58:18.000Z"
    },
    {
     "title": "LIS Technologies Raises $2.79 Million From Full Over-Allotment Exercise",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZDlFbEt3S1Rwb2Npc1pnenZDMzRQM0NOcjBScWY3LWNPekh5dEJ1RUNNTUZ0SU5Pem1fanM1V0lDZ1RKTF94TFlFQ2FSWU8tUnAxMTlLclplcFdlcEoySktoWE1EMHFpOUZGOTRwWVRsMzNWanhxaHp2ajVnd3FMMmhGYkhRNEU0cUZCcUwtTVRmQXJUdTkzR3N4VjhsSGltTGo0cjlNY3FqQWlfNXZhc0psLUZEMDgzdjRMbVZMRHJlalhnQ090REVJVmY?oc=5",
     "source": "TradingView",
     "published": "2026-12-31T21:31:08.000Z"
-   },
-   {
-    "title": "Micron Technology Director Sold Shares Worth Over $3.9M",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVI4ZEs5QjJzbWlOQ2xiTlB4YXA2c1VfeV9SSHpUYUNnUTItQzJBaEhuOVQyUHgtc1IwakxfNHNEOUE4U0hpY2o4U1dXcmgwd2hINTVuX1FESjRVdkFucWlGeG8wSDhoczlKNEE4UlhmMk9wQXkxS1lSWHlFZWIxQzh3ZzJNVGM0ZFJTMkxQcm9SbzcyVEVWbU1vSk41NC1LMTNzaGE1akFXaW1hOTJoc1FuS3VQSk0?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-31T21:23:11.000Z"
-   },
-   {
-    "title": "AI: 'The most impactful technological development of our time'",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZlc2YVhpVVlkTHA5WEZNN3l2bGlQLW12elhDcHNka2Y5X1ZKOTZBWGRXZ2FMOXlKZjY0Sl9KVWVpNTh2NHhZM1BCbzdNZ0VfamNfQ3ZnNzItT2FUREV1V28ybDZxLTdBUHZsY2c2cGdFdmhJZHgyNTNfdkJfZHc3OGNpdEpFaTcwVWtMYzNWa1BRc29Cb2FubFRSdm9SZFlrdFQ1ZWhRcDk0UlJpRTNFYTZIamZIQ3NYVm1RLU1YYzRVT3FHQ3lCdkJnQ0l6Y0s4R1d1YzYta0E2b3JibkEzQmFfWG5DWmdp?oc=5",
-    "source": "Bluefield Daily Telegraph",
-    "published": "2026-12-31T21:00:00.000Z"
-   },
-   {
-    "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
-    "source": "The Hill",
-    "published": "2026-12-31T20:49:00.000Z"
-   },
-   {
-    "title": "Report to readers, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1acFhqN3YzVDNPcmxNazRIVTZDVUVxZkE5bmg3UmdTWE9wbEJxamE3RzJ4NkJfcTd5SzlZVDhrR05FTGRaQ2RfYi0wUDRuQmNScUNJeDRmNWhobGI0OF9zOWs3T2F4XzVp?oc=5",
-    "source": "Tech News TT",
-    "published": "2026-12-31T19:44:58.000Z"
-   },
-   {
-    "title": "What made California storms bad enough to postpone the Rose Parade",
-    "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-    "source": "The Verge",
-    "published": "2026-12-31T19:24:54.000Z"
    }
   ],
   "world": [
    {
-    "title": "South Korea lifts gasoline price cap, retains diesel limits",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzZfVFJKRkRyNGxfRW5YRWVfUXpOQUZOSktvbmMwTmFsY18yNGNNVkV6WVVGOXZNOE5PMHBtNjlvRGZIbnB5b3JVMW4tcjcyUndVTXEteXlFbUF0dkg5Q2NuTHdfd2lmX0tPMl83b0hmcF9oN3dHZEVzWDdZNWxmZkJyRXV2STdMSDMwdnZzbXc0QTgydWh4bVR3d9IBoAFBVV95cUxNZUtveEtfVEdtRWNXZ2hCMHRYUGFtNDZ2WThqWkN3bFFCR1RQWXhmTnlXYTdpUUViUVpTa3dZNUtvdDhOd0w5N2c2QkVLV3JfUnhtZnJ3MkpidUVWWC00b0JfcjhPUTZiaHl3Smt4enkyVEdVZ1JUTlBqV3BKUHcyOEZqQ0tBWUZIa0JreUZ5VDBuRjlpT1hxNjFmcGFXcHdX?oc=5",
-    "source": "upi",
-    "published": "2027-01-01T00:20:18.000Z"
-   },
-   {
-    "title": "New Year's Eve South Korea",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTNmQVNadlhjd1JpRVhLQnI2SmFnazk0ZzVkcW5vUGMxc084YzJNUDE1c29sREgxY0JlbWxocDRlOEhaRzM0NGNLbUlBZk4xNDFNT1J3UHVDaC1aYlItSExCemJrYWNNOWlwOEFSZmk3bzBDLVFfcGJpaE85MHNvcFQtUzZ0QWNNcTBhbGxsakN0T2stT29Na2xzNWpvbG9FVHpmdFhkZkdGSGhDWFE2Y2hJSl9HeFlDYzlVQnFodVVmdFc3?oc=5",
-    "source": "Columbia Missourian",
-    "published": "2027-01-01T00:19:30.000Z"
-   },
-   {
-    "title": "APTOPIX New Year's Eve Australia",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUU5QVVQzMHZTMmgxTVhDd2xHc2UzS1FobU0yWkJPejBfTjRaOUNYNmRPQS03QzBxQzdkV0l2MlRvcG9jZ0FFM0V5dFNrcjlSWGg1OXo3RVpXU0RnT0YzWmZBa0I5Qi1pM3FfN3Q2VnpWUjJkelVNdllGZGJyQVBuQkk5NnBPT1JZdUpOVTBNWExHSk9Ia3I2endneGhpT1JZMU5mc0pTRzF6eVdDZW9VSUNYMTFLdU03MUswSzJDSURfMUFQajNhNWVvWnA?oc=5",
-    "source": "Columbia Missourian",
-    "published": "2027-01-01T00:19:23.000Z"
-   },
-   {
-    "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-    "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T00:16:17.000Z"
-   },
-   {
-    "title": "Danes brave icy North Sea for New Year’s Eve swim",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T00:06:57.000Z"
-   },
-   {
-    "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T00:00:00.000Z"
-   },
-   {
-    "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
-    "source": "Al Jazeera",
-    "published": "2026-12-31T23:59:53.000Z"
-   },
-   {
-    "title": "Japan's power shortages pose challenge to SK's AI expansion",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdy1KYkJlQmNLc29FWGV6VDhPUXhPZ250d1dlTndtNEd1VjE2N3Z3dXJkaFpHZnluSmUtbGw4eGkzYVpuZGU0Tm9YRXU3dEpySjRDRzMwTms0NFAxNkFrTTJ5VlNvTnV0MFV6RDdMTmlPTEdNVjZqTlRORS1qcklvMWlYZEhZSWV5R3ZDMjdnRi1LZ2hpdG95eVVRYUpaQVdad0JKatIBqgFBVV95cUxQOFlYS05rcDhPbTdMRldhaHRUZXBBX1NuUHlHM29nNW83TkhCWG5yWjh6Zmg1RjJaTFRmSHVoUldLSkhyLUlabkxYZmE4aFl5eGVMa0FmdHdwWW55UlA5MjZQdzVJZHhPZ3ZEYWdVdjUxSmd6dXN6VklBMzEzVHNiSVMzdEdaY2NoOXZvemZDTS05WFl4dnkzUDJEOEpkOWJ5ZE9ydTdaWGlDZw?oc=5",
-    "source": "upi",
-    "published": "2026-12-31T23:54:04.000Z"
-   },
-   {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2026-12-31T23:49:15.000Z"
+    "published": "2027-01-01T07:50:49.000Z"
    },
    {
-    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-    "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+    "title": "World Jewish population approaches 16 million, study finds",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlhPc1pad0hmZkZUdTZJb21jcjU5X0VUZFhoT2VzZU1qMGY5ZF9nMms1dF82aDE4QW9YSFZqMDJ1OTFNaktnY0toLUJ0WWViLXZIM05HQ2RmcHFHcHBBQVI0dU14YjBRMFB1U1FaMWtwWGJ4WmFYNDMtcUlET3lXd0JKbW52QUpOWndWTzdvN19Jdw?oc=5",
+    "source": "JNS",
+    "published": "2027-01-01T07:48:02.000Z"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2027-01-01T07:43:07.000Z"
+   },
+   {
+    "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNEdpV1BISlZ3ZnNSVXJQUUR0NThMZ1RwZmRZTmtPNWluWEMxVkVLVlN3dGo4UHdtQWF2dnB0R2p1VV9QZExBU29ydTNRb0I3NGc4ZXE1UGRsWVc0VXc2ZmY3Q2Q1cnZJNU9jZ0VkcF83SGl3dHVUSTRBeTZaY1dmTEFxZGlIVl9DbllUU2ttS3ZZZDBocnZabzh1WmVycVR5VEhmbU9GdFhMbmZqMUppMUF2QTFmZkVPN2RTVVdxbnBGLUhWRG1YYlhB?oc=5",
+    "source": "Audacy",
+    "published": "2027-01-01T07:40:00.000Z"
+   },
+   {
+    "title": "Crypto tax reporting rules hit HK, Canada, Singapore",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XZnhLODMxUWhfTVZTN1VYcVlVcXJhdnBaa0phaUY0dWlqcEcxRXlwOFE0cHJyQlM0M1c0?oc=5",
+    "source": "Howl.Link",
+    "published": "2027-01-01T07:35:47.000Z"
+   },
+   {
+    "title": "WORLDteen Sidebar: Tesla Roadster in Action",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDdYTVBiUVFkQ2VIOThEbHZFYlo4VE1VWk83Q0tWUTNNU0NiVVBKU3FBd2VnQm51YllLT1RCVjFYLTdKVENZQ18zeXBBRlBma2NvUTBtOFQ5bWpxaHZWQlFNRzdUUEplWVBmaThuSGFXVFRneElvMmZERURodEM5aw?oc=5",
+    "source": "God's World News",
+    "published": "2027-01-01T07:33:30.000Z"
+   },
+   {
+    "title": "Trump says he expects Castro family to leave Cuba following US strikes",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUN1dDdoZDBHVTYzdTZlT1RmUXRYQTRoMEt5UDRJekpvV3FzdVpVMFdSRmNkcDVIWThlNkdEbm9oRDlVQTYtQWtJanR4TDhJekYxUVgyX0lNTGhTVjN2SXdXSEFCRnlxMFpQQmd2YjZXSHlpdUJENjJoT1FsRlNpUHdSU2F4TDhTUGQtbzdNUmEteXpNc2pBVEx5allkLVc4VEpha0I0TC1yd2c0SVR2cjhvUnVxMXkzaGozU1ZFONIBxAFBVV95cUxQV3RCcW5KSGd4ZTlyU3JRaVVmYWZkY3kzWHFJaU9jUGluM0lQLVVfam5ZamE1R3YtSXZTclBHOC11OVZjS2RUOW5qRExIRlB6RTUtVmM0SHZidzgtRUlaTkpHTnh3YnFnNWdtUmdieklDazhEb3poQXN1NTBGWXlKNzZRRWNSRnRjeTRWNUxJU1lYYlpLeE15SXZWSU5uQlhkY0tZclJ3cFZTMEJRSW41VlFpVEFOWllFVnlFZnlEZG5YZzgx?oc=5",
+    "source": "Al Arabiya English",
+    "published": "2027-01-01T07:24:00.000Z"
+   },
+   {
+    "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+    "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-31T23:47:25.000Z"
+    "published": "2027-01-01T07:19:03.000Z"
    },
    {
-    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-31T23:45:46.000Z"
+    "published": "2027-01-01T07:10:41.000Z"
    },
    {
-    "title": "North Korean Leader Kim Jong Un Visits Munitions Factory, KCNA Reports",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFUyb1VGUWNqVmd0UEt4SjFWQ3FlYXh6MmNWZElXMEdQbExBM1lONW05VkE0aG5uTmFZYVlwbEZvaUpZMWtuZll1S1RLUEZ2c2I5dnBySjlqVWF1Zy0tM1RBb0p3dnFfSE14OTlMbi02RVd6YVRRNVZXRmFHeTBBSXVkM0NBTDdFdEZSaUI3YzNESUVCcE9HZkl1QUxRVnlYZXY3bGJXbFpxWjlCSkQ5RlVCQXc4eDlIUGpJcV9BVlE?oc=5",
-    "source": "U.S. News & World Report",
-    "published": "2026-12-31T23:44:11.000Z"
+    "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+    "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2027-01-01T07:10:27.000Z"
+   },
+   {
+    "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2027-01-01T07:08:24.000Z"
+   },
+   {
+    "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2027-01-01T07:06:38.000Z"
    }
   ]
  },
