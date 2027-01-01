@@ -1,92 +1,134 @@
 {
- "updated": "2027-01-01T16:46:03.762Z",
+ "updated": "2027-01-01T22:45:24.958Z",
  "news": {
   "business": [
    {
-    "title": "I lost my job as a Boston news anchor at 28. I'm now a content creator making $4,000 per Instagram reel on average.",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGk2MkZydVJkb3cyMl9PUng3eXgyTi1hTll5VlZxZUNwcGd4aDgzWDV5Yks0Z1hhNFRPemlUUF9Ga2p6TDdvU0FXQm9HWDIteUZsWFJFMUdKaG9LbkRpdlAyR3M0Z3RfOXJfZm4yYjU4VHp5X3JXbHpvMVl5OUI5QTdjYVlUNlY3MUhKRjZKQW9HSmZTWGVrSVRsSmw?oc=5",
-    "source": "Business Insider",
-    "published": "2027-01-01T16:11:00.000Z"
-   },
-   {
-    "title": "Cybercrime is on the rise — here's how to stay ahead in 2027",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYzFxVEZoTUpDa19rbm9sRFJ1UjNaTTl6RDZYRFdDNTBoR1kxcVRsc2tub1RJeHdMU0RXVjN3NUgtaEZHNXNkZFBuTW5DQ05oYVdRYnpzeHBaSWVkQmxoVnZZV0dRWE1Ibm1wenZMMG5xNlptb0Q3RXpTRUM0T180dzVBQmczR2NjMHdERkJJRQ?oc=5",
-    "source": "The Business Journals",
-    "published": "2027-01-01T16:02:00.000Z"
-   },
-   {
-    "title": "Canara, PNB global business up 16.3% and 13.6% in Q3FY27",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzBGbTNyeFRreXRuQW5NWHVteV9taFE5b1Bnc044TS1xVVlaXzFXZnpaS3F3SUhHdXRVdlVBVXNwVGtNbEwtbnMxdUIxZTF4TVBua1ctRllHeUxyMlZocmdCRTVuRm1Dam5GVWdhMzZNb1JLRjlNdkZLNldmWndJWjRXbE9ZVXFFclYtb1BMbllaWER6WkJsSkptNEdxT0FycE50c0diSF93eFZXa29Z?oc=5",
-    "source": "TradingView",
-    "published": "2027-01-01T16:01:03.000Z"
-   },
-   {
-    "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2027-01-01T16:01:00.000Z"
-   },
-   {
-    "title": "Year in Review: The Pittsburgh Business Times' biggest stories of 2026",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGZRZDA4ZEFmdTRuSHlhcUVLT1hVdjN2amJobnc3R0syS3V0d2dBUWtCbDhUMHh2ZWZndkpaaXM2R2FtYUY1VG5VQVZidWJlMDFHaXJKeEhsZ3Y5cXdGb1hyQWpaQWlyUExyZjYyTU5nLVlUcWp4U1ZnTWptRXhIVUlWem9SbDVDOTAzTmdlcEs?oc=5",
-    "source": "The Business Journals",
-    "published": "2027-01-01T16:00:00.000Z"
-   },
-   {
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2027-01-01T16:00:00.000Z"
-   },
-   {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2027-01-01T15:45:00.000Z"
-   },
-   {
-    "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2027-01-01T15:35:00.000Z"
-   },
-   {
-    "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "published": "2027-01-01T15:32:00.000Z"
-   },
-   {
-    "title": "BP lockout, NIPSCO controversies, retail topped Northwest Indiana business news in 2026",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkJ4YzM4eWNGa2RGTDBFUVhBdlpfdTlqNWljNjlYWHZxT25jWU15N2xiSkFkTV9nRFlKUlVFWmM3MXFYX1lyckNpT1BidDJUbzc0QXg3dlVIZk1ObkM5QVk5UW04YzNSVzd4ckM4dzVpLURQVFJIaGhCWk9MMUVPVnpzVlRZWVpOR0hLcDJXZFktZ0Fz?oc=5",
-    "source": "nwitimes.com",
-    "published": "2027-01-01T15:30:00.000Z"
+    "title": "U.S. Prepares Possible Second Strike on Cuba as Talks Stall",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3U2YmlxUUVNM2ZaSnZac1VIUVlxeEpGb2R4Q1dqcU5SUFRtRkV4blZlSnJMTENvVE40R0Y1amtMSEhCbER4M0ZHbkExWWlkMDZGV2w3TTRrRmdVNk5ZTUpLREVtRHVSQkpkNkpGdXhTUjBtYXVSeUZOZE9FSUNTbUllckFJTW81S3JER2NPVDRmVU5QNWhGLU1GTDdRLTRJSDFVQlZqSmszaDZyTXdieFBVcnl5bFFNSHNMejRJOXM?oc=5",
+    "source": "Eurasia Business News",
+    "published": "2027-01-01T22:24:23.000Z"
    },
    {
     "title": "New hospital, election results: See 12 of the most-read McKinney news stories from 2026",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGVYdTY3SGxZbkljOU9wb0l1VnNqSHRhSS1xY1R0QmtCSVJJYlpyQkVWeXRaQ0pNSVAyZTRUUndsX0ZrSnJFYVEwOFdlSktxOUpWbXBzSTlzZ0FQS3Z0NjVwWVZYcGRNeUF2c3NoVjNsXzNZZ3BzVTQyalN0aUJTcmRZcjEyV2xZdEdIaV8zd3pRZDRLNEhUR1BIVWhuUHRxWmNmNHEwdFpLeF9pRkdtYUszR0lxbGJNbUkxMnRWSUJEb0dtakNtekIyaGI?oc=5",
     "source": "Community Impact",
-    "published": "2027-01-01T15:06:40.000Z"
+    "published": "2027-01-01T21:00:00.000Z"
    },
    {
-    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
     "source": "MarketWatch",
-    "published": "2027-01-01T14:51:00.000Z"
+    "published": "2027-01-01T20:30:00.000Z"
+   },
+   {
+    "title": "Texas Business Court’s annual report lays out wish list for lawmakers",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWJxUHVXcURmbkdkTFY2b0xNWUxZVi1KUU1uMXdENndLODZSNXRjWWJDV0huaWlhLTdPOVlkM0Vsd3ZqTWlsUnBYX2s4bFZaTzZMdU1VOG5IU1ZZZllwOTA1VE1rYm4yMkZjTmg5R1RoeGdaUWlRVjQxZ0NmZmFwS1YzWm1PMG5WTUJWb2FWN1pxTWZmQUlSNUYtelVkWURTcXc?oc=5",
+    "source": "Dallas News",
+    "published": "2027-01-01T20:07:04.000Z"
+   },
+   {
+    "title": "Buffalo's bar-goers reveal their New Year's resolutions | From the archives",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFczU19oWnBGQmRhZklxN2dIMXJ1WDVRZUx4cXM4R204Um9nSFozYkZ0Y080ZTViMndHME1tbkJWUHVmc1ZHZFBCcHREUTFHN09FS1lYNExQWUkzNE9CbEZsNUo2ZFY5TEZYVm1iUjdSZDVseS11VEVDNS04bndHVHJzX1R3S091aUt5bGh4TUNLNEhqS2Uw?oc=5",
+    "source": "Buffalo News",
+    "published": "2027-01-01T20:00:00.000Z"
+   },
+   {
+    "title": "Microsoft CEO warns that AI is making it easier, faster to mount cyberattacks",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3ZqNlFLV3Q2dlNFLThIZk9LQTFlam9LZEs4MGk5ck9MRFNJREJJdTJEcG9ha1Uyd0VnN3BtRkRIcXFRUjZTRThDZmRFYXpiSHk2aVFVWnBBNXlJZkRNTzRkUjlWQ013RlZpeS1OUmhIUUFOdkhKR21BcTl4aU5BbW80UFNYREU0M1JveDNYZGZQelZ5YU9RLXQ3WWh6OGdfVDlQTmdLRFdQZHc?oc=5",
+    "source": "Santa Clarita Valley Signal",
+    "published": "2027-01-01T19:43:02.000Z"
+   },
+   {
+    "title": "A year of new island business ventures",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMC1mVUtpajRBQWFQdm5YTzcxWGRmdG5yNU5sOXZzQm1zT2l4bEJaZEtqbDNTODBnWTRLTGE4Y0dvWG0xNXk1dE5nWFVVUHUxNWpWX2FJdGdqTVJnN05zUjhLTzRySEE0dFBKcUZMclEydXpBdmxTTWRpVmtXLV9vXzVXS1p1S3o3T0hZ?oc=5",
+    "source": "Whidbey News-Times",
+    "published": "2027-01-01T19:30:00.000Z"
+   },
+   {
+    "title": "Trump ends preferential trade benefits for South Africa, Rwanda",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMC0tVV9UNXY1Tkw3R2lsNk9ZWmpiY2R1dzNfUmxDZ2EyVE1Pd1pwQ0ZDcy11SlNKeDFXVGtIa19MTksydk14ZmFyMUJBcFo4cUgxSERqTFhOU1VyUWtZNllfZVFLdFhlX1RVTDdRZi1xcHJub2JabEhieVBrM0ZGNzY1dzlLazBiU2kxM1NzSWtmWVRDc1VxVw?oc=5",
+    "source": "Santa Clarita Valley Signal",
+    "published": "2027-01-01T19:22:50.000Z"
+   },
+   {
+    "title": "Chinese OEMs Hit 16.7% Share in Mexico, Reshaping Dealer Margins",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZXFka09GTTNvaHdXNmlzSDNrc0dGME5BaTJfMUVOcTViOGRaejdXZ2owZzMzNklHc1dYRGxBaFlJcnU4OHY0Q2g4ajVfVXV4cE50b1l3aE1rNlBVcGlWSWhwaVRIcERQSHdHQUVWZmtMUFZRelpwTHlDV2RUanRYS3JmX1lEREo4R0NhZEkzbjBHd21XbFZEOVZTNXpuSDBUeS1odQ?oc=5",
+    "source": "Mexico Business News",
+    "published": "2027-01-01T19:06:40.000Z"
+   },
+   {
+    "title": "Business Spotlight: Start your fitness journey early, join Anytime Fitness Ripon for just $1",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMURoN1FHcUtxS3ZXNFJ1UDI2VFdIY2VHWG1sR3BNX2NkUEIzT1BxSFJ1dXBndjhPd1Utd3lmaWlQam5NaDRYQTZKN0xUUkNvdmhSTGZCVlVoNkZwOWRWX0hScXRqQWNtNDE5Z0FGRHAxOFNheFcwWEcwaUxOZ09pazlvc3dJckhTSkxHby1jaTF5VzQ2MUJqUWZYTDZ4eVhfN25nZ2Z5LUFOOTgyVDE2SW5udDVDdzA4R0RydGRxZHhwajI2OE4zNDNsME9QcnVyanZZ?oc=5",
+    "source": "Ripon Commonwealth Press",
+    "published": "2027-01-01T18:39:52.000Z"
+   },
+   {
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2027-01-01T18:04:00.000Z"
+   },
+   {
+    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "published": "2027-01-01T18:00:00.000Z"
    }
   ],
   "sneaker": [
    {
-    "title": "This Jordan 3 Is a Stealthy Start to 2027",
-    "link": "https://www.highsnobiety.com/p/air-jordan-3-utility-black/",
-    "source": "Highsnobiety",
-    "published": "2027-01-01T14:36:01.000Z"
+    "title": "Jordan Son Of Mars Low “Dark Mocha” Gets A Rugged Outlook",
+    "link": "https://sneakernews.com/2027/01/01/jordan-son-of-mars-low-dark-mocha-sail-black-ja6920-200/",
+    "source": "Sneaker News",
+    "published": "2027-01-01T21:00:57.000Z"
    },
    {
-    "title": "Luxury Nerd Merch Has Never Looked Better",
-    "link": "https://www.highsnobiety.com/p/luxury-nerd-merch/",
-    "source": "Highsnobiety",
-    "published": "2027-01-01T14:33:01.000Z"
+    "title": "Nike Remixes Neon With Emerald On The Air Max 95",
+    "link": "https://sneakernews.com/2027/01/01/nike-air-max-95-sea-spray-black-volt-hm4740-300/",
+    "source": "Sneaker News",
+    "published": "2027-01-01T19:00:37.000Z"
+   },
+   {
+    "title": "The Nike Air Max 95 Hides In “Digi Camo”",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qWE8yanIyS1pxYXdHYnlFRkpCaDlYYjFQcGs4b3BoVk41MnZ1eDZ5ZkplQXc4MkRqOTlLbGViajkzaUZkcVVsX0EzYXNRSHIxV1hDbF8ycmhWeV9VYmNfb0psM29ENlhOdjJsSTZfV1RzTG9pbmdtMFlJemrSAXxBVV95cUxOalhPMmpyMktacWF3R2J5RUZKQmg5WGIxUHBrOG9waFZONTJ2dXg2eWZKZUF3ODJEajk5S2xlYmo5M2lGZHFVbF9BM2FzUUhyMVdYQ2xfMnJoVnlfVWJjX29KbDNvRDZYTnYybEk2X1dUc0xvaW5nbTBZSXpq?oc=5",
+    "source": "Sneaker News",
+    "published": "2027-01-01T17:00:44.000Z"
+   },
+   {
+    "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
+    "link": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
+    "source": "Hypebeast",
+    "published": "2027-01-01T17:00:21.000Z"
+   },
+   {
+    "title": "Every Air Jordan Releasing in 2027",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlRNOTFScWtWWkd0QkNLc2M0V2lHZHI5NmZlVHZ5R2pkalNVa05TN1NTcUdlX2xja2VpVjMtMDlPdm56SFI3ZG9OVnpBZnQwYkRPdUdlS2FlY2lVZTZKdHVIU3RoZXhldGl4eVgtMUx3TG5UNGlEbnZXbm1IcVA0VHIyVnZwQVlpaE5pQTZkbUtJcTBzdXNB?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "published": "2027-01-01T15:14:14.000Z"
+   },
+   {
+    "title": "The Nike Kobe 10 Elite ‘Year of the Goat’ May Be The Best Kobe Sneaker of All Time",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzZVQXBHXzJsdTd4QzUzeF9GM2tkbkpJdzc3N0pkTzg3cV9uZ0lvenViNU5ZVkd4RG5oUTd3UUl1bDZRTTRYcmFWRW5iaU4ySlpzWXZReHZDZ1dkV2dzbGFwSkpjSV85TUd4dWsyV0ctODhlSGJpMy1Oa1hQSHl4R2owQTJlMmVRVGFOZzhPOTZ5WlNEVHg2YnFFMkdyUzdMb3JTc3lyT2NzRE9PNjVTeUhOcXc3TDNrdV95MnhWMzc?oc=5",
+    "source": "Men's Journal",
+    "published": "2027-01-01T15:05:00.000Z"
+   },
+   {
+    "title": "10 Bold Predictions for Basketball Shoes in 2027",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS29abVJZa3RsQTRyUWRwb2dfbEd1dzB6ZGtDQUVsMkJWMlJQRDY5RS04M3BVVlhJQmd5Z0gzbEgybUtsbG5zT2VqOWpfY0Qtb3R4ZUhZZlpBU290al9oOXlIX2tpR0lmbXVkblJEUUlzQmdGaW16UFN5UE9femJsRDQySEdLVVk5QVIzdQ?oc=5",
+    "source": "Sports Illustrated",
+    "published": "2027-01-01T15:03:33.000Z"
+   },
+   {
+    "title": "The Biggest Sneakers Dropping In January 2027",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNldjVlMtdVNkWmhOclExSGp0WENnZG9KbnBOZ2ZybDNTdWhlTF9pNDhOU1VFRWlKXzFSOEFMLWVOd0JLN25pZlZMLXFQV0JPbTcxT1VEMGlGR0dVTkRKeVBoZzVFT2ZvcWRSRHE4dmN2YlhQWEJaYi0zTzhhUEtqXzd2aGVFNGduSG1zMmpYclVIYnFrcWc?oc=5",
+    "source": "HotNewHipHop",
+    "published": "2027-01-01T15:00:00.000Z"
+   },
+   {
+    "title": "Air Jordan 2027 Release Preview: Every Upcoming Retro",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52UUc0XzNPRk1SdEV3U0F6Ry1weE5oNzdZcTQxQ3NpYWZ2T3c1VGdqWVNBRjNGSDFpenZEUUtqbHFhZl9JOUtvWXJ6a1Fza0hZOTJyQm9iWWVjblhlbmg1alRuNjBMalFhdnJpUg?oc=5",
+    "source": "Sneaker Bar Detroit",
+    "published": "2027-01-01T14:15:18.000Z"
    },
    {
     "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
@@ -95,206 +137,164 @@
     "published": "2027-01-01T12:09:20.000Z"
    },
    {
+    "title": "Vans Gave Its Low-Profile Sneaker a Striking, Y2K-Era Makeover",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbzV6RG8yckUwbEZPSzJyVDN4UHpBLVJrcjd0bll2VUFpc0taaDdpSjlkdGpCb0xfY2NyV3dNWXRIN1JPYU54VE4yOVNia2I1VUh5YWRxeWlWVEdqNXpzTHYxZVYwUWlEZG9JSzNScVhtNkM5Y0dLS2RBQjNfVHVXbW5DQU9wekM2c0sxZXVtSDdXeE0yVkg0VDlEaG1Mdw?oc=5",
+    "source": "Gear Patrol",
+    "published": "2027-01-01T12:00:00.000Z"
+   },
+   {
     "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
     "link": "https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
     "source": "Hypebeast",
     "published": "2027-01-01T10:00:40.000Z"
-   },
-   {
-    "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
-    "link": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
-    "source": "Hypebeast",
-    "published": "2027-01-01T08:00:27.000Z"
-   },
-   {
-    "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
-    "link": "https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info",
-    "source": "Hypebeast",
-    "published": "2027-01-01T06:00:31.000Z"
-   },
-   {
-    "title": "Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer",
-    "link": "https://hypebeast.com/2026/12/star-wars-ahsoka-season-2-final-trailer-hayden-christensen-anakin-disney-plus",
-    "source": "Hypebeast",
-    "published": "2027-01-01T04:12:08.000Z"
-   },
-   {
-    "title": "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
-    "link": "https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info",
-    "source": "Hypebeast",
-    "published": "2027-01-01T04:00:24.000Z"
-   },
-   {
-    "title": "Gallery Dept. Debuts Its First In-House Thomas Sneaker",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2M3dIc1ZaS2xHUGFDTllIbHRsUUt0M1BGTnBLSXU2T192SEtnZDJnS1l2NjhISHFfZ3FEQTYyajlzUEpJRzNPMXU5dC01TXEtM1JFeGlPLVdvUlp6VnpaY2dGX3RTRi0xSXlTd0RhOWRsMjY0MkQ2bmlJTQ?oc=5",
-    "source": "Sneaker Bar Detroit",
-    "published": "2027-01-01T02:22:36.000Z"
-   },
-   {
-    "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
-    "link": "https://hypebeast.com/2026/12/nike-ja-4-triple-white-im4135-101-release-info",
-    "source": "Hypebeast",
-    "published": "2027-01-01T02:00:52.000Z"
-   },
-   {
-    "title": "Nike Air Force 1 Low “NBA Pack\" Features Knicks, Lakers, Heat and Pistons",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhRHFwMG5tQ18tWWQtd3N4aGR3VmZFSmZqYWpLb2Fja09kZ3kxVDFlTjdETVdZYVdINnpWNzZTY1RSVHRjQ1VTc3U4cm1VeGVaWUtzUi1fNmh4TXpXYzVkYVYxNTdyNmVncmhzNFBZcUVLaW4wQ0poTzFaQkU?oc=5",
-    "source": "Sneaker Bar Detroit",
-    "published": "2026-12-31T23:43:34.000Z"
-   },
-   {
-    "title": "The Nike Air Diamond Turf 2 Remembers Deion’s Pro Bowl Days",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEtTSUV6WlJrcE9BLWxmNTVaenNpSGphQ1hoSldRZlhhcWlJY2F0ZVJmMTNNU2F3TnlFVFhIcUt5Uk9kUFRmdTAzY2puaHVSM3V1djdZN2R3cjVrQy1SY2xzMWdjN0xPTzkwVnRQNFFqSFZxcy1yWVRKYVBWZmZlYVVNb9IBgwFBVV95cUxQeEtTSUV6WlJrcE9BLWxmNTVaenNpSGphQ1hoSldRZlhhcWlJY2F0ZVJmMTNNU2F3TnlFVFhIcUt5Uk9kUFRmdTAzY2puaHVSM3V1djdZN2R3cjVrQy1SY2xzMWdjN0xPTzkwVnRQNFFqSFZxcy1yWVRKYVBWZmZlYVVNbw?oc=5",
-    "source": "Sneaker News",
-    "published": "2026-12-31T23:00:49.000Z"
    }
   ],
   "tech": [
    {
-    "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-    "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-    "source": "Ars Technica",
-    "published": "2027-01-01T16:21:15.000Z"
-   },
-   {
-    "title": "Pope Leo on New Year’s Day: Jesus Christ, not technology, is the salvation the world needs",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalJNM3JDMVBUelo1N1RQTDRMLVpxcUpQUjVWZzhTVDZWcVdYeW42WEY2Rm9DWmpuaUZlOXB0MzJ4bGZ1MklPU2lvTDE5TVZUR1FGc2o5ZU9HbmxtT1FSQ3g2Y1g2LVFUMmFPaUk4ekMyZmdyMl9TRGFfXzlVaWVVUUgtVDJzSGQ4MC05ell5YllTbjZhODFDVkJVSE5zV0NEZXZTUUZmc29aZEhqcXAtUg?oc=5",
-    "source": "OSV News",
-    "published": "2027-01-01T15:50:54.000Z"
-   },
-   {
-    "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-    "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-    "source": "Ars Technica",
-    "published": "2027-01-01T14:11:07.000Z"
-   },
-   {
-    "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-    "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
     "source": "The Verge",
-    "published": "2027-01-01T14:00:00.000Z"
+    "published": "2027-01-01T21:08:31.000Z"
    },
    {
-    "title": "TECHNOLOGY: China’s CATL Debuts EV Battery With Speedy Six-Minute Recharge and a 1,000-km Range",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWhndEFibVRaQUZrRmVvb21lUkZBUEJCc2puaXMwajZ3VV9lSVMtWENtNUV6bjNFZUNVaUY1VlVDZTVDSTRSTGFxQlNieEFjQkZRTVNUWVM2N3VKUEtQdk1HTGhlaXFjLTBLN2Q2ZFY5em8yamwyeDRndVVlMTF0SDVJTHZyN0hIbzV6VGZ3dnBLSk1DV212MktST0xXZ1FkdlQ1OUpqbDZ0bHVZZ1Bna1ln?oc=5",
-    "source": "EnergyNow.com",
-    "published": "2027-01-01T13:46:31.000Z"
+    "title": "Puneet Rastogi takes charge as Tripura DGP, emphasises border security and mordern policing",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMHB6a1l5NVFiZDFtNUh2MmxfUlVZaGxxV2dFb21KQnNjNU0wTnI1MVQzOHl2Zk9LZ3RGUDBqWVJLcUx4dU1oU3JPWVFXMHpGMTBfRGQwWnVYZzFMSDQ3b3lVSzNRbTFSU014UHoyWXc5SkVRV2xQWU1uNS1sdXVNcmozUklIUXpLcTgwMmNpei1KQ1BRa0VCbUt6bW5wYk5Sekk2dUdWVW9GQ0s5S1A5MWhwSGs0ZXhHelNqZ0lUR0FucTNwelprMFJqdDlLRFUxcWZFX1JxM2U3MGIycVNyLW9JVDR0Qi1uRHk4?oc=5",
+    "source": "ANI News",
+    "published": "2027-01-01T19:56:00.000Z"
    },
    {
-    "title": "Meet the new tech laws of 2027",
-    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-    "source": "The Verge",
-    "published": "2027-01-01T13:00:00.000Z"
+    "title": "Texas projects a larger local tax loss from hosted technology than streaming",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamFTOE1ocnVmeUp6VWI1UzdKODhCRWxham14NXlBQmEwSEhrOFltd185cTktR25ZOG5TSEZBT0VVeEJqZldRWF81em9wN1ROeHFTb0ZwWkFGWGRGWmI3R3FQOW1sSTh5RnZwVjZRc1NjMnRJVDRCcUFCZGlGTkY5cHlBQQ?oc=5",
+    "source": "comal.news",
+    "published": "2027-01-01T19:51:35.000Z"
    },
    {
-    "title": "What to expect at CES 2027",
-    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-    "source": "The Verge",
-    "published": "2027-01-01T13:00:00.000Z"
+    "title": "21 agreements signed in trade, investment, energy, critical minerals, defence and technology",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0tac05YelBzcVdxNXV1alNwLXhQU2Z1UVloUmRtZHFzOWRrYW5OeUE3SERLYW1xdmhrRGJJeTJkbDZuU1cxTWkwTWZsejh1My1uMFg4WjkwaWtIOFZsVnZmb3NuWFBmMTBYMlJabmNZV0xNM3c2WGFzS1ZuQm9rSGF5N2M5ZXhKcWx6S0VJVjQwbC13WTFtcGVuX0ZYMDIxTTlReFY1MDVtaTRCSHZZXzlvWXY?oc=5",
+    "source": "News On AIR",
+    "published": "2027-01-01T19:26:41.000Z"
    },
    {
-    "title": "Strange prehistoric squid was the chunkiest of its kind",
-    "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+    "title": "New Imaging Technology Reveals Genes Shaping Soybean Roots",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTBQWHRER3pmc3hsRG5WbWJpYnMwdHhUMzM4YlhJbFNtZ0RBTktjODdtZDNqMGlpZGRfQUtoVTJ0Vk9YVG92VWVWNFJSWVRlT1JXQmVRLTRBcjQyX0dEMk9sd0g5NFhhd08zQ3VVcEg2WXRyWl9IRTB4MjJ5YzJHd0Z6Mml0RVk?oc=5",
+    "source": "Mirage News",
+    "published": "2027-01-01T19:06:00.000Z"
+   },
+   {
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
     "source": "Ars Technica",
-    "published": "2027-01-01T13:00:00.000Z"
+    "published": "2027-01-01T19:01:50.000Z"
    },
    {
-    "title": "Staerkel Planetarium upgrades expand views of space and Earth",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOGxSZVdNOFBXR2lhbVRlZ1RDRno5eFcxVlpWQ09XdWRpUFBHYTJHNGo5VjBIcWVjWlYyUTdGbW9FNWtaV1N3eHd4Nmg2bjlIc0w3bFBlYzNVV1RoNWktQUd1bHZrMEZZek9ZSHN3bjliR0dOUm1qX2xiXzBkOVpESnFpZHlvUjB0UVc5aldBak04cC1ISkFPSXJRbmpDemNaN1pnQ0o5eE9CVXRVS3NmcF9jUzg4S0tSU0wxakxwRjdqNlktSGduOTNFMVpwTHBpTUs1MlE0SHFncHJUU2VLektCaVpzXzEyb01OSU50TzhDZUhkNy0yUV8taWxQNXM?oc=5",
-    "source": "The News-Gazette",
-    "published": "2027-01-01T12:31:01.000Z"
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "source": "The Verge",
+    "published": "2027-01-01T18:03:32.000Z"
    },
    {
-    "title": "Jerusalem deploys new technology to catch drivers honking illegally",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MQzJDVGdSWE9FenhaSWNxcFhZU3FHNVFaMnFqcGQzMlFLcm13VW9oOS1LTlBOMTVrQkE0TEFHVHlpWkozNk9aTWcwNExTWnk0N2ZUOEdOX2xiQQ?oc=5",
-    "source": "Israel National News",
-    "published": "2027-01-01T12:10:15.000Z"
+    "title": "Six Hudson County Schools of Technology Earn Full Scholarships at Prestigious Universities",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdDlGM0gydDRuUUxPZTdIeW5yX2RmMGtoMmRUUjBOdl9XZ04zWGVkekVuR3RsMlE3QzA3M19OZUYxYnpfVHo0VXFnMlBiZHFCWG5BcmlnSU1wNVl4YVVhTjZfVWhMR2M1UlpzUk1yUGdIanpLbjZyZDdlMDI4MDJnWlgxSHlIS0cwZ2hFRHpVU250cVlWRkdhNW92bzRxNm9mQ1lzQUZxN216anE5LWh2ejc2Z3ZCb2JiRFpBSl81bHNyVTlTWC0xTmNqUFpKRGxkcHcxNXF0Nld1VHJ6YTByR3RMbWwyUlpPaE5xbmNn?oc=5",
+    "source": "TAPinto",
+    "published": "2027-01-01T17:42:05.000Z"
    },
    {
-    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-    "source": "Ars Technica",
-    "published": "2027-01-01T12:00:59.000Z"
+    "title": "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
+    "source": "Business Standard",
+    "published": "2027-01-01T17:34:08.000Z"
    },
    {
-    "title": "As 2027 gets underway, Aurora police using new technology in fight against crime",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWlBM09KUE54VEtUUHNJZzB1RFVUeU9vWEtiZFg3QkxLZDBmWGZtLU9xZVBNMFNqZkl3M0JMUmlaRGUzWjBLaGdnN0VZS200c1hpTkt1RExZdGZNMDk5M2ptdHpPbDI5WmllU3NRTzh6OG5LcGJia2JqLWprU0h5ZHU4S3NTUkNKLWs1czVJWkVjYmFDZDd6Y0dzZlZacWwwX3BPX0djRlltZ2xrUUNpVm9BNnV4WE9sS0R0WWs1Yw?oc=5",
-    "source": "Chicago Tribune",
-    "published": "2027-01-01T12:00:37.000Z"
+    "title": "Your Car May Soon Be Monitoring Everything You Do Behind The Wheel",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODM4OXMxbmVJeXdJNERJRE9xWTViNE0zN0RXb1MtLXUweURncUdDU2dHVmpwTlpSS1F6MkRBX2t4UVZ4djR5THhNaWtTTEtRX084Q2M2SFJCOVBJc1hOMUhfdUNMbGx0OXpXdndvQ0FhbEhBUDZBUDNDcG9faFpUT3p3MXljN2FCQm9TUw?oc=5",
+    "source": "Motor1.com",
+    "published": "2027-01-01T17:20:06.000Z"
+   },
+   {
+    "title": "High-tech goods widen lead over low-tech exports in first half of FY27",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXpOc0UwSE05TEk5Y05JZElsZHplYVNvdlFtSktvTHVkSjNsQ3hBTHA2MlN3Wk5LeTBrd01mbEg3dlpvdTJQQWpMTVlWSU9ZanJTY0JpSW1leUF4OXlOSklwVGV0Q043ZkVHTzdBZDU2R3VSaThHeEJ6ZTlDZEtMNUxuMXMyYnFDc2JnVHYxdTUybXlVR1p2dVluQWFMMzBVN1plcXNydzBFWkFfVUtnY3RPcVVfbXNuMkZMWXZrNDVTN1RldjllcVE4MV85ZmFGSkR30gHYAUFVX3lxTE4xSmZoYmR2a2wzOGFhekg4Y1B5XzZYeklZNVdmVkN2dWdyV3lCWlgtMkF0YVd4MV9UUnluTjJDM1c4OU43Q0VDX2RrUHdDVjZsRFYzNmV2UFJRZi1UR0c4OWZFN2FnMjZDd2JsZmhVVlZndTFSLTNGQks0UnE2UjU1VURhYi13dzh4eUhUdkFaeVZFWmx6SnIwaEV1a1hRaC05azNURjJzZkNvXzRvZ1ZIQTZjN3IyNE80YkI1VEtGQnkzM0tyRk1GZEozZk9wS0EwUHlwdGNnbQ?oc=5",
+    "source": "Business Standard",
+    "published": "2027-01-01T17:12:12.000Z"
+   },
+   {
+    "title": "Active tech job openings in India rise 28% to 132,000 in Jan: Xpheno",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEVLSkEyU0k3M2phQ0hpY2piRmhUSWRMMENEb0dyNWFoLVNGOFJxWlRhV3BuNElWZmNSbnk2Q185cFBWZkxGeHlMajVlMkhieG1SbHdlSTMwdFVEekQwYzFIZjhmemQzdEtNUElEQnp4WXRlYUVrd29yVlNtZkRNWE9vczNQRjJXWGMtajNpZl90bnNId3JSX2RwdzRVWVZRSFN2Tjhtek8yVDY0aDVtUkNGZW4tVV9VN3FvdU1nMjAwQ2FXeUlrSDJ4ODYyczFBeDlfclNyRGzSAd4BQVVfeXFMTzdEWVc5Yl9JVUg2Z0JIcER6WlNfN3hOcndRYmgzZkx4ZW9NcEpTTFM1VVZWMnZCRzlWclRFaWV6UTIybWQ1c1Y5MDJrQ0hKbkxXT2pYVnRnWFNsRUp3a1FlOVRPTjlRRzJCVXpLV2ZKaU1lWS1CcE9tZWFFR3VkVFVCeUZVaFh0Z0pZclBVT0FNSTJmcGQ0LVAyQXJNWnUwbjBza2tqdTk1bUFFQnREWVVmMnNJamotT1hfVDhJWVlxOWhEODdPT3F1ZjRnd05WS012R1ZJNHVUM0Q4Z0hR?oc=5",
+    "source": "Business Standard",
+    "published": "2027-01-01T17:12:03.000Z"
    }
   ],
   "world": [
    {
-    "title": "Powerful storm threatens second tornado near Los Angeles",
-    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "published": "2027-01-01T16:37:30.000Z"
+    "title": "Trump orders new strikes on Iran, escalating war after 10 months of fighting",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
+    "source": "New York Post",
+    "published": "2027-01-01T22:34:00.000Z"
    },
    {
-    "title": "Chinese astronauts ring in 2027 from orbit",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+    "title": "Did Iran supply Cuba with drones? What we know about US claims",
+    "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2027-01-01T16:30:47.000Z"
+    "published": "2027-01-01T22:32:50.000Z"
    },
    {
-    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "source": "Reuters",
-    "published": "2027-01-01T16:27:38.000Z"
+    "title": "Iran Renews Threats to Hit Global Economy if US Strikes Again",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXlQX1RocnQ4TlJMYXFUS2JoMUxVYmJTQkszMjZCbDlQZDQ5djBWXzhfcnBWMG11cFRQTDZ4RDVDMUVQdTd1NVItN2p6LU9aUDNrMGdWaUN6UUxadW5sbFQ2NnZ6aGhiOXl5UWJYdmVxX01SZGpYNERDbGNqcE1QUEtYQXZxUm1lTmtDcWZFc0xoM29YUFdKWWxEM0xEVmU5cDBMeDdtUHJhbTlBQ3F1cERfWDFNQQ?oc=5",
+    "source": "U.S. News & World Report",
+    "published": "2027-01-01T22:28:00.000Z"
    },
    {
-    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "published": "2027-01-01T16:22:45.000Z"
+    "published": "2027-01-01T22:20:53.000Z"
    },
    {
-    "title": "Israeli strikes kill at least 19 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYlVSakhSRFRfbWh0cG1FTWs5OWhNQ0U5QXdfWTdBUXlCbnVETlF2Wk9oMk9WOHdLMm5OX1Y5ZWt5YVZ1dlFxZjk2bzRVbm91YmcwX2k4eUlfV1Jha0pIc0FSS1gxM2RYT3l3RnNYTTFlUUFJYWRqUHdfZGpZWTFNbml3MmtIUEhnb3JYbWZDU283aFRiYTlQcG5xQUdOMzJaUG52VGVaRzB5bEhqRlBFbWVzQmJ1bkNsWnd3OUtsM1V4NVdpand3WHdCRDM4UDQwRGYtd0N0TmU0RUFDX2JjbkVKMmJPWFpRd0w0XzEyZUN1em9IMk1CYnBEdVJtSVFnNGl4ZC1yU2hTSXFm?oc=5",
-    "source": "crossroadstoday.com",
-    "published": "2027-01-01T16:16:58.000Z"
-   },
-   {
-    "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaV81eFAxMjNyRVk2eDZtZllfeEJfNWJQblVxOXExOThIWXZLejZwSUpTRElLR19qeFFlTXg4SEJkZXRaTXlQMEN0VUVLZmRvOWRGbnF2T01jN0swc21tRm9qSTIwa1k3dk9GblJJdDV4Q3lELU1kZHZlU3I5OHJHY1FFZEhLLXh1eF9UTm1WTVRSX1dmM0JYdkJKdDNQQlJBa0IxbGFISEp2RXVsLTZjWDhBSWVGVUNFeVdBdFFmWVk5VGZvTTZuN0laNEJLWTRXQTRscHRQZTUzRHRqaVVjeXRMbFR4N1VmeUhsZU12cWJQZw?oc=5",
-    "source": "KTVN",
-    "published": "2027-01-01T16:14:29.000Z"
-   },
-   {
-    "title": "World welcomes 2027 with dazzling celebrations",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWmk2NVRzY25mZEJIbGRFU2k2VGRzaVZad1FrMG1BeUI1VEZsank4QzZzTUsxNXB2d045M2RBMno2eUdGRDJmMjk0c1ZBTDRZWFNScVN3?oc=5",
-    "source": "Fox News",
-    "published": "2027-01-01T16:10:55.000Z"
-   },
-   {
-    "title": "US Strikes Stir Hopes Among Cuban Exiles of Recovering Lost Property",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckFvMS1xUHRxZTBjS2RzbE5ZMWU2UkV1OWF2VUswX0owZUNaT1BTLVVuNVlmSmExU1RiN0l1eXN4UXBvV1JSSXZyS1NOZTVjQjlfajhyQUNUR3Ftd3Jpd24wckZJZlpWdm90Z19abTB5Njctb0c3UG5vS3ZqSW5BT3ViUDlLRGNUVGFkSmMtdXAwcWtucEFLR0FSNThOZDNQenRSaUxQS2RfaS1pZm83Q1FnUjBZaF8tVXh3YnVVOA?oc=5",
+    "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats, Bloomberg News Reports",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODRJUmtlb05HTnNlOC1Bb1kydFNoWDRxYWhNeDBZQ0dwSUdsOEJyRGlndkl6TEp5a2FZOHh6Sm93R0VXUHFWcGE3Yjh3QU82V05Velk5WjlsV1pNbHhiYzBrakg2RTJLQ0NpX3ZmU0V1ZnQ3Tk8wR3R5S0xWN0VaNE9MbnBHak5MVC00a256QVdIVnVyMEluaU5Jd3hJclJGdW14UTJSbzRQdUw0ZFBOenFYdnBtUkx6ZWE3b2dSVXJRZHhWTWIzaEZkYm1CU1BEM2poc3BQcw?oc=5",
     "source": "U.S. News & World Report",
-    "published": "2027-01-01T16:09:00.000Z"
+    "published": "2027-01-01T22:14:00.000Z"
    },
    {
-    "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-    "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+    "title": "Exclusive | Trump expected to green light more strikes on Iran: sources",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDNWOGVlQVNDZ29NMkZid1lRQ3ExdnV5TlpsRkVwSjVvaGdHUXh0VVlqbGR0LXFwSktzdWRzZTVfUmFBNXJwZFlSTFhoQlhzdzJGU3JDQklGdW5iV0lGblUybUNTM29ManhaVVNCRWhZN3hOZFppOUhueXZTMW1xSXhPZC0wUGhUY3k0NDFXeFVlM29NdXF5UVFtZ182WUpZ?oc=5",
+    "source": "New York Post",
+    "published": "2027-01-01T22:02:36.000Z"
+   },
+   {
+    "title": "Russia-Ukraine New Year ceasefire ends",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OOU44NzhLRVJ1LVhFQ3BPWkJCMWgyaHlYX2h1T1BqNmdNUTlkY3FPbVNOTENwOVZwcUQ5bXNCZGNJWWJ6SEZ6X3duRmFpMDNpeGxKSlViQTBmTXJ5dThNejc0MA?oc=5",
+    "source": "NHKニュース",
+    "published": "2027-01-01T21:57:11.000Z"
+   },
+   {
+    "title": "Storm Eric lashes France with rain and high winds | World News",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzZEN1ByTjIwWTNQRHVhNXEwMXFhU3FsWXlsT0NsYWlzZDlZcERySFhRUklISTV0UDlraW5tUHJIbU8wQU9KWXBrZHBiRS1lQzgwYTZycFl4THNBdGVsR1lwLUJMbDFMS3pDVmpVWFNLMWdWT2JxSnl5ZTNFYWpIV2ZpMUpiTU9XVFcwQTd4T0VoVHdrTzJqZWQ3a2FkaTRaR1Z0UFFnS1huRW5qM3ZXTXh30gG3AUFVX3lxTE82dG1mZXVGNnVqbTg0MDRMWjJZZ0oxdXpsaTdrYlV6LXRzNHZFUEJtek1ZMjAwZlEzdkswN1VoTXpDN0RjVE8tSDE2WmQ2bWNpQWJGckRzTzVYYk52WldJMkpYb2pzNGtaTzFidS12SWFDcUFaY2JrcHRHNFphc1V3di1vUUpqdFJlMGtuSm9ISHpxbFJDWGdpMUpZWllzaW9OdS1ZRnFTLWl4Szd5VFJ0c2pBNlQtNA?oc=5",
+    "source": "Hindustan Times",
+    "published": "2027-01-01T21:55:18.000Z"
+   },
+   {
+    "title": "Several injured after truck explodes in New York",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2027-01-01T16:00:13.000Z"
+    "published": "2027-01-01T21:49:52.000Z"
    },
    {
-    "title": "Good Morning America: News to start your day | January 1",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS3J0TXl2YURQeDFoLVNSdFNfRE9Gdi15eWF2YWFlaEJHWHBvNEdicWlCQUp3VTZMSk5XT3l0NnFtUUVyZkNiZ3N3YWlkTjY1QlhIMDc5djhUTXlNd0duNUFwNHhTektfb1d3b1Y5bHdXWk9ycEw0eGxWTE1xVTU3RXVBaHJzdlplN3h2MHdPMHFIdllyTTczMV9aQVg3UElTRTYwS2t1RGhRLTlLN044NHVUOUs4LWM4V2dDaHBZWGFiMngxUHZrQnlLb3B5UHlMeTRRaEptNVJZR2k3bzJlREF1T1RIV05Scmc?oc=5",
-    "source": "Central Oregon Daily",
-    "published": "2027-01-01T15:51:30.000Z"
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2027-01-01T21:48:47.000Z"
    },
    {
-    "title": "Pope Leo on New Year’s Day: Jesus Christ, not technology, is the salvation the world needs",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalJNM3JDMVBUelo1N1RQTDRMLVpxcUpQUjVWZzhTVDZWcVdYeW42WEY2Rm9DWmpuaUZlOXB0MzJ4bGZ1MklPU2lvTDE5TVZUR1FGc2o5ZU9HbmxtT1FSQ3g2Y1g2LVFUMmFPaUk4ekMyZmdyMl9TRGFfXzlVaWVVUUgtVDJzSGQ4MC05ell5YllTbjZhODFDVkJVSE5zV0NEZXZTUUZmc29aZEhqcXAtUg?oc=5",
-    "source": "OSV News",
-    "published": "2027-01-01T15:50:54.000Z"
+    "title": "New year storm hits California",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2027-01-01T21:46:06.000Z"
    },
    {
-    "title": "'Pots And Pans Not Weapons': Cuban President Mocks Trump's Military Airstrikes",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSlNpZjI2UDhZY0VSaWM2MS1Nc3FnWGNqdnY3ZXlHVGtCRURQbkFiQnBwb2luaTg1OUZSV1lPSmRnb1FZWTlWalBmRVFKdDJXRzJwdkxTQkRzaGp1WXdFem5DdGNjYjhVQmxfRU43RmswMVY4SFZtUFVSSkpuNjE0cjZlUzNJX0xIX20wdWRrcndvX2tDTEMtMjlENVJmSEFMeUx1TDNwaHEtcTBHdU9BcGhSc1NJUzRqZTN4Zm5vREk3ZnV4Zm5hblRGSGppLWwyR2plSnptY9IB3wFBVV95cUxONklFRHBxRkZHX1pCR3hSdzdWSlNuZnZUYXRnczFyNXNpNm82czdnMnppMjdUOHc0WUdNSlBsYnB6aUFDRlc2LVFHY0VnZ2VjWmRrb1hWXzVnWGRmVHlOQ1lqZ1BTRGNuNUdvbEU3Ukw2eXZMTzJYeTNSZEp4QmZTXzh0bnhQQU9Dend0QzhPdUl5UmtwNWQwTWJWRUZBRGRVd3BrT2h0YzkwUEJpcGQwZWtram42RlZLQkdfcDdUeWo0M1ZnMThKc2NydlVkVDNFOHZxcVVpVHB6ZDJXZk9N?oc=5",
-    "source": "NDTV",
-    "published": "2027-01-01T15:48:59.000Z"
+    "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTXo1VEVyMXFOX3B0NGxxd082c2V5RFlmZnhiVFNOd0hxTGlwMUxyMmV0dVNRUlprSmVHLUs1QjBpNmQxMmllX3diZHlYcnREa2IyQ2g0bDRvUXFPd2tBOExrQ0kzSXVhVGxyWDZkdlhzZVB5OUg0dkVKeTNkY1Qwa2QybDJ1LVUtX0g5ZnlOMXVhNmxQV0lJQ1pPUV8tbXVvdzRqUzBkZ2IyNVhNeTllV2VZWi1JWTROZE1UYkxoTTNaQy1ES3R2eENZSzU0aEVFYVQ3WTVpbTVSRDcwdmF2aHpmcDBZUTA0SVltc2pKT0R4VndiRF9mOEtXaHlXMUlIemE2eg?oc=5",
+    "source": "The Journal Gazette",
+    "published": "2027-01-01T21:45:00.000Z"
    }
   ]
  },
